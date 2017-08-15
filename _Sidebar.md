@@ -1,3 +1,5 @@
-- Education 
- - [[TLAC]]
- - [Practice Perfect](practice-perfect)
+- [[Education]]
+- [[Software Development]] 
+- [[Goal Setting & Productivity]]
+- [[Leadership]]
+- [[Diversity & Inclusion]]
