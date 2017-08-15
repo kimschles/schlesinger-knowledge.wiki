@@ -1,5 +1,6 @@
 - [[Education]]
-- [[Software Development]] 
+- [[Software Development]]
 - [[Goal Setting & Productivity]]
 - [[Leadership]]
 - [[Diversity & Inclusion]]
+- [[Entrepreneurship]]
