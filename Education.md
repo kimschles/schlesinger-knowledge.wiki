@@ -7,7 +7,7 @@
 * [Designing the New American University]()
 
 ## Misc. 
-* [https://github.com/coloradokim/schlesinger-knowledge/wiki/gig-economy](Preparing for the Gig Economy with Mark Phillips)
-
+* [Preparing for the Gig Economy with Mark Phillips]
+(https://github.com/coloradokim/schlesinger-knowledge/wiki/gig-economy)
 ## In Progress 
 * [Five Easy Lessons]()
