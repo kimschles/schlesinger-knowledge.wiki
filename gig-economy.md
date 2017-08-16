@@ -12,9 +12,9 @@
     - extra cash?
     - intellectual stimulation/relaxation?
     - career change
-1. Be careful
+2. Be careful
   - Explore legal and safety implications
-1. Take Advantage of the Flexibility
+3. Take Advantage of the Flexibility
   - Quit if it isn't working
   - Explore other options
 
@@ -25,7 +25,7 @@
   - Which option pays the most $$$?
   - What are the unintended consequences
 
-1. Consider your Day job
+2. Consider your Day job
   - Employment Agreements
   - Will you tell?
 
