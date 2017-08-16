@@ -47,3 +47,13 @@
 - Legal Organization
 - Planning of Capital Expenses  
 - Hiring
+
+## Ed Gigs
+- Online Instruction
+- Product Surveys
+- Instructional/Curriculum Design
+- Substitute Teaching
+- Design and Development
+- Professional Development
+- Copywriting
+- Lead-Gen Sales
