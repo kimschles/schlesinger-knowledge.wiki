@@ -1,5 +1,6 @@
 ## Management/Employee Engagement
 * [Widgets](https://github.com/coloradokim/schlesinger-knowledge/wiki/Widgets)
+* [Pep Talks](https://github.com/coloradokim/schlesinger-knowledge/wiki/Pep-Talks)
 
 ## In Progress
 * The 4 Disciplines of Execution
