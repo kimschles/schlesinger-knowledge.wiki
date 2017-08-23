@@ -5,6 +5,7 @@
 ## Why do We Write?
 
 - 'Good writing provides useful, timely information that the reader needs.'
+- Writing falls into different parts of the following quadrant:
 
 ![Writing Quadrant](https://docs.google.com/drawings/d/e/2PACX-1vR1jtr4BJA7ahbp12JVS9AWrsqQEotjIKH1QU7mLVNGidM50X19DPYyu9Ft2IixN6LWaar4dqWkmXr4/pub?w=960&h=720)
 
