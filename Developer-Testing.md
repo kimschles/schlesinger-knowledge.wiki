@@ -52,4 +52,18 @@ Testability leads to:
   - Efficiency
   - Reuse
 
-## Chapter 5: Programming by Contract 
+## Chapter 5: Programming by Contract
+- I skipped this chapter
+
+## Chapter 6: Drivers of Testability
+- Direct input and output
+  - The input values are passed in via the public interface
+  - The output values are observable through the public interface
+  - Related to blackbox testing
+- Indirect input and output
+  - Neither input nor output are observable through the public interface
+  - Related to whitebox testing
+- Temporal Coupling
+  - Is true if one method requires another method to be invoked first
+- Domain-to-Range-Ratio
+  - A way to measure information loss when a function accepts a large input and returns a small output
