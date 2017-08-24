@@ -5,3 +5,6 @@
 
 ## Write 
 * [Wordsmithing](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-wordsmithing)
+
+## Speak 
+* [Demystifying Public Speaking](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-demystifying-public-speaking)
