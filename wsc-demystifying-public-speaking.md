@@ -1,6 +1,6 @@
 # Demystifying Public Speaking with Lara Hogan
 
-1. What do you want to say?
+## 1. What do you want to say?
 - Set expectations: tell your audience what you will be covering
 - Give yourself some structure
   - Describe the landscape
@@ -13,7 +13,7 @@
   - When the talk gets dry, throw in a visual, story or joke
   - Don't distract your audience, though
 
-2. Practice and get feedback
+## 2. Practice and get feedback
 - Pick your feedback crew (3-4 people)
 - Pick your feedback medium
   - In person or a video?
@@ -30,11 +30,12 @@
   - Remember, you're still in charge during Q&A
   - After some practice, have your feedback crew get _weird_
 
-3. Prep your environment
+## 3. Prep your environment
 - Wear clothes that make you feel comfortable and powerful
 - Back up everything.
   - You should be able to access your presentation on someone else's computer
   - If you're doing a demo, record a video in case the internet is unavailable
 - Power pose
 
-4. Celebrate! 
+4. Celebrate!
+- Note your success.
