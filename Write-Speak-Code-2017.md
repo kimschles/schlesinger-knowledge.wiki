@@ -8,3 +8,4 @@
 
 ## Speak 
 * [Demystifying Public Speaking](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-demystifying-public-speaking)
+* [CFPs](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-cfp)
