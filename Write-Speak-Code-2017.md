@@ -14,4 +14,4 @@
 * [CFPs](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-cfp)
 
 ## Code 
-* 
+* [Intro to Open Source](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-intro-to-open-source)
