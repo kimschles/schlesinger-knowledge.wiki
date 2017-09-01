@@ -1,6 +1,6 @@
 ## Teaching Techniques 
 * [Teach Like a Champion]()
-* [Practice Perfect]()
+* [Practice Perfect](https://github.com/coloradokim/schlesinger-knowledge/wiki/practice-perfect)
 
 
 ## Innovative School Models 
