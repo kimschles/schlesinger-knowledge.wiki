@@ -2,6 +2,7 @@
 * [Teach Like a Champion]()
 * [Practice Perfect]()
 
+
 ## Innovative School Models 
 * [Blended]()
 * [Designing the New American University]()
