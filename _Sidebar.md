@@ -1,4 +1,4 @@
-- [Education]
+- [[Education]]
 - [[Software Development]]
 - [[Goal Setting & Productivity]]
 - [[Leadership]]
