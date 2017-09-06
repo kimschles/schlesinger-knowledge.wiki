@@ -1,4 +1,5 @@
-# How I Remade GE and What I Learned Along the Way by Jeffry Immelt
+# How I Remade GE and What I Learnedf Along the Way
+### by Jeffrey R. Immelt
 _Harvard Business Review September-October 2017_
 
 ## Be Disciplined
@@ -14,7 +15,7 @@ _Harvard Business Review September-October 2017_
 
 - In meetings, be willing to say "I've got half an idea, anyone wanna grab it?"
 
-- You've got to be convinced because
+- You've got to be convinced to make the change because you'll have to work with people who are skeptical.  
 
 ## Make it Existential
 - When you are leading a big change, let your teams know that it is a matter of life and death for the organization.
