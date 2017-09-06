@@ -1,4 +1,4 @@
-# How I Remade GE and What I Learnedf Along the Way
+# How I Remade GE and What I Learned Along the Way
 ### by Jeffrey R. Immelt
 _Harvard Business Review September-October 2017_
 
@@ -6,7 +6,7 @@ _Harvard Business Review September-October 2017_
 - As your company launches new initiatives, your job is to make sure they are aligned with one another.
 > "Stay away from ideas that don't fit"
 
-## Soak
+## Soa
 - Be curious
   - About customers
   - About your employees
