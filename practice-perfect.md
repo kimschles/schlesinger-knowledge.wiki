@@ -1,4 +1,4 @@
-# Kim’s Summary of the 42 Practice Perfect Rules
+# Kim’s Summary of (half) the 42 Practice Perfect Rules
 
 _Rethinking Practice_
 ## Rule 1: Encode Success
