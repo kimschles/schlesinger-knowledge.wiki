@@ -3,7 +3,7 @@
 * [Practice Perfect](https://github.com/coloradokim/schlesinger-knowledge/wiki/practice-perfect)
 
 ## School Leadership 
-* [Leverage Leadership]()
+* [Leverage Leadership](https://github.com/coloradokim/schlesinger-knowledge/wiki/Leverage-Leadership)
 
 ## Innovative School Models 
 * [Blended]()
