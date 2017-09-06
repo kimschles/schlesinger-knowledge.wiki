@@ -1,4 +1,4 @@
-## Management/Employee Engagement
+## Management & Employee Engagement
 * [Widgets](https://github.com/coloradokim/schlesinger-knowledge/wiki/Widgets)
 * [Pep Talks](https://github.com/coloradokim/schlesinger-knowledge/wiki/Pep-Talks)
 
