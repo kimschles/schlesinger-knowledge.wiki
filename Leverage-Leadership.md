@@ -13,3 +13,7 @@
 1. Analysis. Determine where students are struggling and why.
 1. Action. Implement new teaching plans to respond to this analysis.
 1. Systems. Create systems and procedures to ensure continual data-driven improvement.
+
+
+To be continued... 
+[My notes:](https://docs.google.com/document/d/17twlu3Bw08sw4mcLiNtRJ4wKy7Ue6qfxl4b4SaOwv8c/edit)
