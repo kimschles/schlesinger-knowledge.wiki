@@ -1,5 +1,7 @@
 ## Teaching Techniques 
 * [Teach Like a Champion]()
+  * [Strong Voice](https://github.com/coloradokim/schlesinger-knowledge/wiki/Strong-Voice)
+
 * [Practice Perfect](https://github.com/coloradokim/schlesinger-knowledge/wiki/practice-perfect)
 
 ## School Leadership 
