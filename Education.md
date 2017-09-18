@@ -1,6 +1,7 @@
 ## Teaching Techniques 
 * [Teach Like a Champion]()
   * [Strong Voice](https://github.com/coloradokim/schlesinger-knowledge/wiki/Strong-Voice)
+  * [Every Minute Matters] (https://github.com/coloradokim/schlesinger-knowledge/wiki/Every-Minute-Matters)
 
 * [Practice Perfect](https://github.com/coloradokim/schlesinger-knowledge/wiki/practice-perfect)
 
