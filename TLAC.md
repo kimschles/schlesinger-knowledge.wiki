@@ -8,4 +8,4 @@
 - Review key terms and concepts
 - A challenge problem
 - Job interview questions
-- Have students read something you've selected 
+- Have students read something you've selected
