@@ -77,7 +77,7 @@ For the student’s first few practice runs, have them replicate the model exact
 ## Rule 21: Model the Path 	
 Model the final product as well as the steps it takes to get there.
 
-##Rule 22: Get Ready for Your Close Up
+## Rule 22: Get Ready for Your Close Up
 
 _Feedback_
 ## Rule 23: Practice Using Feedback (Not Just Getting It)
