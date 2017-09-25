@@ -9,11 +9,11 @@ _from Teach Like a Champion_
 
 ## Six Principles
 1. Use a Formal Tone
-1. Square up and Stand Still
+2. Square up and Stand Still
   - Power poses!
-1. Exude Quiet Power
+3. Exude Quiet Power
   - Stop talking to get their attention
-1. Use Economy of Language
-1. Do _Not_ Talk Over
-1. Do _Not_ Engage
+4. Use Economy of Language
+5. Do _Not_ Talk Over
+6. Do _Not_ Engage
   - Disallow distracting behaviors 
