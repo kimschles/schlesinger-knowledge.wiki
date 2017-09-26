@@ -1,5 +1,5 @@
 # Test Driven Development by Example
-[[2015 Ember Conf Talk by Torin Billups](https://www.youtube.com/watch?v=2b1vcg_XSR8)]
+[2015 Ember Conf Talk by Torin Billups](https://www.youtube.com/watch?v=2b1vcg_XSR8)]
 ## Notes
 - The purpose of TDD is to get feedback
 
