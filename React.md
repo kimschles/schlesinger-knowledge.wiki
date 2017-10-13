@@ -65,7 +65,7 @@ The best practice in React development is to use the ES6 destructuring feature. 
 ```js
 import React from 'react';
 
-const SayHello = ({firstName, lastName}) => {
+const SayHello = ( {firstName, lastName} ) => {
   return (
     <h1>Hello {firstName} {lastName} !</h1>
   )
