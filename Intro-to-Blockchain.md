@@ -22,9 +22,7 @@
 - _Blocks_: The history of asset exchanges that take place among peers in the network
   - Blocks are recorded in sequential order
   - Blocks are linked when the transaction is confirmed and validated
-  - 
-
-
+  
 [IBM: Blockchain Basics ](https://www.ibm.com/developerworks/cloud/library/cl-blockchain-basics-intro-bluemix-trs/index.html)
 
 
