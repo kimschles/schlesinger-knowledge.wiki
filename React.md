@@ -1,5 +1,9 @@
 # React
 
+
+`ls -a` 
+- list all files, including hidden ones
+
 ## Components
 - A react component is a function that returns _one_ React element
 - React component names should be capitalized (i.e. Greeting)
