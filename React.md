@@ -36,9 +36,9 @@ export default Wrapper
 ```
 
 
-## Props 
+## Props
 
-In React, you can have use components to render data through the `props` object. For example, to make our `SayHello` compent reactive to user input, we pass in data via `props`.
+In React, you can use components to render data through the `props` object. For example, to make our `SayHello` compent reactive to user input, we pass in data via `props`.
 
 ```js
 import React from 'react';
@@ -52,15 +52,14 @@ const SayHello = (props) => {
 export default SayHello
 ```
 
-Then, we would render the component like this: 
+Then, we would render the component like this:
 
 ```html 
 <SayHello name="Catherine" />
 <SayHello name="Jeremiah" />
-
 ```
 
-The best practice in React development is to use the ES6 destructuring feature. Here's the `SayHello` component with destructuring: 
+The best practice in React development is to use the ES6 destructuring feature. Here's the `SayHello` component with destructuring:
 
 ```js
 import React from 'react';
@@ -74,8 +73,8 @@ const SayHello = ( {firstName, lastName} ) => {
 export default SayHello
 ```
 
-To render the component with this data: 
-```html 
+To render the component with this data:
+```html
 <SayHello firstName="Catherine" lastName="Schlesinger" />
 <SayHello firstName="Jeremiah" lastName="Rose" />
 
