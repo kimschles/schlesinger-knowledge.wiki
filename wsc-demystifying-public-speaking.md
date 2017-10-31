@@ -37,5 +37,5 @@
   - If you're doing a demo, record a video in case the internet is unavailable
 - Power pose
 
-4. Celebrate!
+## 4. Celebrate!
 - Note your success.
