@@ -4,7 +4,7 @@ _by David Perkins_
 ## Underlying Principles 
 When helping students learn complex topics, most curriculum designers and teachers turn to two strategies: 
 - Elements first AKA _elementitis_ 
-> "... learning the pieces with the whole game" (p.15)
+> "... learning the pieces without the whole game" (p.15)
 - Learning about AKA _aboutitis_ 
 > "... learning about something endlessly without ever getting to do it" (p.15)
 
