@@ -1,10 +1,10 @@
 # Making Learning Whole: How Seven Principles of Teaching Can Transform Education
 _by David Perkins_ 
 
-## Underlying Principles 
+## Context
 When helping students learn complex topics, most curriculum designers and teachers turn to two strategies: 
 - Elements first AKA _elementitis_ 
-> "... learning the pieces without the whole game" (p.15)
+  - Learning the parts of something 
 - Learning about AKA _aboutitis_ 
 > "... learning about something endlessly without ever getting to do it" (p.15)
 
