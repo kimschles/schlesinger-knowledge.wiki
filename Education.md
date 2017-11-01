@@ -4,6 +4,7 @@
   * [Every Minute Matters](https://github.com/coloradokim/schlesinger-knowledge/wiki/Every-Minute-Matters)
 
 * [Practice Perfect](https://github.com/coloradokim/schlesinger-knowledge/wiki/practice-perfect)
+* [Making Learning Whole](https://github.com/coloradokim/schlesinger-knowledge/wiki/Making-Learning-Whole)
 
 ## School Leadership 
 * [Leverage Leadership](https://github.com/coloradokim/schlesinger-knowledge/wiki/Leverage-Leadership)
