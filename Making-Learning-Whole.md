@@ -6,7 +6,7 @@ When helping students learn complex topics, most curriculum designers and teache
 - Elements first AKA _elementitis_ 
   - Learning the parts of something 
 - Learning about AKA _aboutitis_ 
-> "... learning about something endlessly without ever getting to do it" (p.15)
+  - Learning about something without doing it
 
 > "Learning by wholes is a theory of teaching, or more broadly educating." (p.16)
 
