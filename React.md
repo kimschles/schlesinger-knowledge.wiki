@@ -79,3 +79,5 @@ To render the component with this data:
 <SayHello firstName="Jeremiah" lastName="Rose" />
 
 ```
+# State 
+- In React, state is an object that represents your data
