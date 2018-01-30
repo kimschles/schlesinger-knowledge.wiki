@@ -1,5 +1,4 @@
-# Muscular Principles
-From the 2018 Ghosh Yoga Immersive 
+## From the 2018 Ghosh Yoga Immersive 
 
 1. **Muscles _only_ pull**
 
