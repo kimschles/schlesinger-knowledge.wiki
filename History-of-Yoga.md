@@ -1,3 +1,5 @@
+_from the 2018 Ghosh Yoga Immersive_ 
+
 * As of 2018, the oldest discovered reference to yoga is the Pashupati Seal from 2,500 BCE. It shows a figure in a seated position.
 
 Notes:
