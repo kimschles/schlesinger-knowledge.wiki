@@ -2,17 +2,16 @@ _from the 2018 Ghosh Yoga Immersive_
 
 * As of 2018, the oldest discovered reference to yoga is the Pashupati Seal from 2,500 BCE. It shows a figure in a seated position.
 
-Notes:
-
-* Classical Yoga: 2,500 BCE-1000 CE
-* Hatha Yoga: 1000 CE - 1858 CE
-* Modern Yoga: 1858 BE - present
-
 ![Pashupati Seal](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Shiva_Pashupati.jpg/220px-Shiva_Pashupati.jpg)
 
 ## Timeline
 
 ![History of Yoga Timeline](images/yoga_history.png)
+Notes:
+
+* Classical Yoga: 2,500 BCE-1000 CE
+* Hatha Yoga: 1000 CE - 1858 CE
+* Modern Yoga: 1858 BE - present
 
 ### Notes
 
