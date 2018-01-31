@@ -1,1 +1,1 @@
-* [Muscular Principles](https://github.com/coloradokim/schlesinger-knowledge/wiki/Muscular-Principles) 
+* [Muscules](https://github.com/coloradokim/schlesinger-knowledge/wiki/Muscles) 
