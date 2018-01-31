@@ -15,7 +15,7 @@ Notes:
 
 ### Notes
 
-* When the British Colonized India, European and Indian ideas began to mix. This was the beginning of the modern era of hatha yoga.
+* When the British colonized India, European and Indian ideas began to mix. This was the beginning of the modern era of hatha yoga.
 * Most of what we know about yoga is from the last 150 years.
 * There are many yoga texts and many yoga systems
 
