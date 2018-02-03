@@ -20,7 +20,7 @@ The brain uses most of it's sensory processing energy on stimulation from the ha
 
 * This mudra stimulates all 3 nerves in the hand
 
-![]()
+![](images/kubera.jpg)
 
 ### Hridaya Mudra
 
@@ -32,9 +32,13 @@ _pronounced ree-DAH-yah_
 
 * This mudra stimulates the median and radial nerves
 
+![](images/hridaya.jpg)
+
 ### Jnana Mudra
 
 1. The index finger touches the thumb
 1. The other fingers relax
 
 * This mudra stimulates the median nerve, the largest nerve in the arm
+
+![](images/jnana.jpg)
