@@ -32,7 +32,7 @@ _pronounced ree-DAH-yah_
 
 * This mudra stimulates the median and radial nerves
 
-![hridaya](images/hridaya.jpg)
+![hridaya](images/hridaya.jpeg)
 
 ### Jnana Mudra
 
