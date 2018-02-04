@@ -11,7 +11,7 @@ In Pranayama practice, we use the front part of our brain to override the automa
 
 ### Olfactory Nerve
 
-![A drawing of the olfactory nerve](https://en.wikipedia.org/wiki/File:Head_olfactory_nerve.jpg)
+![A drawing of the olfactory nerve](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Head_olfactory_nerve.jpg/250px-Head_olfactory_nerve.jpg)
 
 * We breath through the nose (not the mouth) in order to stimulate the olfactory nerve
 * This nerve is the only one in the body that does not cross hemipheres as it enters the brain
