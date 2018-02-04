@@ -1,3 +1,5 @@
+## From the 2018 Ghosh Yoga Immersive
+
 * Asana- postures held in stillness
 
 * Bayam - exercises done in movement
