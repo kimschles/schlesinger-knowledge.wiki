@@ -1,5 +1,6 @@
 - [[Education]]
 - [[Software Development]]
+- [[Project Memorize]]
 - [[Goal Setting & Productivity]]
 - [[Leadership]]
 - [[Diversity & Inclusion]]
