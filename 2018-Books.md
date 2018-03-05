@@ -5,6 +5,7 @@
 * _Wave: A Memoir of Life After the Tsunami_ by Sonali Deraniyagala
 * _You Are Not a Gadget: A Manifesto_ by Jaron Lanier
 * _Radical Candor_ by Kim Scott
+* _Think Like a Freak: The Authors of Freakonomics Offer to Retrain Your Brain_ by Steven Levitt and Stephen J. Dubner
 
 ### Fiction
 
