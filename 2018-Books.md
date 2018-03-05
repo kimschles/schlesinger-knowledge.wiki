@@ -11,3 +11,4 @@
 
 * _Call Me By Your Name_ by Andre Aciman
 * _Station Eleven_ by Emily St. John Mandel
+* _The Painter_ by Peter Heller
