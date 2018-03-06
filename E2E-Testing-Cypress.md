@@ -12,9 +12,13 @@
 
 ## Getting selectors with Cypress 
 ```js 
-cy.get(".query-selector") 
-cy.get(".query-selector").find(".some-other-query-selector") 
-cy.get(".some-list items").eq(1)```
+cy.get(".query-selector").as("someSelector"); <-- Caches the selector
+cy.get("@someSelector").find(".some-other-query-selector") <-- gets the cached selector 
+cy.get(".some-list items").eq(1)
+
+cy.get("h2").should("have.text", "The Header Text") <-- BDD syntax 
+
+```
 
 
 99% of acceptance testing is "Given a certain state exists, when a user takes this action, this new state exists"
