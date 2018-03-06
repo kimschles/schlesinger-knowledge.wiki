@@ -10,6 +10,12 @@
 1. To run the test from the CLI:
   * `npx cypress run`
 
+## Getting selectors with Cypress 
+```js 
+cy.get(".query-selector") 
+cy.get(".query-selector").find(".some-other-query-selector") 
+cy.get(".some-list items").eq(1)```
+
 
 99% of acceptance testing is "Given a certain state exists, when a user takes this action, this new state exists"
 
