@@ -7,6 +7,9 @@
 1. Run the following commands:
    * `npm install --save-dev cypress`
    * `npx cypress open`
+1. To run the test from the CLI:
+  * `npx cypress run`
+
 
 99% of acceptance testing is "Given a certain state exists, when a user takes this action, this new state exists"
 
