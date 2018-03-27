@@ -1,0 +1,18 @@
+## Concepts and Technologies
+* Webhooks 
+    * An http request that is sent to an external server when a user or automated process triggers an event
+* Subpub
+    * Subscribe and publish
+* Browserify 
+
+## CLI and Bash
+* `source` 
+    * Example usage: `source .zshrc` 
+        * To reload the file after making changes. 
+
+## Git and Github
+* `git reset --head` 
+* `git push origin master --force-with-lease`
+    * force the push unless there are _a lot_ of changes 
+* `cherrypick` 
+    * To pull in changes from a specific commit
