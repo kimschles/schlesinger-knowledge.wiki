@@ -6,7 +6,8 @@ All information is from the video [CSS Grid Layout Crash Course](https://www.you
 .wrapper {
     display: grid; 
     grid-template-columns: 30% 70%;
-    grid-column-gap: 0.5em;grid-row-gap: 0.5em;
+    grid-column-gap: 0.5em;
+    grid-row-gap: 0.5em;
     grid-gap: 0.5em; 
 }
 
