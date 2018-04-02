@@ -6,6 +6,8 @@
 * _You Are Not a Gadget: A Manifesto_ by Jaron Lanier
 * _Radical Candor_ by Kim Scott
 * _Think Like a Freak: The Authors of Freakonomics Offer to Retrain Your Brain_ by Steven Levitt and Stephen J. Dubner
+* _Wild_ by Cheryl Strayd
+* _Just the Funny Parts_ by Nell Scovell
 
 ### Fiction
 
