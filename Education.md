@@ -13,8 +13,10 @@
 * [Blended]()
 * [Designing the New American University]()
 
-## Misc. 
+## Notes from Education Meetups
 * [Preparing for the Gig Economy with Mark Phillips](https://github.com/coloradokim/schlesinger-knowledge/wiki/gig-economy)
 * [EdGarage Learning Experiene Design Panel](https://github.com/coloradokim/schlesinger-knowledge/wiki/Learning-Experience-Design-Panel)
+* [Mastery Transcript](https://github.com/coloradokim/schlesinger-knowledge/wiki/Mastery-Transcript)
+
 ## In Progress 
 * [Five Easy Lessons]()
