@@ -1,5 +1,8 @@
 # Software Development 
 
+## Glossary
+* [Dev Glossary](https://github.com/coloradokim/schlesinger-knowledge/wiki/Dev-Glossary)
+
 ## JavaScript
 
 ## Web Application Development
