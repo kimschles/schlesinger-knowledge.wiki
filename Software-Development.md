@@ -18,3 +18,6 @@
 
 ## CSS 
 * [CSS Grid](https://github.com/coloradokim/schlesinger-knowledge/wiki/CSS-Grid)
+
+## Misc.
+* [Reflections from my time on the Galvanize Software Team](https://github.com/coloradokim/schlesinger-knowledge/wiki/ST-Reflections)
