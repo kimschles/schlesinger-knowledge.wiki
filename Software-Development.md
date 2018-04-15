@@ -16,6 +16,9 @@
 * [Cyclomatic Complexity](https://github.com/coloradokim/schlesinger-knowledge/wiki/Cyclomatic-Complexity)
 * [End to End Testing with Cypress](https://github.com/coloradokim/schlesinger-knowledge/wiki/E2E-Testing-Cypress)
 
+## Computer Science
+* [Stacks and Queues](https://github.com/coloradokim/schlesinger-knowledge/wiki/Stacks-and-Queues)
+
 ## CSS 
 * [CSS Grid](https://github.com/coloradokim/schlesinger-knowledge/wiki/CSS-Grid)
 
