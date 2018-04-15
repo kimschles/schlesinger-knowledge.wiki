@@ -15,5 +15,6 @@
 
 ## Misc. 
 * [Preparing for the Gig Economy with Mark Phillips](https://github.com/coloradokim/schlesinger-knowledge/wiki/gig-economy)
+* [EdGarage Learning Experiene Design Panel](https://github.com/coloradokim/schlesinger-knowledge/wiki/Learning-Experience-Design-Panel)
 ## In Progress 
 * [Five Easy Lessons]()
