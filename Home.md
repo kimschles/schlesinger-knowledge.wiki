@@ -1,4 +1,4 @@
-Welcome to the schlesinger-knowledge wiki!
+Welcome to [Kim Schlesinger's](https://kimschlesinger.com/) Knowledge Wiki!
 
 
 * [2018 Learning To Do List](https://github.com/coloradokim/schlesinger-knowledge/wiki/Learning-To-Do-List)
