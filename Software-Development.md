@@ -4,6 +4,7 @@
 * [Dev Glossary](https://github.com/coloradokim/schlesinger-knowledge/wiki/Dev-Glossary)
 
 ## JavaScript
+* [const, let and var](https://github.com/coloradokim/schlesinger-knowledge/wiki/JS-Variable-Keywords)
 
 ## Web Application Development
 * [Auth](https://github.com/coloradokim/schlesinger-knowledge/wiki/Auth)
