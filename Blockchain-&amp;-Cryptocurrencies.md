@@ -1,5 +1,5 @@
-## [Coursera: Bitcoin and Cryptocurrency Technologies](Bitcoin and Cryptocurrency Technologies)
-
+## [Coursera: Bitcoin and Cryptocurrency Technologies](https://www.coursera.org/learn/cryptocurrency)
+* 
 
 ## School Leadership 
 * [Leverage Leadership](https://github.com/coloradokim/schlesinger-knowledge/wiki/Leverage-Leadership)
