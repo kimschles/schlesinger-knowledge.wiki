@@ -1,6 +1,6 @@
 😄 Welcome to my Knowledge Wiki! My name is [Kim Schlesinger](https://kimschlesinger.com/), and I'm an educator,  entrepreneur, software developer, Buddhist and aspiring anti-racist. 
 
-During the last year, whenever I've learned something new, I took notes and saved them in this wiki. You can click on the topics on the right to see more about what I've learned. 
+During the last year, whenever I've learned something new, I took notes and saved them in this wiki. You can click on the topics on the right to see more. 
 
 This year, I'm focusing on refining my skills as a developer and manager, and I've set some goals about what I'd like to learn soon. Please see below for more information. 
 
