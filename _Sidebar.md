@@ -1,6 +1,6 @@
 - [[Education]]
 - [[Software Development]]
-- [[Leadership]]
+- [[Leadership & Management]]
 - [[Diversity, Equity and Inclusion]]
 - [[Blockchain & Cryptocurrencies]]
 - [[Goal Setting & Productivity]]
