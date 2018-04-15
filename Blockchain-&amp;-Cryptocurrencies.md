@@ -7,3 +7,6 @@
 ### Week 2 
 * [2.1 Distributed Consensus](https://github.com/coloradokim/schlesinger-knowledge/wiki/2.2-Distributed-Consensus)
 
+## Bitcoin for the Befuddled 
+* [Intro to Bitcoin](https://github.com/coloradokim/schlesinger-knowledge/wiki/Bitcoin)
+
