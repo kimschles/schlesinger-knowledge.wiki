@@ -1,6 +1,6 @@
 ## How to Support (Not Just Accept) Gender Fluidity in the Workplace
 
-_CO<div> meetup February 26, 2018_
+_CO< div > meetup February 26, 2018_
 
 Gender expansivness: your relationship and expression of gender may change over time
 
