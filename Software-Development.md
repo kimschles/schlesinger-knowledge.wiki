@@ -6,6 +6,7 @@
 ## JavaScript
 * [const, let and var](https://github.com/coloradokim/schlesinger-knowledge/wiki/JS-Variable-Keywords)
 * [React](https://github.com/coloradokim/schlesinger-knowledge/wiki/React)
+* [Learn JS Fast](https://github.com/coloradokim/schlesinger-knowledge/wiki/Learn-JS-Fast)
 
 ## Web Application Development
 * [Auth](https://github.com/coloradokim/schlesinger-knowledge/wiki/Auth)
