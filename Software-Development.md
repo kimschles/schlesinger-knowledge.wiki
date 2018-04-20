@@ -20,6 +20,7 @@
 
 ## Computer Science
 * [Big O Notation](https://github.com/coloradokim/schlesinger-knowledge/wiki/Big-O-Notation)
+* [Linked Lists and Arrays](https://github.com/coloradokim/schlesinger-knowledge/wiki/Linked-Lists-and-Arrays)
 * [Stacks and Queues](https://github.com/coloradokim/schlesinger-knowledge/wiki/Stacks-and-Queues)
 * [Bubble Sort](https://github.com/coloradokim/schlesinger-knowledge/wiki/Bubble-Sort)
 
