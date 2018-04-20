@@ -21,7 +21,7 @@
 ## Computer Science
 * [Big O Notation](https://github.com/coloradokim/schlesinger-knowledge/wiki/Big-O-Notation)
 * [Stacks and Queues](https://github.com/coloradokim/schlesinger-knowledge/wiki/Stacks-and-Queues)
-* [Bubble Sort]()
+* [Bubble Sort](https://github.com/coloradokim/schlesinger-knowledge/wiki/Bubble-Sort)
 
 
 ## CSS 
