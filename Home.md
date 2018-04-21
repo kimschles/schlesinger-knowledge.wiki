@@ -7,4 +7,4 @@ This year, I'm focusing on refining my skills as a developer and manager, and I'
 * [Things I want to Learn in 2018](https://github.com/coloradokim/schlesinger-knowledge/wiki/Learning-To-Do-List)
 * [Books I've Read in 2018](https://github.com/coloradokim/schlesinger-knowledge/wiki/2018-Books)
 
-You can find me on [twitter](https://twitter.com/colorado_kim), [github](https://github.com/coloradokim), and [linkedin](https://www.linkedin.com/in/kimschlesinger/). 
+You can find me on [twitter](https://twitter.com/kimschles), [github](https://github.com/kimschles), and [linkedin](https://www.linkedin.com/in/kimschlesinger/). 
