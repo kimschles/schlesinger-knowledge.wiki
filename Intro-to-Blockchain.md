@@ -32,6 +32,13 @@ _5 Principles_ from [HBR: The Truth About Blockchain](https://hbr.org/2017/01/th
 
 * It is 'easy' to create code for automated transactions
 
+## How Foundational Technologies Take Hold
+
+* _x_ axis is degree of novelty
+* _y_ axix is the amount of complexity and coordination
+
+* The more novel, more effort is needed to educate customers about what problem the technology solves
+
 ## Distributed Ledgers
 
 * Blockchain is a _type_ of distributed ledger
