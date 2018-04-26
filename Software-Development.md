@@ -19,8 +19,11 @@
 * [End to End Testing with Cypress](https://github.com/coloradokim/schlesinger-knowledge/wiki/E2E-Testing-Cypress)
 
 ## Computer Science
+* [Big O Notation](https://github.com/coloradokim/schlesinger-knowledge/wiki/Big-O-Notation)
+* [Linked Lists and Arrays](https://github.com/coloradokim/schlesinger-knowledge/wiki/Linked-Lists-and-Arrays)
 * [Stacks and Queues](https://github.com/coloradokim/schlesinger-knowledge/wiki/Stacks-and-Queues)
-* [Bubble Sort]()
+* [Bubble Sort](https://github.com/coloradokim/schlesinger-knowledge/wiki/Bubble-Sort)
+
 
 ## CSS 
 * [CSS Grid](https://github.com/coloradokim/schlesinger-knowledge/wiki/CSS-Grid)
