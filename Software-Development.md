@@ -28,5 +28,8 @@
 ## CSS 
 * [CSS Grid](https://github.com/coloradokim/schlesinger-knowledge/wiki/CSS-Grid)
 
+## How the Internet Works 
+* [IP Addresses and DNS Servers](https://github.com/kimschles/schlesinger-knowledge/wiki/IP-and-DNS)
+
 ## Misc.
 * [Reflections from my time on the Galvanize Software Team](https://github.com/coloradokim/schlesinger-knowledge/wiki/ST-Reflections)
