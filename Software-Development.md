@@ -20,7 +20,7 @@
 
 ## DevOps
 * [Intro to DevOps](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-DevOps.md)
-*
+* [DevOps Learning Materials](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Learning-Materials.md)
 
 ## Computer Science
 * [Big O Notation](https://github.com/coloradokim/schlesinger-knowledge/wiki/Big-O-Notation)
