@@ -14,4 +14,9 @@
     * Static
     * Dynamic
 
-* [DNS](https://www.cloudflare.com/learning/dns/what-is-dns/)
+* [Cloudflare: DNS](https://www.cloudflare.com/learning/dns/what-is-dns/)
+* [OSU DevOps Bootcamp: DNS](http://devopsbootcamp.osuosl.org/dns.html)
+
+* Checks cache
+* If chache doesn't have a domain name and IP address saved, the browser (?) checks the root server
+* The root server will tell the computer to check the top-level domain node (`.org`, `.com`, `.io`)
