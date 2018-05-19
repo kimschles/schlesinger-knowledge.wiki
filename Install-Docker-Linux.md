@@ -8,7 +8,10 @@ _From [Get Docker CE for Debian](https://docs.docker.com/install/linux/docker-ce
 `curl -fsSL https://dow nload.d ocker.co m/lin ux/ubuntu/gpg | sudo apt- key add -`
 
 ### Step 3: 
-`sudo add-apt-repository “deb [arch=amd64] https://dow nload.d ocker. com/linux/ubuntu $(lsb_release -cs) stable”`
+`sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/debian \
+   $(lsb_release -cs) \
+   stable"`
 
 ### Step 4: Pull Down the Docker Repo Cache
 `sudo apt-get update`  
