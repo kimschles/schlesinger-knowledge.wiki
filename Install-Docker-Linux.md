@@ -2,7 +2,7 @@
 _From [Get Docker CE for Debian](https://docs.docker.com/install/linux/docker-ce/debian/#upgrade-docker-ce) and LinuxAcademy's Docker Certified Associate Prep Course_
 
 ### Step 1: Install dependencies 
-`sudo apt-get install apt-transport-https ca-certificates curl software-properties-common`
+`curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -`
 
 ### Step 2: Pull down GPG key for the repo we’re going to add 
 `curl -fsSL https://dow nload.d ocker.co m/lin ux/ubuntu/gpg | sudo apt- key add -`
