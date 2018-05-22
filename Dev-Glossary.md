@@ -5,6 +5,12 @@
 * Subpub
   * Subscribe and publish
 * Browserify
+* Daemon
+  * A program that runs as a background process 
+  * Does not require user interaction
+  * Examples: the Docker Daemon, the PostgreSQL daemon, turning off services with `brew services`
+ 
+
 
 ## CLI and Bash
 
