@@ -17,10 +17,7 @@
 * [TDD by Example](https://github.com/coloradokim/schlesinger-knowledge/wiki/TDD-By-Example)
 * [Cyclomatic Complexity](https://github.com/coloradokim/schlesinger-knowledge/wiki/Cyclomatic-Complexity)
 * [End to End Testing with Cypress](https://github.com/coloradokim/schlesinger-knowledge/wiki/E2E-Testing-Cypress)
-
-## DevOps
-* [Intro to DevOps](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-DevOps.md)
-* [DevOps Learning Materials](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Learning-Materials.md)
+* [Writing Tests for an API](https://github.com/kimschles/schlesinger-knowledge/wiki/Test-APIs)
 
 ## Computer Science
 * [Big O Notation](https://github.com/coloradokim/schlesinger-knowledge/wiki/Big-O-Notation)
