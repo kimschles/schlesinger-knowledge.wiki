@@ -34,4 +34,4 @@
 
 ## Misc.
 * [Reflections from my time on the Galvanize Software Team](https://github.com/coloradokim/schlesinger-knowledge/wiki/ST-Reflections)
-*[Programming Wisdom](https://github.com/kimschles/schlesinger-knowledge/wiki/Programming-Wisdom)
+* [Programming Wisdom](https://github.com/kimschles/schlesinger-knowledge/wiki/Programming-Wisdom)
