@@ -1,7 +1,7 @@
 - [[Education]]
 - [[Software Development]]
 - [[DevOps]]
-- [Leadership & Management](https://github.com/coloradokim/schlesinger-knowledge/wiki/Leadership-&-Management)
+- [Leadership & Management](https://github.com/kimschles/schlesinger-knowledge/wiki/Leadership-&-Management)
 - [[Diversity, Equity and Inclusion]]
 - [[Blockchain & Cryptocurrencies]]
 - [[Goal Setting & Productivity]]

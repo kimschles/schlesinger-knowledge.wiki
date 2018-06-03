@@ -1,1 +1,1 @@
-* [How to make dynamic spreadsheets](https://github.com/coloradokim/schlesinger-knowledge/wiki/Spreadsheet-Magic)
+* [How to make dynamic spreadsheets](https://github.com/kimschles/schlesinger-knowledge/wiki/Spreadsheet-Magic)

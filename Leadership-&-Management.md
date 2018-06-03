@@ -1,10 +1,10 @@
 ## Management & Employee Engagement
-* [Widgets](https://github.com/coloradokim/schlesinger-knowledge/wiki/Widgets)
-* [Pep Talks](https://github.com/coloradokim/schlesinger-knowledge/wiki/Pep-Talks)
-* [Radical Candor](https://github.com/coloradokim/schlesinger-knowledge/wiki/Radical-Candor)
+* [Widgets](https://github.com/kimschles/schlesinger-knowledge/wiki/Widgets)
+* [Pep Talks](https://github.com/kimschles/schlesinger-knowledge/wiki/Pep-Talks)
+* [Radical Candor](https://github.com/kimschles/schlesinger-knowledge/wiki/Radical-Candor)
 
 ## Leadership 
-* [How I Remade GE](https://github.com/coloradokim/schlesinger-knowledge/wiki/Immelt-GE)
+* [How I Remade GE](https://github.com/kimschles/schlesinger-knowledge/wiki/Immelt-GE)
 
 ## In Progress
 * The 4 Disciplines of Execution

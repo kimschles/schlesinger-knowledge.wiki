@@ -4,14 +4,14 @@
 * [W/S/C Resources](https://github.com/WriteSpeakCode/wsc-resources/tree/master/events/2017conf)
 
 ## Inclusion and Norms 
-* [Working Agreement](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-working-agreement)
+* [Working Agreement](https://github.com/kimschles/schlesinger-knowledge/wiki/wsc-working-agreement)
 
 ## Write 
-* [Wordsmithing](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-wordsmithing)
+* [Wordsmithing](https://github.com/kimschles/schlesinger-knowledge/wiki/wsc-wordsmithing)
 
 ## Speak 
-* [Demystifying Public Speaking](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-demystifying-public-speaking)
-* [CFPs](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-cfp)
+* [Demystifying Public Speaking](https://github.com/kimschles/schlesinger-knowledge/wiki/wsc-demystifying-public-speaking)
+* [CFPs](https://github.com/kimschles/schlesinger-knowledge/wiki/wsc-cfp)
 
 ## Code 
-* [Intro to Open Source](https://github.com/coloradokim/schlesinger-knowledge/wiki/wsc-intro-to-open-source)
+* [Intro to Open Source](https://github.com/kimschles/schlesinger-knowledge/wiki/wsc-intro-to-open-source)
