@@ -15,13 +15,37 @@ DevOps Concepts
 * A Dockerfile defines what goes on in the environment inside your container.
 
 
-### Kubernetes 
+### Kubernetes  (Sarah's Talk)
+* Open Source System to deploy, scale and manage containerized systems 
+* Problems K8 solves: 
+    * apps and services that are available 24/7
+    * developers want to deploy multiple times per day
+    * use cloud resources effeciently via container orchestration 
+    * fault-tolerant, self-healing 
+    * scalability 
+
+
+### Kubernetes Architecture 
+* Cluster 
+* Master nodes
+    * Have control over everything that is in the cluster
+* Worker nodes 
+    * House your containers and applications 
+* Kublet 
+    * Brain of the node 
+* Pod 
+    * A set of one or more containers that act as a unit and are scheduled onto a VM together. 
+    * A pod can have ngix, and your app as different containers but work together in a pod     
+
+
+
+
+
 
 
 —--  
 terraform 
 ansible 
 
-linux permissions 
-https://helpdeskgeek.com/linux-tips/understanding-linux-permissions-chmod-usage/
+
 

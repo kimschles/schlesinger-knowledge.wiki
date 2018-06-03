@@ -1,6 +1,8 @@
 ## Intro to Docker 
 ()[https://docs.docker.com/get-started/#prepare-your-docker-environment]
 
+https://nodejs.org/en/docs/guides/nodejs-docker-webapp/
+
 Check the version of Docker 
 `docker --version`
 
@@ -14,8 +16,11 @@ More information about your Docker installation
 1. Code for your app 
 
 
-### Crate a Docker image 
+### Create a Docker image 
 `docker build -t <nameofimage> .` 
+
+### Run the Image
+`docker run -p 4000:80 <nameofimage>`
 
 
 Benefits of Docker: 
