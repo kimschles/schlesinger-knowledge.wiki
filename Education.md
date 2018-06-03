@@ -7,7 +7,7 @@
 * [Making Learning Whole](https://github.com/coloradokim/schlesinger-knowledge/wiki/Making-Learning-Whole)
 
 ## School Leadership 
-* [Leverage Leadership](https://github.com/coloradokim/schlesinger-knowledge/wiki/Leverage-Leadership)
+* [Leverage Leadership](https://github.com/kimschles/schlesinger-knowledge/wiki/Leverage-Leadership)
 
 ## Innovative School Models 
 * [Blended]()
@@ -15,7 +15,7 @@
 
 ## Notes from Education Meetups
 * [Preparing for the Gig Economy with Mark Phillips](https://github.com/coloradokim/schlesinger-knowledge/wiki/gig-economy)
-* [EdGarage Learning Experiene Design Panel](https://github.com/coloradokim/schlesinger-knowledge/wiki/Learning-Experience-Design-Panel)
+* [EdGarage Learning Experience Design Panel](https://github.com/coloradokim/schlesinger-knowledge/wiki/Learning-Experience-Design-Panel)
 * [Mastery Transcript](https://github.com/coloradokim/schlesinger-knowledge/wiki/Mastery-Transcript)
 * [ReSchool Colorado](https://github.com/coloradokim/schlesinger-knowledge/wiki/Reschool)
 
