@@ -5,8 +5,8 @@ _Rethinking Practice_
 
 Most classes or coaching sessions lead students to mediocre outcomes because the leader has participants encode failure, or practice the wrong way. There are two common mistakes that lead to this issue:
 
-The teacher does not check for understanding enough, and cannot provide precise feedback
-The teacher puts participants in situation where they will fail, saying, “Failure is the best way to learn.”
+1. The teacher does not check for understanding enough, and cannot provide precise feedback
+1. The teacher puts participants in situation where they will fail, saying, “Failure is the best way to learn.”
 
 In order for students to encode success, leaders must design practice sessions where students are successful demonstrating the skill during most of the drill. As the practice occurs, the teacher must regularly check for mastery, provide feedback, and simplify the drill as needed until participants can quickly, and reliably perform the same task over and over. Once students can reliably demonstrate the skill, the teacher can gradually add complexity, repeating the process again.
 
@@ -112,4 +112,14 @@ Next Action
 
 _Culture of Practice_
 
-## 
+## Rule 33: Make it Fun to Practice 
+* Make it a team activity 
+* Find fun in the objective 
+* Make it a friendly competition 
+
+## Rule 34: Everybody Does It 
+* Leaders most model and engage in practice 
+* Ask for feedback as the leader 
+* Use language that is warm but insists that everyone will practice
+
+
