@@ -108,7 +108,8 @@ Prioritize Feedback
 
 Next Action 
 * "Tell me the next thing you're going to do."  
-* "What
+* "What will you do the next time you encounter this challenge?"
+
 
 _Culture of Practice_
 
