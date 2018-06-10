@@ -99,5 +99,17 @@ Too much feedback is overwhelming. Limit the amount of feedback you give so the 
 When giving someone feedback, avoid statements that begin with the word ‘Don’t.’ Instead, tell the person what to do differently, and how to do it.
 
 ## Rule 30: Lock it In
+Summarize the Feedback 
+* "Tell me what I told you."
+* "Let's both check our understanding."
+
+Prioritize Feedback 
+* "What's the most important thing we just talked about?" 
+
+Next Action 
+* "Tell me the next thing you're going to do."  
+* "What
 
 _Culture of Practice_
+
+## 
