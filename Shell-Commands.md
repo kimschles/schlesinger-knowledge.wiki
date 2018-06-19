@@ -1,4 +1,4 @@
-Nifty Things You Can Do in the Shell
+## Nifty Things You Can Do in the Shell
 
 * Create a file using `echo` and text redirection `>` 
 
@@ -18,4 +18,24 @@ Nifty Things You Can Do in the Shell
 
 * Look at the last part of a file while it is being written 
 
-`tail -f file1.txt` 
+`tail -f file1.txt`
+
+* Count the number of words in one or more files with word count! 
+
+`wc -w file1.txt` 
+
+* Count the number of lines in one or more files
+ 
+`wc -l file1.txt`
+
+* Count the number of characters in one or more files 
+
+`wc -m file1.txt` 
+
+* Count the number of bytes in one or more files 
+
+`wc -c file1.txt` 
+
+* See all the information in one or more files 
+
+`wc file1.txt` 
