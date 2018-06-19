@@ -1,3 +1,7 @@
+First line: `!#/bin/bash`
+Run file by adding `./` at the beginning 
+    * For example: `./say_hello.sh`
+
 
 ## Change a file to be executable 
 1. Look at the file:
