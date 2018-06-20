@@ -38,4 +38,12 @@
 
 * See all the information in one or more files 
 
-`wc file1.txt` 
+`wc file1.txt`
+
+* Look at your options (and add more!) for your shell  
+
+`sudo nano /etc/shells`
+
+* Change your default shell 
+
+`chsh -s <path to your default shell>
