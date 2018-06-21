@@ -10,7 +10,19 @@
   * Does not require user interaction
   * Examples: the Docker Daemon, the PostgreSQL daemon, turning off services with `brew services`
  
+* WebRTC
+  * Real Time Communication between browsers, mobile apps and IoT devices 
+  * Used to create chat apps, video and audio sharing 
+  * JS APIs are available to use WebRTC with Browsers 
 
+* TCP
+  * Transmission control protocol 
+    * Used for transferring a reliable, ordered data stream 
+  * TCP/IP: transmission control protocol/internet protocol 
+
+* UDP 
+  * User Datagram Protocol 
+    * Users sends messages (datagrams) to other users   
 
 ## CLI and Bash
 
