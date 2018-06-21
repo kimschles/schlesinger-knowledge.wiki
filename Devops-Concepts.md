@@ -1,5 +1,9 @@
 DevOps Concepts 
 
+12 Factor App 
+
+### Helm Charts 
+
 ### yaml/yml
 * YMAL ain't markup language 
 * A data serialization language meant to be easily written and read by humans  
