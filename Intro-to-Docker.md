@@ -1,5 +1,5 @@
 ## Intro to Docker 
-(Prep Your Docker Environment)[https://docs.docker.com/get-started/#prepare-your-docker-environment]
+[Prep Your Docker Environment](https://docs.docker.com/get-started/#prepare-your-docker-environment)
 
 https://nodejs.org/en/docs/guides/nodejs-docker-webapp/
 
