@@ -33,7 +33,7 @@ _Daniel Williams: June 21, 2018_
     * Allows a microservice to find other needed microservices 
 * Must have health checks 
     * Verifies the microservice is running and happy 
-    * Can be built into the microservice, handled by a [sidecar](https://docs.microsoft.com/en-us/azure/architecture/patterns/sidecar), or handled by an external service
+    * Can be built into the microservice, or handled by a [sidecar](https://docs.microsoft.com/en-us/azure/architecture/patterns/sidecar), or handled by an external service
 * Integration and canary testing happens here 
 * Examples: 
     * Spinnaker
@@ -64,7 +64,7 @@ _Daniel Williams: June 21, 2018_
 ![](https://github.com/kenzanlabs/modernmicroservices/blob/master/0%20-%20Introduction/Continuous%20Integration.svg)
 
 
-### Applications (Data Layer)
+### Applications: Data Layer
 * Databases
 * Deployments don't get cycled often
 * This is where the $$$ is 
@@ -74,3 +74,24 @@ _Daniel Williams: June 21, 2018_
     * SQL: Postgres, MySQL, Maria, etc. 
     * Queues 
     * [Enterprise Service Bus](https://www.mulesoft.com/resources/esb/what-esb) 
+
+### Applications: Microservices     
+* Must have APIs
+* Logic happens here
+* Try to be event driven
+* The Unix Paradigm/SRP: Do only one thing, but do it very well
+* [12 Factor App](https://12factor.net/)
+* Use well defined interfaces; programming language shouldn't matter
+* Circuit breaker pattern (loopback, hystrix, etc)
+* Other patterns 
+    * Service discovery 
+    * Sidecar
+    * No config in artifacts! Get configuration from the enviornment 
+* Examples 
+    * Swagger (soon to be called OpenAPI spec)
+    * Python + Flask
+    * Node.js + Loopback
+    * Go 
+* Example of an app that uses multiple microservices: [](https://www.spinnaker.io/reference/architecture/#system-dependencies)    
+
+[Example App: Capstan](https://github.com/kenzanlabs/capstan)    

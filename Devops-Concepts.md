@@ -1,6 +1,11 @@
-DevOps Concepts 
+## DevOps Concepts 
 
 12 Factor App 
+Service Discovery 
+
+###  Patterns
+* Circuit Breaker Pattern 
+* Sidecar Pattern 
 
 ### Helm Charts 
 
@@ -39,17 +44,7 @@ DevOps Concepts
     * Brain of the node 
 * Pod 
     * A set of one or more containers that act as a unit and are scheduled onto a VM together. 
-    * A pod can have ngix, and your app as different containers but work together in a pod     
-
-
-
-
-
-
-
-—--  
-terraform 
-ansible 
+    * A pod can have nginx, and your app as different containers but work together in a pod     
 
 
 
