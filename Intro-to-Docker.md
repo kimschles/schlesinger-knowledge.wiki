@@ -12,7 +12,7 @@ More information about your Docker installation
 
 
 
-3 Things are Required:
+2 Things are Required:
 1. Dockerfile 
 1. Code for your app 
 
