@@ -14,3 +14,5 @@ Run file by adding `./` at the beginning
     * `chmod +x <filename.sh>` 
 
 A cron job is when you schedule a recurring task (when a script is run)
+
+the `$PATH` variable is a set of folders where executable programs live.
