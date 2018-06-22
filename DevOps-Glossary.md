@@ -1,6 +1,33 @@
+EC2
+* Elastic Cloud Compute
+
+EKS 
+* Elastic Kubernetes Service 
+
+VPC 
+* Virtual Private Cloud 
+
+KOPS 
+* Kubernetes Operations 
+
+GCP 
+* Google Cloud Platform 
+
+GKE 
+* Google Kubernetes Engine 
+
+SDN 
+* Software Defined Networking 
+
+MAAS 
+* Metal as a Service 
+
+ESB
+* Enterprise Service Bus 
+
 DNS 
 ihs 
-gke
+
 pid 
 
 RBAC 
