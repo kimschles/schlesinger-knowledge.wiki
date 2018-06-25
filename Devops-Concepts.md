@@ -1,5 +1,15 @@
 ## DevOps Concepts 
 
+### Continuous Deployment
+* When a branch is merged, the feature is automatically deployed to production 
+
+### Continuous Delivery 
+* When a branch is merged, the feature is deployed to staging. Something (like a person reviewing the code/staging app) will trigger the deploy to production 
+
+### Continuous Integration
+* Every commit triggers a build process that includes running tests and other automatic checks. 
+
+
 12 Factor App 
 Service Discovery 
 
