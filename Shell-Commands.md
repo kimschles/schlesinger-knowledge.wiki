@@ -51,10 +51,12 @@
 * [Encode to base64](https://scottlinux.com/2012/09/01/encode-or-decode-base64-from-the-command-line/) 
 
 `echo -n 'kim schlesinger was here' | base64` 
+
     * result: `a2ltIHNjaGxlc2luZ2VyIHdhcyBoZXJl` 
 
 * Decode 
 
 `echo -n 'a2ltIHNjaGxlc2luZ2VyIHdhcyBoZXJl' | base64 -D` 
+
     * result: `kim schlesinger was here` 
     * note: use `-d` for anything other than OSX  
