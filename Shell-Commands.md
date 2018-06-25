@@ -51,8 +51,7 @@
 * [Encode to base64](https://scottlinux.com/2012/09/01/encode-or-decode-base64-from-the-command-line/) 
 
 `echo -n 'kim schlesinger was here' | base64` 
-
-    * result: `a2ltIHNjaGxlc2luZ2VyIHdhcyBoZXJl` 
+  * result: `a2ltIHNjaGxlc2luZ2VyIHdhcyBoZXJl` 
 
 * Decode 
 
