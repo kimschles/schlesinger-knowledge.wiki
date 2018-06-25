@@ -57,5 +57,5 @@
 * Decode 
 
 `echo -n 'a2ltIHNjaGxlc2luZ2VyIHdhcyBoZXJl' | base64 -D` 
-    * result: `kim schlesinger was here` 
-    * note: use `-d` for anything other than OSX  
+  * result: `kim schlesinger was here` 
+  * note: use `-d` for anything other than OSX  
