@@ -1,14 +1,19 @@
+CIDR 
+
+DNS 
+* Domain Name Service  
+
 EC2
 * Elastic Cloud Compute
 
 EKS 
 * Elastic Kubernetes Service 
 
-VPC 
-* Virtual Private Cloud 
+ESB
+* Enterprise Service Bus 
 
-KOPS 
-* Kubernetes Operations 
+FTP Server
+* 
 
 GCP 
 * Google Cloud Platform 
@@ -16,26 +21,48 @@ GCP
 GKE 
 * Google Kubernetes Engine 
 
-SDN 
-* Software Defined Networking 
+IAM 
+    * Identity Access Management 
+
+IHS 
+* 
+
+IOPS
+* 
+
+Internet Gateway 
+* 
+
+IP Address 
+* 
+
+KOPS 
+* Kubernetes Operations 
+
+Load Balancer 
+* 
 
 MAAS 
 * Metal as a Service 
 
-ESB
-* Enterprise Service Bus 
-
-IOPS 
- 
-
-DNS 
-ihs 
+MFA
+* 
 
 pid 
     * process identifier 
 
+NAT Gateway 
+
 RBAC 
     * Role based access control 
+
+Route Table 
+
+SDN 
+* Software Defined Networking 
+
+Security Group 
+* 
 
 SFTP server 
     * SSH File Transfer Protocol
@@ -51,4 +78,24 @@ SSH Keys
     * Similar to a password 
     * [What Are SSH Keys?](https://jumpcloud.com/blog/what-are-ssh-keys/)
 
+Subnets 
+* 
+
+TCP 
+* 
+
+UDP 
+* 
+
 VPC 
+* Virtual Private Cloud 
+
+VPN Server 
+* 
+
+
+
+
+
+
+
