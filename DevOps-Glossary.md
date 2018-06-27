@@ -1,4 +1,7 @@
 CIDR 
+* Classless Inter-Domain Routing 
+* Goes at the end of a network address
+* `192.168.0.0/124` <- The CIDR is 124
 
 DNS 
 * Domain Name Service  
@@ -12,8 +15,11 @@ EKS
 ESB
 * Enterprise Service Bus 
 
-FTP Server
-* 
+FTP 
+* File Transfer Protocol  
+* A set of rules used for the transfer of files from a server to a client over a computer network 
+* File Transfer Protocol - Data (FTP-DATA) is **port 20** 
+* File Transfer Protocol - Control (FTP) is **port 21** 
 
 GCP 
 * Google Cloud Platform 
@@ -22,47 +28,51 @@ GKE
 * Google Kubernetes Engine 
 
 IAM 
-    * Identity Access Management 
-
-IHS 
-* 
+* Identity Access Management 
 
 IOPS
-* 
+* Input/Output Operations per Second  
 
-Internet Gateway 
-* 
+[Internet Gateway](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) 
+* A VPC component that lets a public subnet in the VPC to communicate with the internet 
+* Related to Route Tables 
 
 IP Address 
-* 
+* Internet Protocol Address 
+* A number which identifies a piece of hardware on a network 
 
 KOPS 
 * Kubernetes Operations 
 
 Load Balancer 
-* 
+* AWS = elastic load balancer (elb)
+    * distributes incoming traffic across different resources (zones, EC2 instances, containers, IP addresses)
 
 MAAS 
 * Metal as a Service 
 
 MFA
-* 
+* Multi Factor Authentication
 
 pid 
     * process identifier 
 
 NAT Gateway 
+* Network Address Translation 
+* A VPC component that allows private subnets to communicate with the internet 
+* Egress only 
 
 RBAC 
     * Role based access control 
 
 Route Table 
+* [A set of rules that determines where data packets will be directed](https://searchnetworking.techtarget.com/definition/routing-table)
 
 SDN 
 * Software Defined Networking 
 
 Security Group 
-* 
+* [A virtual firewall that controlls inbound and outbound traffic](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_SecurityGroups.html)
 
 SFTP server 
     * SSH File Transfer Protocol
@@ -79,19 +89,23 @@ SSH Keys
     * [What Are SSH Keys?](https://jumpcloud.com/blog/what-are-ssh-keys/)
 
 Subnets 
-* 
+* A set of IP addresses within a VPC (?)
 
 TCP 
-* 
+* Transmission Control Protocol
+* Good for reliable exchanges where you want all packets to arrive at the other end 
 
 UDP 
-* 
+* User Datagram Protocol
+* 'Fire and Forget' 
+* Fast, but unreliable. Packets are lost
+* Used for videochat, audio, video games
 
 VPC 
 * Virtual Private Cloud 
 
 VPN Server 
-* 
+* Virtual Private Network
 
 
 
