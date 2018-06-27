@@ -1,12 +1,29 @@
 ## Concepts 
-* [Intro to DevOps](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-DevOps.md)
 * [DevOps Learning Materials](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Learning-Materials.md)
+* [Intro to DevOps](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-DevOps.md)
+* [DevOps Glossary](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Glossary)
+
+## Networking
+* [IP and DNS](https://github.com/kimschles/schlesinger-knowledge/wiki/IP-and-DNS)
 
 ## Cloud Computing 
 
 ## Docker 
+* [Intro to Docker](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-Docker)
+* [Deploy with Docker](https://github.com/kimschles/schlesinger-knowledge/wiki/Deploy-With-Docker)
+* [Dockerfile Directives](https://github.com/kimschles/schlesinger-knowledge/wiki/Dockerfile)
 
 ## Kubernetes 
 * [First Kubernetes Cluster](https://github.com/kimschles/schlesinger-knowledge/wiki/First-K8-Cluster)
 * [Bash Scripting](https://github.com/kimschles/schlesinger-knowledge/wiki/BASH-Scripting)
 * [Chaos Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Chaos-Architecture)
+
+## Serverless 
+* [Serverless Apps](https://github.com/kimschles/schlesinger-knowledge/wiki/Serverless-Applications)
+* [Serverless Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Serverless-Architecture)
+
+## Misc. 
+* [Shell Commands](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Commands)
+
+
+
