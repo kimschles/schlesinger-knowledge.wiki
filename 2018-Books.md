@@ -10,10 +10,13 @@
 * _Just the Funny Parts_ by Nell Scovell
 * _The One World Schoolhouse: Education Reimagined_ by Salman Khan
 * _Messy: The Power of Disorder to Transform Our Lives_ by Tim Harford
+* _Reset : My Fight for Inclusion and Lasting Change_ by Ellen K. Pao
+* _So You Want to Talk About Race_ by Ijeoma Oluo
 
 ### Fiction
 
 * _Call Me By Your Name_ by Andre Aciman
 * _Station Eleven_ by Emily St. John Mandel
 * _The Painter_ by Peter Heller
+* _I, Robot_ by Isaac Asimov
 
