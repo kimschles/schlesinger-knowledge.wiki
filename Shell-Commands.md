@@ -66,3 +66,5 @@
 `telnet` 
 
 `dig` 
+
+`awk` 

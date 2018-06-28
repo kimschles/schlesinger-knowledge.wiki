@@ -1,3 +1,9 @@
+ACL
+* Network Access Control List 
+* An extra layer of security for a VPC
+* The network ACL allows you to control traffic in and out of a subnet 
+* Like a firewall 
+
 AMI 
 * [Amazon Machine Images](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)
 * An EC2 image that is a snapshot of an operation system with anything you want installed
@@ -10,7 +16,7 @@ ASG
 CIDR 
 * Classless Inter-Domain Routing 
 * Goes at the end of a network address
-* `192.168.0.0/124` <- The CIDR is 124
+* `192.168.0.0/24` <- This is a 24 bit CIDR 
 
 DNS 
 * Domain Name Service  
@@ -42,12 +48,16 @@ GKE
 IAM 
 * Identity Access Management 
 
-IOPS
-* Input/Output Operations per Second  
-
-[Internet Gateway](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) 
+IGW
+* [Internet Gateway](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) 
 * A VPC component that lets a public subnet in the VPC to communicate with the internet 
 * Related to Route Tables 
+* 1 IGW per VPC 
+* Public subnets use as default gateway
+* Private subets use a NAT instance to forward traffic
+
+IOPS
+* Input/Output Operations per Second  
 
 IP Address 
 * Internet Protocol Address 
@@ -65,12 +75,6 @@ MAAS
 
 MFA
 * Multi Factor Authentication
-
-Network ACL
-* Network Access Control List 
-* An extra layer of security for a VPC
-* The network ACL allows you to control traffic in and out of a subnet 
-* Like a firewall 
 
 pid 
 * process identifier 
