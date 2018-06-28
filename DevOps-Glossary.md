@@ -1,3 +1,8 @@
+AMI 
+* [Amazon Machine Images](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)
+* An EC2 image that is a snapshot of an operation system with anything you want installed
+* When the AMI is launched, it will have already installed the dependencies you want
+
 CIDR 
 * Classless Inter-Domain Routing 
 * Goes at the end of a network address
@@ -11,6 +16,9 @@ EC2
 
 EKS 
 * Elastic Kubernetes Service 
+
+[Ephemeral Environments](http://enterprisedevops.org/article/ephemeral-environment-why-what-how-and-where)
+* Temporary environments that are created and destroyed so that CI/CD processes can run against them.
 
 ESB
 * Enterprise Service Bus 
@@ -54,8 +62,14 @@ MAAS
 MFA
 * Multi Factor Authentication
 
+Network ACL
+* Network Access Control List 
+* An extra layer of security for a VPC
+* The network ACL allows you to control traffic in and out of a subnet 
+* Like a firewall 
+
 pid 
-    * process identifier 
+* process identifier 
 
 NAT Gateway 
 * Network Address Translation 
@@ -63,7 +77,7 @@ NAT Gateway
 * Egress only 
 
 RBAC 
-    * Role based access control 
+* Role based access control 
 
 Route Table 
 * [A set of rules that determines where data packets will be directed](https://searchnetworking.techtarget.com/definition/routing-table)
@@ -75,18 +89,18 @@ Security Group
 * [A virtual firewall that controlls inbound and outbound traffic](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_SecurityGroups.html)
 
 SFTP server 
-    * SSH File Transfer Protocol
-    * A network protocol that allows for file access, transfer and management over any reliable datastream 
+* SSH File Transfer Protocol
+* A network protocol that allows for file access, transfer and management over any reliable datastream 
 
 SSH 
-    * Secure Shell Protocol 
-    * The protocol allows for secure system admin and file transfers over an unsecure network. 
-    * SSH uses encryption to create a connection between the client and server 
+* Secure Shell Protocol 
+* The protocol allows for secure system admin and file transfers over an unsecure network. 
+* SSH uses encryption to create a connection between the client and server 
 
 SSH Keys
-    * An authentication credential 
-    * Similar to a password 
-    * [What Are SSH Keys?](https://jumpcloud.com/blog/what-are-ssh-keys/)
+* An authentication credential 
+* Similar to a password 
+* [What Are SSH Keys?](https://jumpcloud.com/blog/what-are-ssh-keys/)
 
 Subnets 
 * A set of IP addresses within a VPC (?)
@@ -94,6 +108,12 @@ Subnets
 TCP 
 * Transmission Control Protocol
 * Good for reliable exchanges where you want all packets to arrive at the other end 
+
+Trunk Based Development 
+* A CI/CD practice 
+* An approach designed to let teams avoid 'merge hell' 
+* Devs work on code in a single branch called 'trunk' (AKA master)
+* Resource: [Trunk Based Development](https://trunkbaseddevelopment.com/5-min-overview/)
 
 UDP 
 * User Datagram Protocol
