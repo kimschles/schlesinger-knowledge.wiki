@@ -3,6 +3,10 @@ AMI
 * An EC2 image that is a snapshot of an operation system with anything you want installed
 * When the AMI is launched, it will have already installed the dependencies you want
 
+ASG
+* Autoscaling group 
+* AWS 
+
 CIDR 
 * Classless Inter-Domain Routing 
 * Goes at the end of a network address
