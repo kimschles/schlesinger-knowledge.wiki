@@ -1,4 +1,4 @@
-First line: `!#/bin/bash`
+First line: `#!/bin/bash`
 Run file by adding `./` at the beginning 
 * For example: `./say_hello.sh`
 
