@@ -5,7 +5,7 @@ Run file by adding `./` at the beginning
 
 ## Change a file to be executable 
 1. Look at the file:
-    * `ls -l <filename.sh>
+    * `ls -l <filename.sh`
 1. If this is at the beginning of the file (`-rw-r--r--`), you need to change it to be executable 
 1. Change the file permissions:
     * `chmod 755 <filename.sh>`
