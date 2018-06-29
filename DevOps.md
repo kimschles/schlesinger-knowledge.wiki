@@ -15,8 +15,6 @@
 
 ## Kubernetes 
 * [First Kubernetes Cluster](https://github.com/kimschles/schlesinger-knowledge/wiki/First-K8-Cluster)
-* [Bash Scripting](https://github.com/kimschles/schlesinger-knowledge/wiki/BASH-Scripting)
-* [Chaos Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Chaos-Architecture)
 
 ## Serverless 
 * [Serverless Apps](https://github.com/kimschles/schlesinger-knowledge/wiki/Serverless-Applications)
@@ -26,5 +24,7 @@
 * [Shell Commands](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Commands)
 * [Shell Scripting](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Scripting)
 
+## Misc. 
+* [Chaos Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Chaos-Architecture)
 
 
