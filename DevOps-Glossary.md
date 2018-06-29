@@ -21,8 +21,14 @@ CIDR
 DNS 
 * Domain Name Service  
 
+EBS 
+* Elastic Block Store 
+* [Amazon Elastic Block Store (Amazon EBS) provides persistent block storage volumes for use with Amazon EC2 instances in the AWS Cloud](https://aws.amazon.com/ebs/)
+* AWS
+
 EC2
 * Elastic Cloud Compute
+* AWS 
 
 EKS 
 * Elastic Kubernetes Service 
@@ -32,6 +38,8 @@ EKS
 
 ESB
 * Enterprise Service Bus 
+
+Establish Connection 
 
 FTP 
 * File Transfer Protocol  
@@ -112,6 +120,10 @@ SSH Keys
 
 Subnets 
 * A set of IP addresses within a VPC (?)
+
+Tenancy
+*
+
 
 TCP 
 * Transmission Control Protocol
