@@ -22,8 +22,9 @@
 * [Serverless Apps](https://github.com/kimschles/schlesinger-knowledge/wiki/Serverless-Applications)
 * [Serverless Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Serverless-Architecture)
 
-## Misc. 
+## Shell 
 * [Shell Commands](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Commands)
+* [Shell Scripting](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Scripting)
 
 
 
