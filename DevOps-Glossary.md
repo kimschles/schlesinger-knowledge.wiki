@@ -95,6 +95,10 @@ NAT Gateway
 RBAC 
 * Role based access control 
 
+Route 
+* A route is like an address 
+* A route defines where a packet should go when the IP address is not in the CIDR (network address) space
+
 Route Table 
 * [A set of rules that determines where data packets will be directed](https://searchnetworking.techtarget.com/definition/routing-table)
 
@@ -143,6 +147,10 @@ UDP
 
 VPC 
 * Virtual Private Cloud 
+
+VPC Peering 
+* A way to connect two VPCs using routes and gateways 
+* The VPCs cannot have shared IP spaces. 
 
 VPN Server 
 * Virtual Private Network
