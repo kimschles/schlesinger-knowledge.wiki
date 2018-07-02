@@ -3,7 +3,6 @@ Isn’t there a ‘law’ that describes that principle?
 
 kylecoberly [1:33 PM]
 Goodhart's law
-we weren't perfect about that, but :galvanize: on the whole was fucking _terrible_
 
 kim [1:34 PM]
 I can see how organizations default into making them targets.
