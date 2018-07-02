@@ -3,7 +3,7 @@
 ## Glossary
 * [Dev Glossary](https://github.com/kimschles/schlesinger-knowledge/wiki/Dev-Glossary)
 
-## 
+## Git
 * [Git](https://github.com/kimschles/schlesinger-knowledge/wiki/Git)
 
 ## JavaScript
