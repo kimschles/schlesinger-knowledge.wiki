@@ -7,6 +7,7 @@
 * [IP and DNS](https://github.com/kimschles/schlesinger-knowledge/wiki/IP-and-DNS)
 
 ## Cloud Computing 
+* [Virtual Private Clouds](https://github.com/kimschles/schlesinger-knowledge/wiki/VPC)
 
 ## Docker 
 * [Intro to Docker](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-Docker)
