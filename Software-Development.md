@@ -3,6 +3,9 @@
 ## Glossary
 * [Dev Glossary](https://github.com/kimschles/schlesinger-knowledge/wiki/Dev-Glossary)
 
+## 
+* [Git](https://github.com/kimschles/schlesinger-knowledge/wiki/Git)
+
 ## JavaScript
 * [const, let and var](https://github.com/kimschles/schlesinger-knowledge/wiki/JS-Variable-Keywords)
 * [React](https://github.com/kimschles/schlesinger-knowledge/wiki/React)
