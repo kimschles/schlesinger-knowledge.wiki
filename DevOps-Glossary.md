@@ -30,6 +30,9 @@ EC2
 * Elastic Cloud Compute
 * AWS 
 
+Egress
+* 
+
 EKS 
 * Elastic Kubernetes Service 
 
@@ -40,6 +43,10 @@ ESB
 * Enterprise Service Bus 
 
 Establish Connection 
+* 
+
+etcd 
+* 
 
 FTP 
 * File Transfer Protocol  
@@ -47,11 +54,17 @@ FTP
 * File Transfer Protocol - Data (FTP-DATA) is **port 20** 
 * File Transfer Protocol - Control (FTP) is **port 21** 
 
+Fluentd
+*
+
 GCP 
 * Google Cloud Platform 
 
 GKE 
 * Google Kubernetes Engine 
+
+Helm 
+* 
 
 IAM 
 * Identity Access Management 
@@ -63,6 +76,9 @@ IGW
 * 1 IGW per VPC 
 * Public subnets use as default gateway
 * Private subets use a NAT instance to forward traffic
+
+Ingress 
+* 
 
 IOPS
 * Input/Output Operations per Second  
@@ -83,6 +99,9 @@ MAAS
 
 MFA
 * Multi Factor Authentication
+
+Namespace 
+* 
 
 pid 
 * process identifier 
