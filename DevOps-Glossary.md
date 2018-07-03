@@ -13,6 +13,9 @@ ASG
 * Autoscaling group 
 * AWS 
 
+Bucket 
+*
+
 CIDR 
 * Classless Inter-Domain Routing 
 * Goes at the end of a network address
@@ -31,7 +34,7 @@ EC2
 * AWS 
 
 Egress
-* 
+*   
 
 EKS 
 * Elastic Kubernetes Service 
@@ -42,11 +45,11 @@ EKS
 ESB
 * Enterprise Service Bus 
 
-Establish Connection 
+Established Connection 
 * 
 
 etcd 
-* 
+* A key-value store 
 
 FTP 
 * File Transfer Protocol  
@@ -55,7 +58,7 @@ FTP
 * File Transfer Protocol - Control (FTP) is **port 21** 
 
 Fluentd
-*
+* An open source project that allows for logs to be recorded 
 
 GCP 
 * Google Cloud Platform 
@@ -64,7 +67,7 @@ GKE
 * Google Kubernetes Engine 
 
 Helm 
-* 
+* The Kubernetes package manager  
 
 IAM 
 * Identity Access Management 
@@ -78,7 +81,8 @@ IGW
 * Private subets use a NAT instance to forward traffic
 
 Ingress 
-* 
+* How traffic enters a network
+* In AWS, who is allowed ingress is determined through security groups 
 
 IOPS
 * Input/Output Operations per Second  
@@ -145,8 +149,9 @@ Subnets
 * A set of IP addresses within a VPC (?)
 
 Tenancy
-*
-
+* [Tenancy determines who is the owner of the resource](https://theithollow.com/2017/10/16/understanding-aws-tenancy/), in AWS it refers to the actual hardware. 
+* In AWS, shared tenancy means that many customers will share the same hardware 
+* Dedicated tenancy means that you can have hardware that is yours only, but it costs a lot of money 
 
 TCP 
 * Transmission Control Protocol

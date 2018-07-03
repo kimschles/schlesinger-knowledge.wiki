@@ -1,8 +1,11 @@
 Virtual Private Network 
 
+A VPC is private subsection of AWS or GCP that you control. You decide who can access the resources you put in your VPC.
+
+
 [An Introduction to Amazon VPC: Private Islands for Rent](https://www.youtube.com/watch?v=aMSWlV4whSg)
 
-A VPC is like renting a private island from Amazon
+A VPC is like renting a private island from Amazon. 
 
 ### VPC 
 * Self-contained: You get a CIDR of your choosing 
@@ -53,7 +56,7 @@ A VPC is like renting a private island from Amazon
 * SSL and SSL termination
 * High availability and failover 
 
-
+ 
 
 NAT 
 Private 
