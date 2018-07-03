@@ -25,6 +25,8 @@
 * [Shell Commands](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Commands)
 * [Shell Scripting](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Scripting)
 
+## [Git](https://github.com/kimschles/schlesinger-knowledge/wiki/Git)
+
 ## Misc. 
 * [Chaos Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Chaos-Architecture)
 
