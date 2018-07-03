@@ -1,4 +1,37 @@
+## Git Docs 
+* `git --help` 
+* `git help -a`
+
+## Seeing The Commit History (yours and the team's)
+* `git status` 
 * `git log --oneline`
 * `git log --oneline --all` 
 * `git log --oneline --all --decorate` 
+
+## Merge 
+
+## Rebase 
+
+`rebase` 
+`rebase -i` <- This one gives you options and explanations. :) 
+
+## Merge vs. Rebase 
+* A merge preserves your branch history, while rebase does not. 
+* A merge is useful for combining changes that are public 
+* Rebase is good for combining changes that are only on your machine 
+
+## Fetch vs. Pull 
+
+## Learning Resources: 
+
+* https://learngitbranching.js.org/ 
+  * Find `rebase` under ‘Advanced Topics’ 
+* https://www.shortcutfoo.com/app/dojos/git
+* https://www.youtube.com/watch?v=tukOm3Afd8s
+* https://www.youtube.com/watch?v=dO9BtPDIHJ8
+* https://www.youtube.com/watch?v=SxzjZtJwOgo
+
+
+
+
 
