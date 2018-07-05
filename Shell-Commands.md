@@ -60,6 +60,7 @@
   * note: use `-d` for anything other than OSX  
 
 * See the route tables on your machine
+
 `netstat -rn`   
 
 `curl` 

@@ -14,7 +14,7 @@ ASG
 * AWS 
 
 Bucket 
-*
+* 
 
 CIDR 
 * Classless Inter-Domain Routing 
@@ -33,7 +33,7 @@ EC2
 * Elastic Cloud Compute
 * AWS 
 
-Egress
+Egress Controller 
 *   
 
 EKS 
@@ -80,9 +80,10 @@ IGW
 * Public subnets use as default gateway
 * Private subets use a NAT instance to forward traffic
 
-Ingress 
+Ingress Controller 
 * How traffic enters a network
 * In AWS, who is allowed ingress is determined through security groups 
+* 
 
 IOPS
 * Input/Output Operations per Second  
@@ -93,6 +94,9 @@ IP Address
 
 KOPS 
 * Kubernetes Operations 
+
+KMS 
+* AWS Key Management Service 
 
 Load Balancer 
 * AWS = elastic load balancer (elb)
@@ -107,11 +111,17 @@ MFA
 Namespace 
 * 
 
+nginx 
+* A web server that can also be used as a reverse proxy, load balancer, mail proxy or HTTP cache 
+
 pid 
 * process identifier 
 
 NAT Gateway 
 * Network Address Translation 
+* [The purpose of a NAT gateway is to allow instances in a private subnet to communicate with the internet or other AWS or GCP services](https://github.com/awsdocs/amazon-vpc-user-guide/blob/master/doc_source/vpc-nat-gateway.md)
+* It's like a broker: it handles the traffic from the private subnet to the internet 
+* NAT gateways reside in a public subnet 
 * A VPC component that allows private subnets to communicate with the internet 
 * Egress only 
 
@@ -130,6 +140,12 @@ SDN
 
 Security Group 
 * [A virtual firewall that controlls inbound and outbound traffic](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_SecurityGroups.html)
+* Security groups control inbound and outbound traffic through an instance 
+
+Sed 
+* stream editor
+* a non-interactive CLI text editor 
+* Related to `grep` 
 
 SFTP server 
 * SSH File Transfer Protocol
@@ -148,14 +164,20 @@ SSH Keys
 Subnets 
 * A set of IP addresses within a VPC (?)
 
+TCP 
+* Transmission Control Protocol
+* Good for reliable exchanges where you want all packets to arrive at the other end 
+
+Telnet 
+* A network protocol that lets a user on one computer login to another computer that is on the same network 
+* `telnet <ip address or network address> <port>`
+
 Tenancy
 * [Tenancy determines who is the owner of the resource](https://theithollow.com/2017/10/16/understanding-aws-tenancy/), in AWS it refers to the actual hardware. 
 * In AWS, shared tenancy means that many customers will share the same hardware 
 * Dedicated tenancy means that you can have hardware that is yours only, but it costs a lot of money 
 
-TCP 
-* Transmission Control Protocol
-* Good for reliable exchanges where you want all packets to arrive at the other end 
+TLS
 
 Trunk Based Development 
 * A CI/CD practice 
