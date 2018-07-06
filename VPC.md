@@ -2,7 +2,6 @@ Virtual Private Network
 
 A VPC is private subsection of AWS or GCP that you control. You decide who can access the resources you put in your VPC.
 
-
 [An Introduction to Amazon VPC: Private Islands for Rent](https://www.youtube.com/watch?v=aMSWlV4whSg)
 
 A VPC is like renting a private island from Amazon. 
@@ -55,12 +54,45 @@ A VPC is like renting a private island from Amazon.
 * Expose different ports outside vs. inside
 * SSL and SSL termination
 * High availability and failover 
-
  
+### NAT 
+* Private Egrees
+* Maps a private network to a public address
+* Allows information from the private subnet to go out to the internet 
+* Often used to reach out for `git`, `apt/yum` 
 
-NAT 
-Private 
-### Routing Tables 
+## Private Subnet 
+* Instances only have private addresses 
+* Ingress is through an ELB 
+* Egress ithrough a NAT gateway 
+* You can lock it down more through: 
+    * Networks ACLs
+    * Security Groups 
+
+### Routing Tables
+* Like a Concierge: showing people different places
+* How traffic gets from place to place
+* VPC CIDR is local by default 
+* You need private and public routing tables 
+    * Public: `0.0.0.0/0` is attached to your IGW
+    * Private: `0.0.0.0/0` is attached to your NAT Gatewat
+* There is one route table associated with a subnet
+* The can be many subnets with the same route table 
+
 ### Network ACLs 
+* Like a front gate
+* Controls access to a subnet
+* Default allows all users 
+
 ### Security Groups
+* Like a door lock
+* Instance based (like each instance is a door)
+* Associated with a network interface
+* Ingress _and_ egress
+    * tcp, udp, icmp ports
+    * SG or specific CIDR
+* Stateful
+* Principle of least privilege 
+* Port-based or role-based
+
 ### Advanced Topics 
