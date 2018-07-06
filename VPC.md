@@ -21,7 +21,7 @@ A VPC is like renting a private island from Amazon.
 * This is like the channel that takes you from your island to the ocean 
 * All communication with the internet happens through IGW 
 * One IGW per VPC 
-* Public wubnets use as default gateway 
+* Public subnets use as default gateway 
 * Private subnets use a NAT gateway to send traffic to the IGW 
 
 ## Subnets
