@@ -33,6 +33,7 @@
 * [CSS Grid](https://github.com/kimschles/schlesinger-knowledge/wiki/CSS-Grid)
 
 ## How the Internet Works 
+* [How the Internet Works](https://github.com/kimschles/schlesinger-knowledge/wiki/How-The-Internet-Works)
 * [IP Addresses and DNS Servers](https://github.com/kimschles/schlesinger-knowledge/wiki/IP-and-DNS)
 
 ## Misc.
