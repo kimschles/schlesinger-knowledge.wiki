@@ -72,6 +72,11 @@ Helm
 IAM 
 * Identity Access Management 
 
+ICMP
+* Internet Control Message Protocol 
+* Low level support for IP: error messages, routing help, debugging tools
+
+
 IGW
 * [Internet Gateway](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) 
 * A VPC component that lets a public subnet in the VPC to communicate with the internet 
@@ -88,9 +93,14 @@ Ingress Controller
 IOPS
 * Input/Output Operations per Second  
 
+IP 
+* Internet protocol
+* Routes data packets from one machine to another
+
 IP Address 
 * Internet Protocol Address 
 * A number which identifies a piece of hardware on a network 
+
 
 KOPS 
 * Kubernetes Operations 
@@ -167,6 +177,9 @@ Subnets
 TCP 
 * Transmission Control Protocol
 * Good for reliable exchanges where you want all packets to arrive at the other end 
+
+TCP/IP
+* A protocol suite: multiple protocols work together to ensure reliable data transfer
 
 Telnet 
 * A network protocol that lets a user on one computer login to another computer that is on the same network 
