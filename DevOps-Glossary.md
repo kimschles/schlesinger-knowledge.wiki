@@ -13,6 +13,10 @@ ASG
 * Autoscaling group 
 * AWS 
 
+ARP 
+* Address Resolution Protocol
+* Translates IP addresses to hardware addresses
+
 Bucket 
 * 
 
@@ -75,8 +79,10 @@ HPA
 IAM 
 * Identity Access Management 
 
-id_rsa
-* 
+ICMP
+* Internet Control Message Protocol 
+* Low level support for IP: error messages, routing help, debugging tools
+
 
 IGW
 * [Internet Gateway](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) 
@@ -94,9 +100,14 @@ Ingress Controller
 IOPS
 * Input/Output Operations per Second  
 
+IP 
+* Internet protocol
+* Routes data packets from one machine to another
+
 IP Address 
 * Internet Protocol Address 
 * A number which identifies a piece of hardware on a network 
+
 
 KOPS 
 * Kubernetes Operations 
@@ -173,6 +184,12 @@ Subnets
 TCP 
 * Transmission Control Protocol
 * Good for reliable exchanges where you want all packets to arrive at the other end 
+* Full duplex, error-corrected conversations between two machines 
+
+TCP/IP
+* A protocol suite: multiple protocols work together to ensure reliable data transfer
+![](https://docs.google.com/drawings/d/e/2PACX-1vR1K--MNOMYTax452zrzhKAkuy6CxLQQ93MuXbRceO-ASOVACbaPBTh5jJaAsdIjgelFhvhnehqulyE/pub?w=960&amp;h=720)
+
 
 Telnet 
 * A network protocol that lets a user on one computer login to another computer that is on the same network 
@@ -194,6 +211,7 @@ Trunk Based Development
 UDP 
 * User Datagram Protocol
 * 'Fire and Forget' 
+* Unverified, one-way data delivery 
 * Fast, but unreliable. Packets are lost
 * Used for videochat, audio, video games
 
