@@ -69,8 +69,14 @@ GKE
 Helm 
 * The Kubernetes package manager  
 
+HPA
+* Kubernetes: Horizontal Pod Autoscaler
+
 IAM 
 * Identity Access Management 
+
+id_rsa
+* 
 
 IGW
 * [Internet Gateway](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) 
