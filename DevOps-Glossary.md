@@ -13,6 +13,10 @@ ASG
 * Autoscaling group 
 * AWS 
 
+ARP 
+* Address Resolution Protocol
+* Translates IP addresses to hardware addresses
+
 Bucket 
 * 
 
@@ -177,6 +181,7 @@ Subnets
 TCP 
 * Transmission Control Protocol
 * Good for reliable exchanges where you want all packets to arrive at the other end 
+* Full duplex, error-corrected conversations between two machines 
 
 TCP/IP
 * A protocol suite: multiple protocols work together to ensure reliable data transfer
@@ -201,6 +206,7 @@ Trunk Based Development
 UDP 
 * User Datagram Protocol
 * 'Fire and Forget' 
+* Unverified, one-way data delivery 
 * Fast, but unreliable. Packets are lost
 * Used for videochat, audio, video games
 
