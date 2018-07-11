@@ -22,6 +22,9 @@
 
 ## Fetch vs. Pull 
 
+## Finding the sha of a particular branch or commit 
+* `git show-ref` 
+
 ## Learning Resources: 
 
 * https://learngitbranching.js.org/ 
