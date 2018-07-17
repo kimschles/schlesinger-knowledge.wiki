@@ -5,7 +5,7 @@ _From [Get Docker CE for Debian](https://docs.docker.com/install/linux/docker-ce
 `curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -`
 
 ### Step 2: Pull down GPG key for the repo we’re going to add 
-`curl -fsSL https://dow nload.d ocker.co m/lin ux/ubuntu/gpg | sudo apt- key add -`
+
 
 ### Step 3: 
 `sudo add-apt-repository \
