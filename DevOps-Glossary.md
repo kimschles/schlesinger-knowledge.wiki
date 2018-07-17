@@ -25,6 +25,13 @@ CIDR
 * Goes at the end of a network address
 * `192.168.0.0/24` <- This is a 24 bit CIDR 
 
+Cluster 
+* Where AWS containers run
+
+Cloud Hosting 
+* Hosting is spread across multiple servers that someone else monitors and controls 
+* Computer resources are shared with others 
+
 DNS 
 * Domain Name Service  
 
@@ -73,6 +80,11 @@ GKE
 Helm 
 * The Kubernetes package manager  
 
+Hosted Databases
+* One server is reserved for your company only 
+* The server may be located in your office, or at an off-site datacenter 
+* Your company is responsible for managing and monitoring the hardware 
+
 HPA
 * Kubernetes: Horizontal Pod Autoscaler
 
@@ -108,7 +120,6 @@ IP Address
 * Internet Protocol Address 
 * A number which identifies a piece of hardware on a network 
 
-
 KOPS 
 * Kubernetes Operations 
 
@@ -122,8 +133,16 @@ Load Balancer
 MAAS 
 * Metal as a Service 
 
-MFA
+Managed Hosting
+* You have a dedicated server in a remote location
+* A different company (a managed services provider) takes care of the monitoring and upkeep of the server hardware 
+
+ MFA
 * Multi Factor Authentication
+
+mTLS 
+* Mutual TLS authentication 
+* 
 
 Namespace 
 * 
@@ -168,6 +187,9 @@ SFTP server
 * SSH File Transfer Protocol
 * A network protocol that allows for file access, transfer and management over any reliable datastream 
 
+SOA
+* Service Oriented Architecture 
+
 SSH 
 * Secure Shell Protocol 
 * The protocol allows for secure system admin and file transfers over an unsecure network. 
@@ -191,7 +213,7 @@ TCP/IP
 ![](https://docs.google.com/drawings/d/e/2PACX-1vR1K--MNOMYTax452zrzhKAkuy6CxLQQ93MuXbRceO-ASOVACbaPBTh5jJaAsdIjgelFhvhnehqulyE/pub?w=960&amp;h=720)
 
 
-Telnet 
+[Telnet](https://www.extrahop.com/platform/protocols/telnet/) 
 * A network protocol that lets a user on one computer login to another computer that is on the same network 
 * `telnet <ip address or network address> <port>`
 

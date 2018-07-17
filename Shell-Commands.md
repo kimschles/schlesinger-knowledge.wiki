@@ -63,6 +63,11 @@
 
 `netstat -rn`   
 
+* SSH into an ubuntu server on port 2222 
+`ssh -i <key> ubuntu@<address> -p 2222 -vvvv` 
+
+
+
 `curl` 
 
 `wget` 

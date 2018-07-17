@@ -11,9 +11,9 @@
 ## Merge 
 
 ## Rebase 
-
-`rebase` 
-`rebase -i` <- This one gives you options and explanations. :) 
+* `rebase` 
+* `rebase -i` <- This one gives you options and explanations. :) 
+* Usually, the command is `git merge -i origin/master` 
 
 ## Merge vs. Rebase 
 * A merge preserves your branch history, while rebase does not. 

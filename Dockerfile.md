@@ -43,3 +43,13 @@
 
 `RUN` vs `EXEC` 
 * [Docker Run vs. Exec](https://hackernoon.com/docker-run-vs-exec-deep-dive-into-their-differences-19a1041735a3)
+
+`EXPOSE` 
+* The port on which the container listens for connetions 
+* Apache Web Server: `EXPOSE 80` 
+* MongoDB: `EXPOSE 27017` 
+
+IP Address is like an address 
+A port is like a mailbox in an apartment building 
+
+Like a telephone switchboard. A port is like the jack
