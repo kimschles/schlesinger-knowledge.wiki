@@ -17,6 +17,15 @@ ARP
 * Address Resolution Protocol
 * Translates IP addresses to hardware addresses
 
+Booting 
+* Starting up a computer
+* Short for 'bootstrapping' because the computer has to pull itself up by its bootstraps 
+* In the boot process, the computer has to 
+    * find, load and run bootstrap code 
+    * find, load and run the OS kernel
+    * Run startup scripts and system daemons
+    * Maintain processes and manage system state transitions 
+
 Bucket 
 * 
 
@@ -58,6 +67,9 @@ ESB
 
 Established Connection 
 * 
+
+/etc
+* In linux, a directory that contains configuration files
 
 etcd 
 * A key-value store 
@@ -186,6 +198,11 @@ Sed
 SFTP server 
 * SSH File Transfer Protocol
 * A network protocol that allows for file access, transfer and management over any reliable datastream 
+
+Sha
+* Secure Hash Algorithm 
+* A cryptographic has function that accepts input and returns a 20-byte value, usually a string that is 40 digits in length 
+* Example: `8b6b83e8369b718e90a3d7e2a003dc6eff99ff99`
 
 SOA
 * Service Oriented Architecture 
