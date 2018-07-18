@@ -41,6 +41,9 @@ Cloud Hosting
 * Hosting is spread across multiple servers that someone else monitors and controls 
 * Computer resources are shared with others 
 
+CVE 
+* Common vulnerabilities and exposures 
+
 DNS 
 * Domain Name Service  
 
@@ -107,6 +110,9 @@ ICMP
 * Internet Control Message Protocol 
 * Low level support for IP: error messages, routing help, debugging tools
 
+Idempotent
+* An operation is idempotent when if it is called twice with the same input, there are no side-effects. 
+* [Idempotent operations are often used in the design of network protocols, where a request to perform an operation is guaranteed to happen at least once, but might also happen more than once. If the operation is idempotent, then there is no harm in performing the operation two or more times.](https://stackoverflow.com/questions/1077412/what-is-an-idempotent-operation)
 
 IGW
 * [Internet Gateway](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) 
@@ -176,12 +182,22 @@ NAT Gateway
 RBAC 
 * Role based access control 
 
+Reverse Proxy 
+* A server that gets requests from the internet and forwards them to a web server in an internal network. The server responds and the reverse proxy returns the servers response to the client 
+* Using a reverse proxy lets you hide the location of your origin server 
+
 Route 
 * A route is like an address 
 * A route defines where a packet should go when the IP address is not in the CIDR (network address) space
 
 Route Table 
 * [A set of rules that determines where data packets will be directed](https://searchnetworking.techtarget.com/definition/routing-table)
+
+RPM 
+* RPM Package Manager 
+* Orginally, Red Hat Package Manager 
+* uses the `.rpm` extension 
+
 
 SDN 
 * Software Defined Networking 
