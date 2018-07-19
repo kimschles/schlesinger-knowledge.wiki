@@ -198,6 +198,11 @@ RPM
 * Orginally, Red Hat Package Manager 
 * uses the `.rpm` extension 
 
+RSA Encryption
+* Rivest–Shamir–Adleman, AKA RSA 
+* The encryption key is public
+* The decryption key is private 
+* An example of asymmetric d/encryption
 
 SDN 
 * Software Defined Networking 
@@ -235,6 +240,15 @@ SSH Keys
 
 Subnets 
 * A set of IP addresses within a VPC (?)
+
+SNS
+* AWS: Simple Notification Service 
+* Publish/Subscribe Messaging 
+* A message that is published on a topic is delivered to all the topic's subscribers 
+
+SQS 
+* AWS: Simple Queue Service 
+* A way to have a message queue for multiple microservices 
 
 TCP 
 * Transmission Control Protocol
