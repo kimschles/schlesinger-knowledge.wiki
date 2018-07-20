@@ -11,7 +11,7 @@ _Neeraj Poddar from Aspen Mesh: July 19, 2018_
     * The proxy lives in the same node as the app
     * The sidecar should be compact 
 
-### Managing Microservices with Isio 
+### Managing Microservices with Istio 
 https://istio.io/docs/concepts/what-is-istio/overview/
 ![](https://istio.io/docs/concepts/what-is-istio/img/overview/arch.svg)
 
