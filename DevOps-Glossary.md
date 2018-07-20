@@ -34,6 +34,9 @@ CIDR
 * Goes at the end of a network address
 * `192.168.0.0/24` <- This is a 24 bit CIDR 
 
+Circuit Breaking
+* Limiting the damage a failure can do to a system 
+
 Cluster 
 * Where AWS containers run
 
@@ -144,12 +147,21 @@ KOPS
 KMS 
 * AWS Key Management Service 
 
+Kuberenetes 
+* Will take a container and decide which computer it will run on 
+* _a lot_ of other things 
+
 Load Balancer 
 * AWS = elastic load balancer (elb)
     * distributes incoming traffic across different resources (zones, EC2 instances, containers, IP addresses)
 
 MAAS 
 * Metal as a Service 
+
+MAC Address
+* Media Access control address
+* A unique ID assigned to a network interface controller (NIC) so that communication can occur on the data link layer
+* To findout your MAC address on OSX, run this command: `ifconfig en1 | awk '/ether/{print $2}'` 
 
 Managed Hosting
 * You have a dedicated server in a remote location
@@ -239,7 +251,8 @@ SSH Keys
 * [What Are SSH Keys?](https://jumpcloud.com/blog/what-are-ssh-keys/)
 
 Subnets 
-* A set of IP addresses within a VPC (?)
+* A set of IP addresses within a VPC
+* The subnet `10.4.4.0/24` means every IP from `10.4.4.0` to `10.4.4.255`
 
 SNS
 * AWS: Simple Notification Service 

@@ -14,3 +14,20 @@
     * Escape/crop rotation 
 
 ### Collaboration        
+* Bonding social capital: the type of social capital you develop by working closely with an insulated group
+* Bridging social capital: the type of social capital you develop by working with people at the fringe of your network 
+* Most major projects require both 
+* In solving challenging problems, diverse teams trump a team of people who are have a similar skill-set. 
+> When deliberating with a group, then, we should be seeking out people who think differently, who have different experiences and training, and who look different. Those people may bring fresh and useful ideas to the table; even if they do not, they'll bring out the best in us -- even if only by making us feel awkward and forcing us to shape up. That messy, challenging process is one we should embrace. (p. 49)
+
+4 Lessons to Remember While Working with a Diverse Team: 
+1. Remember: We tend to form teams of people who look, sound and think like ourselves
+1. Some of the most valuable connections we have are people who can connect different teams together 
+1. Remind yourself that tension is beneficial 
+1. The mess of a diverse group is good for the project. 
+
+### Workplaces 
+* The _empowered office_ is a model where employees have ownership and control over their workspace. The is extreme reconfigurability 
+* Example: Building 20 at MIT 
+    * People from many different disciplines were in the space 
+> The office is a highly personal tool shop, often the home of the soul (T. George Harris \)

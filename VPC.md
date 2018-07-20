@@ -5,7 +5,6 @@ A VPC is private subsection of AWS or GCP that you control. You decide who can a
 All info from these notes is from a presentation by Sarah Zelechoski: [An Introduction to Amazon VPC: Private Islands for Rent](https://www.youtube.com/watch?v=aMSWlV4whSg)
 
 _New materials!_
-* Julia Evans post on [Container Networking](https://jvns.ca/blog/2016/12/22/container-networking/)
 * https://www.digitalocean.com/community/tutorials/an-introduction-to-networking-terminology-interfaces-and-protocols
 
 A VPC is like renting a private island from Amazon. 
