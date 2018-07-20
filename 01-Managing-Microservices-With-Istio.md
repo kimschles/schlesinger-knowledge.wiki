@@ -2,7 +2,7 @@
 _Neeraj Poddar from Aspen Mesh: July 19, 2018_ 
 
 ### Service Mesh Definition
-* A service mesh is a magical routing layer for microservices. The mesh provides service discovery, load balancing,encryption, auth and support 
+* A service mesh is a magical routing layer for microservices. The mesh provides service discovery, load balancing, encryption, auth and support 
 * An infrastructure layer that handles communications between your applications (microservices)
 
 ### Architectural Options
