@@ -30,4 +30,14 @@
 * The _empowered office_ is a model where employees have ownership and control over their workspace. The is extreme reconfigurability 
 * Example: Building 20 at MIT 
     * People from many different disciplines were in the space 
-> The office is a highly personal tool shop, often the home of the soul (T. George Harris \)
+> The office is a highly personal tool shop, often the home of the soul (T. George Harris )
+
+### Improvisation
+* Improvising forces you to move out of conscious thought and to listen, observe and respond to your environment 
+* Calculate the risk/reward calculation before deciding to improvise 
+
+To improvise successfully, use these guidelines: 
+1. Practice 
+1. Be willing to enter a messy situation (The habit of yes)
+1. Listen
+1. Be willing to let go and take risks 
