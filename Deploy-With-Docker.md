@@ -14,3 +14,13 @@ To get the container id
 
 To stop a container 
 * `docker conatiner stop <ID_HERE>`
+
+
+port transformation
+80:3000
+host first: then container
+
+-P vs -p 
+-d 
+
+in a Dockerfile, exec makes the process you specify pid 1 
