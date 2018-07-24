@@ -68,15 +68,3 @@
 
 * add read permissions to all users (owner/user, group, others)
 `chmod a+r` 
-
-
-
-`curl` 
-
-`wget` 
-
-`telnet` 
-
-`dig` 
-
-`awk` 
