@@ -98,6 +98,9 @@ GKE
 Helm 
 * The Kubernetes package manager  
 
+HPA 
+*
+
 Hosted Databases
 * One server is reserved for your company only 
 * The server may be located in your office, or at an off-site datacenter 
@@ -179,6 +182,30 @@ Namespace
 
 nginx 
 * A web server that can also be used as a reverse proxy, load balancer, mail proxy or HTTP cache 
+
+pem file
+* A way to record keys and certificates for SSL
+* Example: 
+```-----BEGIN ENCRYPTED PRIVATE KEY-----
+MIIFDjBABgkqhkiG9w0BBQ0wMzAbBgkqhkiG9w0BBQwwDg
+MBQGCCqGSIb3DQMHBAgD1kGN4ZslJgSCBMi1xk9jhlPxPc
+9g73NQbtqZwI+9X5OhpSg/2ALxlCCjbqvzgSu8gfFZ4yo+
+A .... MANY LINES LIKE THAT ....
+X0R+meOaudPTBxoSgCCM51poFgaqt4l6VlTN4FRpj+c/Wc
+blK948UAda/bWVmZjXfY4Tztah0CuqlAldOQBzu8TwE7WD
+H0ga/iLNvWYexG7FHLRiq5hTj0g9mUPEbeTXuPtOkTEb/0
+GEs=
+-----END ENCRYPTED PRIVATE KEY-----
+-----BEGIN CERTIFICATE-----
+MIIDXTCCAkWgAwIBAgIJAJC1HiIAZAiIMA0GCSqGSIb3Df
+BAYTAkFVMRMwEQYDVQQIDApTb21lLVN0YXRlMSEwHwYDVx
+aWRnaXRzIFB0eSBMdGQwHhcNMTExMjMxMDg1OTQ0WhcNMT
+A .... MANY LINES LIKE THAT ....
+JjyzfN746vaInA1KxYEeI1Rx5KXY8zIdj6a7hhphpj2E04
+C3Fayua4DRHyZOLmlvQ6tIChY0ClXXuefbmVSDeUHwc8Yu
+B7xxt8BVc69rLeHV15A0qyx77CLSj3tCx2IUXVqRs5mlSb
+vA==
+-----END CERTIFICATE-----```
 
 pid 
 * process identifier 
@@ -262,6 +289,13 @@ SNS
 SQS 
 * AWS: Simple Queue Service 
 * A way to have a message queue for multiple microservices 
+
+.tar 
+* tar is short for Tape Archive 
+* tar is a file format used to store multiple files in just one
+* used to archive and send multiple files over the internet 
+* open a tar file: `tar -xvf file.tar` 
+* make a tar.GZ file: `tar -czvf name-of-archive.tar.gz /path/to/folder-or-file` 
 
 TCP 
 * Transmission Control Protocol

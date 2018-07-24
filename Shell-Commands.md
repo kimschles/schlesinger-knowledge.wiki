@@ -66,6 +66,9 @@
 * SSH into an ubuntu server on port 2222 
 `ssh -i <key> ubuntu@<address> -p 2222 -vvvv` 
 
+* add read permissions to all users (owner/user, group, others)
+`chmod a+r` 
+
 
 
 `curl` 

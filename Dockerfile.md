@@ -1,6 +1,10 @@
 ## Directives 
 [Dockerfile Gotchas](http://kimh.github.io/blog/en/docker/gotchas-in-writing-dockerfile-en/)
 
+`FROM`
+* Sets the base image for the rest of the Dockerfile instructions 
+* Sets up the envioronment: node.js, ruby, java, etc. 
+
 `COPY` 
 * [The COPY instruction copies new files or directories from <src> and adds them to the filesystem of the container at the path <dest>.](https://docs.docker.com/engine/reference/builder/#copy)
 * copy directories or files from the source and add them to the destination container's filesystem 
@@ -37,6 +41,7 @@
 
 `RUN` 
 * create a new container, start it and run a process in it
+* this command will run the commands in a new layer on top of the current image and commit the results
 
 `EXEC` 
 * when you want to run a command in an existing container 
@@ -52,4 +57,7 @@
 IP Address is like an address 
 A port is like a mailbox in an apartment building 
 
-Like a telephone switchboard. A port is like the jack
+Like a telephone switchboard. A port is like the jack.
+
+`ARG` 
+* Allows the developer to set values during the `docker build` process 
