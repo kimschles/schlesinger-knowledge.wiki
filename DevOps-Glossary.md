@@ -44,6 +44,12 @@ Cloud Hosting
 * Hosting is spread across multiple servers that someone else monitors and controls 
 * Computer resources are shared with others 
 
+Cloud Native Technologies 
+* 
+
+CNAME 
+* 
+
 CVE 
 * Common vulnerabilities and exposures 
 
@@ -158,6 +164,9 @@ Load Balancer
 * AWS = elastic load balancer (elb)
     * distributes incoming traffic across different resources (zones, EC2 instances, containers, IP addresses)
 
+LPAP 
+* 
+
 MAAS 
 * Metal as a Service 
 
@@ -178,10 +187,13 @@ mTLS
 * 
 
 Namespace 
-* 
+* When things share a name that indicates where the resource belongs. For example, `dev/`, `prod/`
 
 nginx 
 * A web server that can also be used as a reverse proxy, load balancer, mail proxy or HTTP cache 
+
+orthogonal
+* of or involving right angles; at right angles.
 
 pem file
 * A way to record keys and certificates for SSL
@@ -207,8 +219,13 @@ B7xxt8BVc69rLeHV15A0qyx77CLSj3tCx2IUXVqRs5mlSb
 vA==
 -----END CERTIFICATE-----```
 
+persistant volumes
+*
+
 pid 
 * process identifier 
+
+POSIX 
 
 NAT Gateway 
 * Network Address Translation 
@@ -247,6 +264,9 @@ Runbook
 * A set of instructions for what to do when something goes wrong with an application or service 
 * An operation manual for what to do when you are paged
 
+scm
+* source control manager like github or bitbucket 
+
 SDN 
 * Software Defined Networking 
 
@@ -258,6 +278,9 @@ Sed
 * stream editor
 * a non-interactive CLI text editor 
 * Related to `grep` 
+
+semver
+* 
 
 SFTP server 
 * SSH File Transfer Protocol
@@ -294,6 +317,9 @@ SQS
 * AWS: Simple Queue Service 
 * A way to have a message queue for multiple microservices 
 
+ssid
+* 
+
 .tar 
 * tar is short for Tape Archive 
 * tar is a file format used to store multiple files in just one
@@ -321,12 +347,16 @@ Tenancy
 * Dedicated tenancy means that you can have hardware that is yours only, but it costs a lot of money 
 
 TLS
+*
 
 Trunk Based Development 
 * A CI/CD practice 
 * An approach designed to let teams avoid 'merge hell' 
 * Devs work on code in a single branch called 'trunk' (AKA master)
 * Resource: [Trunk Based Development](https://trunkbaseddevelopment.com/5-min-overview/)
+
+TTY 
+* 
 
 UDP 
 * User Datagram Protocol
