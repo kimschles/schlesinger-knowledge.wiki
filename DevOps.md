@@ -16,7 +16,9 @@
 * [Dockerfile Directives](https://github.com/kimschles/schlesinger-knowledge/wiki/Dockerfile)
 
 ## Kubernetes 
+* [Kubernetes Glossary]()
 * [First Kubernetes Cluster](https://github.com/kimschles/schlesinger-knowledge/wiki/First-K8-Cluster)
+* [Kubernetes is a Platform Platform](https://github.com/kimschles/schlesinger-knowledge/wiki/Kubernetes-Platform)
 
 ## Microservices 
 * [Intro to Microservices](https://github.com/kimschles/schlesinger-knowledge/wiki/00-Intro-to-Microservices)
