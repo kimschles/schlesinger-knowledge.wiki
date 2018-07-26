@@ -1,5 +1,7 @@
 ## Kubernetes is a Platform Platform
+
 _ Joe Beda, CTO Heptio_ 
+
 Gluecon: May 16, 2018 
 
 ### What is Kubernetes? 
