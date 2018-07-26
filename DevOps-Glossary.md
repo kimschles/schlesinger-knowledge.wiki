@@ -243,6 +243,10 @@ RSA Encryption
 * The decryption key is private 
 * An example of asymmetric d/encryption
 
+Runbook
+* A set of instructions for what to do when something goes wrong with an application or service 
+* An operation manual for what to do when you are paged
+
 SDN 
 * Software Defined Networking 
 

@@ -37,3 +37,24 @@
   * force the push unless there are _a lot_ of changes
 * `cherrypick`
   * To pull in changes from a specific commit
+
+## Tests 
+(in order from quick to slow)
+* Unit tests- test something small and isolated quickly
+* Integration tests- test that your units work together correctly (in modern front-end stuff, this would be any kind of component test)
+* Acceptance test- test that the software meets business requirements
+* e2e test- test the software from the perspective of a user
+* manual test- a QA person running the software by hand
+* user acceptance testing - actual users of your software following test scripts
+* acceptance is usually the boundary between automation and manual
+
+### Automated Tests
+* parameterized tests can be done at any level, and involve a table of inputs mapped to known outputs: they each get fed into the test suite one after the other
+  *  helpful when you have like dozens or hundreds of boundary conditions
+* theory tests are tests that exhaust every possible combination of inputs and outputs to prove that something will unconditionally work
+* generative tests are where the computer randomly picks the inputs for you
+  * those can be deterministic (meaning that you generate them once, but it uses the same ones every time) or not 
+* pairwise tests are for things that have too many possible combinations (usually because they have a fuck ton of inputs), so you test different pairs of inputs at different boundary conditions
+
+### Non-Functional Tests
+* most notably smoke testing (does it turn on?), performance testing (is it fast enough?), load testing (at what load will it break?), security testing (is it hackable?), stress testing (how much load can it handle all at once?), and usability testing (can our users figure this out?)
