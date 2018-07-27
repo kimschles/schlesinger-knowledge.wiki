@@ -13,6 +13,9 @@
 * _Messy: The Power of Disorder to Transform Our Lives_ by Tim Harford
 * _Reset : My Fight for Inclusion and Lasting Change_ by Ellen K. Pao
 * _So You Want to Talk About Race_ by Ijeoma Oluo
+* _Mating in Captivity_ by Ester Perel
+* _Around the Way Girl_ by Taraji P. Henson
+* (_Distributed Systems Observability: A Guide To Building Robust Systems_ by Cindy Sridharan)[]
 
 ### Fiction
 
