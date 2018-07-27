@@ -2,7 +2,7 @@
 * [DevOps Learning Materials](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Learning-Materials.md)
 * [Intro to DevOps](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-DevOps.md)
 * [DevOps Glossary](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Glossary)
-
+* [Distributed Systems Observability: A Guide To Building Robust Systems](https://github.com/kimschles/schlesinger-knowledge/wiki/Distributed-Systems-Observability)
 ## Networking
 * [How the Internet Works](https://github.com/kimschles/schlesinger-knowledge/wiki/How-The-Internet-Works)
 * [IP and DNS](https://github.com/kimschles/schlesinger-knowledge/wiki/IP-and-DNS)
