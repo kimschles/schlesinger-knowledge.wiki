@@ -74,6 +74,8 @@ EKS
 [Ephemeral Environments](http://enterprisedevops.org/article/ephemeral-environment-why-what-how-and-where)
 * Temporary environments that are created and destroyed so that CI/CD processes can run against them.
 
+Envoy Proxy 
+
 ESB
 * Enterprise Service Bus 
 
@@ -192,8 +194,10 @@ Namespace
 nginx 
 * A web server that can also be used as a reverse proxy, load balancer, mail proxy or HTTP cache 
 
+no-opt
+
 orthogonal
-* of or involving right angles; at right angles.
+* of or involving right angles; at right angles
 
 pem file
 * A way to record keys and certificates for SSL
@@ -347,7 +351,8 @@ Tenancy
 * Dedicated tenancy means that you can have hardware that is yours only, but it costs a lot of money 
 
 TLS
-*
+* Transport layer security 
+* A cryptographic protocol that secures communications over a computer network
 
 Trunk Based Development 
 * A CI/CD practice 
@@ -356,7 +361,9 @@ Trunk Based Development
 * Resource: [Trunk Based Development](https://trunkbaseddevelopment.com/5-min-overview/)
 
 TTY 
-* 
+* TeleTYpewriter
+* A command to print the file name of the terminal connected to standard input 
+* `tty`
 
 UDP 
 * User Datagram Protocol
