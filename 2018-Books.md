@@ -15,7 +15,7 @@
 * _So You Want to Talk About Race_ by Ijeoma Oluo
 * _Mating in Captivity_ by Ester Perel
 * _Around the Way Girl_ by Taraji P. Henson
-* (_Distributed Systems Observability: A Guide To Building Robust Systems_ by Cindy Sridharan)[]
+* [_Distributed Systems Observability: A Guide To Building Robust Systems_ by Cindy Sridharan](https://github.com/kimschles/schlesinger-knowledge/wiki/Distributed-Systems-Observability)
 
 ### Fiction
 
