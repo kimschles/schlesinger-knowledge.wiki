@@ -1,7 +1,8 @@
  _Craig Box, Kubernetes Colorado, July 30, 2018_
  
 Knative ia a new Kubernetes-based platform to build, deploy, and manage modern serverless workloads (Craig Box, Google)
-[Knative Docs](https://github.com/knative/docs)
+* [Knative Docs](https://github.com/knative/docs)
+* [Build, deploy, manage modern serverless workloads using Knative on Kubernetes](https://m.chmarny.com/build-deploy-manage-modern-serverless-workloads-using-knative-on-kubernetes-180c1a55e1b5)
 
 ### Promise of Serverless
 * No servers, idiomatic, event-driven, free of lock-in
