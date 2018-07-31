@@ -41,3 +41,16 @@ To improvise successfully, use these guidelines:
 1. Be willing to enter a messy situation (The habit of yes)
 1. Listen
 1. Be willing to let go and take risks 
+
+### Winning 
+* In a competitve situation, what you do, and how it affects your opponent, matter. 
+* OODA Loop: Observe- Orient- Decide- Act 
+* Figure out what's happening, and then act. Repeat. 
+
+How to Win with Messy: 
+1. Find an opportunity
+1. Improvise around obstacles 
+1. Go fast 
+
+### Incentives 
+* Don't let a rule of thumb become a target     
