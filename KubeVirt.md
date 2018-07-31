@@ -1,4 +1,5 @@
-KubeVirt 
+## KubeVirt with John Griffin of RedHat 
+_Kubernetes Colorado July 30, 2018_ 
 
 Running VMs _And_ Containers side by side in K8s 
 * Build, modify and deploy _all the things_ in one way and one environment
