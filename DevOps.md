@@ -36,7 +36,8 @@
 ## [Git](https://github.com/kimschles/schlesinger-knowledge/wiki/Git)
 
 ## Azure
-* (Azure Dev Spaces)[https://github.com/kimschles/schlesinger-knowledge/wiki/Azure-Dev-Spaces]
+* [Azure Dev Spaces](https://github.com/kimschles/schlesinger-knowledge/wiki/Azure-Dev-Spaces)
+
 ## Misc. 
 * [Chaos Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Chaos-Architecture)
 
