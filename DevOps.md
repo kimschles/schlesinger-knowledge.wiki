@@ -35,6 +35,8 @@
 
 ## [Git](https://github.com/kimschles/schlesinger-knowledge/wiki/Git)
 
+## Azure
+
 ## Misc. 
 * [Chaos Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Chaos-Architecture)
 
