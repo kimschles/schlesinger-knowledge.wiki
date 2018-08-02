@@ -22,3 +22,6 @@ _Observable Systems_ should be designed with the following practices in place:
 
 ## Chapter 2: Monitoring and Observability 
 
+![figure 2-1](http://snappyimages.nextwavesrl.netdna-cdn.com/img/16cedaa9fd61e3f0f472732434abe827.png)
+
+Observability is testing and monitoring combined 

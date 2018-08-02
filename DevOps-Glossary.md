@@ -9,9 +9,15 @@ AMI
 * An EC2 image that is a snapshot of an operation system with anything you want installed
 * When the AMI is launched, it will have already installed the dependencies you want
 
+API Gateway
+
 ASG
 * Autoscaling group 
 * AWS 
+
+Artifact 
+* An immutable and transferrable byproduct of the software development process
+* Ex: a docker container, a test suite, an EC2 instance 
 
 ARP 
 * Address Resolution Protocol
@@ -33,6 +39,7 @@ CIDR
 * Classless Inter-Domain Routing 
 * Goes at the end of a network address
 * `192.168.0.0/24` <- This is a 24 bit CIDR 
+* 0.0.0.0/0 is the whole internet. each digit is 8 bits, so /8 is everything matching the first number, /16 is matching the first and second, /32 is matching all 4
 
 Circuit Breaking
 * Limiting the damage a failure can do to a system 
@@ -165,6 +172,8 @@ Kuberenetes
 Load Balancer 
 * AWS = elastic load balancer (elb)
     * distributes incoming traffic across different resources (zones, EC2 instances, containers, IP addresses)
+
+Load Shedding 
 
 LPAP 
 * 

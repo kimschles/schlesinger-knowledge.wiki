@@ -24,3 +24,7 @@ host first: then container
 -d 
 
 in a Dockerfile, exec makes the process you specify pid 1 
+
+
+Run a container and add current project 
+* `docker run -v $PWD:/app -i -t --entrypoint=/bin/bash <name_of_image>`
