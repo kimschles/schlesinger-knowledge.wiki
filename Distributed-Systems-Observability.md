@@ -25,3 +25,13 @@ _Observable Systems_ should be designed with the following practices in place:
 ![figure 2-1](http://snappyimages.nextwavesrl.netdna-cdn.com/img/16cedaa9fd61e3f0f472732434abe827.png)
 
 Observability is testing and monitoring combined 
+
+
+## Chapter 3: Coding and Testing for Observability 
+Paradigm shifts: 
+* Companies used to have QA departments that would test software pre-production
+* Now, most modern dev teams write their own tests, and test software in an envioronment that _is as close to production as possible_, but not production
+* The next step: test in production, and write code and testing for failure instead of for success 
+
+Coding for Failure 
+* 

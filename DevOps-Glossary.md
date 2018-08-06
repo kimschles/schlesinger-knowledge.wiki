@@ -107,6 +107,9 @@ Fluentd
 GCP 
 * Google Cloud Platform 
 
+GCR 
+* Google Container Registry 
+
 GKE 
 * Google Kubernetes Engine 
 
