@@ -9,4 +9,4 @@ Kubernetes is a tool that helps:
 * Fault-tolerant, self-healing
 * Scalability 
 
-48.17
+1.18: my current issue: none of my namespaces have pods 

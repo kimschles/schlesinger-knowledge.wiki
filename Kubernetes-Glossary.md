@@ -49,3 +49,16 @@ Service
 * Exposes things 
 * Like a load balancer: allows us to access pods in a consistent way 
 
+Taint 
+
+Namespace
+* A way to segment out your workflow and workload 
+* Applications within the same namespace can talk to each other 
+
+Configmap 
+*
+
+Secrets 
+* K8 has a secrets object
+* Secrets are stored in etcd
+* RO: store secrets in a cloud storage bucket, not in the container

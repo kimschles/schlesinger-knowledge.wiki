@@ -10,6 +10,7 @@ AMI
 * When the AMI is launched, it will have already installed the dependencies you want
 
 API Gateway
+* 
 
 ASG
 * Autoscaling group 
