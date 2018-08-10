@@ -28,6 +28,9 @@ Deploy a container onto the cluster
 Check the status of your pods 
 * `kubectl get pods` 
 
+Continue Watching Your Pods 
+* `kubectl get pods --watch` 
+
 Delete a pod 
 * `kubectl delete pod <name_of_pod>`
 
@@ -82,3 +85,18 @@ Switch to a specific namespace
 
 See your deployments 
 * `kubectl get deployments`   
+
+Exec into a pod
+* `kubectl exec -it <name_of_pod>`
+
+Run commands in a pod (add a --)
+* `kubectl exec -it <name_of_pod> -- /bin/bash`
+
+Tail yer Logs 
+* `kubectl logs -f <name_of_pod>`
+
+See events 
+* `kubectl get events` 
+
+See Horizontal Pod Autoscalers 
+* `kubectl get hpa` 

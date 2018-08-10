@@ -9,4 +9,8 @@ Kubernetes is a tool that helps:
 * Fault-tolerant, self-healing
 * Scalability 
 
-1.18: my current issue: none of my namespaces have pods 
+
+Three types of Services in Kubernetes 
+* NodePort (default)
+* LoadBalancer
+* ClusterIP

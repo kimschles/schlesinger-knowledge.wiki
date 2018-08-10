@@ -36,6 +36,10 @@ Booting
 Bucket 
 * 
 
+Canary Deployments
+* Testing a new feature in production 
+* The new feature is pushed to a small subset of servers, and therefore, servers 
+
 CIDR 
 * Classless Inter-Domain Routing 
 * Goes at the end of a network address

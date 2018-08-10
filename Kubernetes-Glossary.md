@@ -10,6 +10,9 @@ Cluster
 * A set of computers that run containers managed by K8s  
 * A cluster refers to hardware 
 
+CRD
+* Custom Resource Definition 
+
 
 Pod 
 * Generally, one container 

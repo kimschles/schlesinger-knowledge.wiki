@@ -49,7 +49,7 @@ Service Discovery
 * Master nodes
     * Have control over everything that is in the cluster
 * Worker nodes 
-    * House your containers and applications 
+    * Houses your containers and applications 
 * Kublet 
     * Brain of the node 
 * Pod 
