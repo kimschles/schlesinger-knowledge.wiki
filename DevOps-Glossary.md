@@ -12,6 +12,13 @@ AMI
 API Gateway
 * 
 
+ARN 
+* AWS 
+* Amazon Resource Names 
+* A way to identify a unique resource across AWS services 
+* Format: `arn:partition:service:region:account:resource` 
+* Example IAM user name: `arn:aws:iam::123456789012:user/Kim`
+
 ASG
 * Autoscaling group 
 * AWS 
@@ -247,6 +254,9 @@ pid
 * process identifier 
 
 POSIX 
+
+Priciple of Least Privledge
+* You give people (or machines) access to _only_ the things they need, not more. 
 
 NAT Gateway 
 * Network Address Translation 

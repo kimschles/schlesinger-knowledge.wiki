@@ -75,3 +75,6 @@
 * Send _a lot_ of requests to a url
  `ab -n 30000 -c 100 http://<external_ip_here`
  * This sends 30,000 requests, 100 at a time
+
+ * Add your rsa_id 
+ `ssh-add` 
