@@ -78,3 +78,13 @@
 
  * Add your rsa_id 
  `ssh-add` 
+
+* Name server lookup
+`nslookup <domain.com>`
+
+*
+`set +x` 
+
+* Copy something from your cli to your mac clipboard 
+`pbcopy` 
+`echo $PWD | pbcopy` 

@@ -25,6 +25,17 @@
 ## Finding the sha of a particular branch or commit 
 * `git show-ref` 
 
+## Looking at diffs
+See the difference between two different shas
+* `git diff sha~sha2`
+See the difference between your head and the last commit
+* `git diff HEAD~1`
+
+Revert 
+* `git revert sha`
+Revert a merge commit (choose the first sha)
+* `git revert -m 1` 
+
 ## Learning Resources: 
 
 * https://learngitbranching.js.org/ 

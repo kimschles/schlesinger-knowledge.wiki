@@ -38,3 +38,10 @@ From LinuxAcademy
 
 * How does the concept of High Availability apply to consumers/enterprise users of AWS?
 > Redundant backups and sharing files across multiple servers makes services 'highly available' 
+
+## IAM 
+* Identity and Access Management 
+* An IAM user has a username, password and permissions to access AWS services
+* Principle of Least Privledge: Without being given explicit permissions, an IAM user will not be able to access any services 
+* IAM policies can be attached to users or groups 
+* IAM permission policies: 
