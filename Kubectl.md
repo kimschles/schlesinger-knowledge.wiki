@@ -65,7 +65,7 @@ Set a context
 * `kubectl config set-context <name_space_here> --cluster <cluster_name_here> --user <user_here>`
 
 Switch to a specific context 
-* `kubectl config user-context <name_of_context>`
+* `kubectl config use-context <name_of_context>`
 
 Deploy a specific file
 * `kubectl apply -f <file>`
