@@ -12,7 +12,7 @@ Cluster
 
 CRD
 * Custom Resource Definition 
-
+* You can create your own API class in K8s 
 
 Pod 
 * Generally, one container 
@@ -21,10 +21,46 @@ Pod
 * A pod is the simplest thing in K8s. A set of running containers on your cluster
 
 Deployment 
+* Manages pods 
 * Like a recipe written in `yaml` 
 * Creates and updates pods
 * Can scale up and down
 * Can roll back or roll forward to different versions 
+
+Service 
+* Networking 
+* Defines access to pods 
+* Labels and selectors define route 
+* ClusterIP, NodePort, LoadBalancer 
+* Can define intra-cluster load balancing 
+* Can create cloud load balancers 
+
+ClusterIP
+* Creates intra-cluster IP
+* Routes to pods 
+* No external port
+* No external IP 
+* kube-dns entry 
+
+NodePort
+* Creates intra-cluster IP
+* Routes to pods
+* Maps port on VM into cluster
+* No external IP 
+* kube-dns entry 
+
+LoadBalancer
+* Most permissive 
+* creates intra-cluster IP
+* Maps port on VM into cluster
+* _external IP_ (cloud providers)
+* kube-dns entry 
+
+Ingress 
+* Routes to pods in aservie 
+* URL aware 
+* External IP (cloud providers)
+* Reverse proxy 
 
 Label 
 
@@ -65,3 +101,26 @@ Secrets
 * K8 has a secrets object
 * Secrets are stored in etcd
 * RO: store secrets in a cloud storage bucket, not in the container
+
+Liveness Probe
+* Determines when K8s restarts a container 
+
+Readiness Probe
+* Determines when a container is ready to accept traffic 
+
+Job
+* Runs once to completion
+* Good for Rails or Django tasks 
+
+Network Policy 
+* 
+
+Daemon Set
+CronJob
+StatefulSet
+Namespace
+ConfigMap
+Secret 
+PersistentVolume
+
+gke: in the intial setup, when you select a number of nodes, that is nodes per zone

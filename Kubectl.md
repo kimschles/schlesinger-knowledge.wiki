@@ -55,7 +55,7 @@ See your namespaces
 Create a new namespace 
 * `kubectl create ns <name_space_here>`
 
-See your contexts 
+See your `context`s 
 * `kubectl config get-contexts` 
 
 Configure a Context 
@@ -64,8 +64,11 @@ Configure a Context
 Set a context 
 * `kubectl config set-context <name_space_here> --cluster <cluster_name_here> --user <user_here>`
 
+Set a context without a user
+* `kubectl config set-context <name_space_here> --cluster <cluster_name_here>` 
+
 Switch to a specific context 
-* `kubectl config user-context <name_of_context>`
+* `kubectl config use-context <name_of_context>`
 
 Deploy a specific file
 * `kubectl apply -f <file>`
@@ -100,3 +103,8 @@ See events
 
 See Horizontal Pod Autoscalers 
 * `kubectl get hpa` 
+
+
+show yml of namespace 
+
+kubectl get namespace <ns> -o yml
