@@ -3,6 +3,10 @@ Check out these resources:
 * [Kubernetes vs. ECS](https://platform9.com/blog/kubernetes-vs-ecs/)
 * [Official Kubernetes Glossary](https://kubernetes.io/docs/reference/glossary/?all=true)
 
+Node 
+* A worker machine in K8s 
+* A computer in a datacenter 
+
 
 Layer 
 
@@ -115,7 +119,10 @@ Job
 Network Policy 
 * 
 
-Daemon Set
+Daemonset
+* A daemonset makes sure a copy of a pod runs on all (or a specified 'some') the nodes in a cluster
+
+
 CronJob
 StatefulSet
 Namespace
