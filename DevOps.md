@@ -9,6 +9,7 @@
 
 ## Cloud Computing 
 * [Virtual Private Clouds](https://github.com/kimschles/schlesinger-knowledge/wiki/VPC)
+* [AWS Cloud Practitioner Exam](https://github.com/kimschles/schlesinger-knowledge/wiki/AWS-Cloud-Practitioner-Exam)
 
 ## Docker 
 * [Intro to Docker](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-Docker)
