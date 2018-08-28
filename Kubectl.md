@@ -9,6 +9,9 @@ Check your version of minikube
 Start your cluster 
 * `minikube start` 
 
+See it all 
+* `kubectl get all` 
+
 See details about your cluster and its health 
 * `kubectl cluster-info` 
 

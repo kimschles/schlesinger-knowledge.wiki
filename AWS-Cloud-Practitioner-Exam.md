@@ -46,19 +46,12 @@ From LinuxAcademy
 * IAM policies can be attached to users or groups 
 * IAM permission policies: 
 
-
-* Identify the two main security layers of a VPC
-> Security groups and NAT gateways 
-
-Identify the name of a file that is uploaded to S3 
-> Object?
-
-Describe the purpose of AWS Cloudfront
-> A content delivery network, or CDN; good DDoS attack protection 
-
 ## S3 (Simple Storage Service)
 Describe the purpose of S3
 * S3 is a way to store _lots_ of data and access it from almost an internet-connected device. 
+
+Identify the name of a file that is uploaded to S3 
+> Object
 
 S3 Primitives
 1. A bucket: a root-level folder in S3
@@ -98,6 +91,17 @@ S3 Durability
 S3 Availability 
 * The percent of time over one year that a file stored in S3 _will be accessible_ 
 
+How much data can you store in S3?
+* Storage capacity is nearly unlimited.
+
+Name the two things that impact how much you are charged for storing objects in S3
+* The total size in gigabytes of all objects stored.
+* The storage class used for the objects stored.
+
+How do you move an object from an S3 bucket to  Glacier? 
+* create a lifecycle policy that will migrate the object during a specified time of your choosing
+
+
 ## Networking Services
 * VPC 
     * A private part of AWS that you control. You can decide which resources reside in your VPC and you can decide who can access these resources
@@ -109,6 +113,8 @@ S3 Availability
 * Security Groups
     * A firewall on the server level 
 
+* Identify the two main security layers of a VPC
+> Security groups and NAT gateways 
 
 ## EC2 Instances
 * EC2 provides scaling computing capacity 
@@ -145,6 +151,14 @@ S3 Availability
         * You bid on an instance type, and you use than instance only when the spot price is at or below your bid price
         * For processing that can happen at any time and is not time sensitive
 
+Name 3 things that affect the price you pay for an EC2 instance
+* the Amazon Machine Image (AMI) you select
+* the Instance Type you select
+* how long you use the instance for
+
+Identify the most common type of storage used for EC2 instances
+* Elastic Block Storage 
+
 ## Lambda 
 * Serverless computing
 * You can write code that accepts data and processes it _only when necessary_
@@ -170,6 +184,54 @@ S3 Availability
     * Customers get content fast 
     * Helps provide security against DDOS attacks 
 
+Describe the purpose of AWS Cloudfront
+> A content delivery network, or CDN; good DDoS attack protection *
+
+## CloudWatch and Cloudtrail (Monitoring and Logging)    
+* _CloudWatch_ is a tool that helps you monitor your account.
+    * Collect and track metrics
+    * You can configure alarms to send notifications, or automatically make changes 
+    * Monitor and store logs
+    * A way to collect metrics and logs on all API activity on your AWS services
+
+* _CloudTrail_ is a tool that helps you monitor actions of IAM users    
+    * Big Brother mode?
+    * "governance, compliance, operational risk, and risk auditing of your AWS account"
+
+## Simple Notification Service (SNS)
+* A service that lets you setup automated email or text messages that are triggered by events that occur in your AWS account 
+    * Pub/Sub
+
+## Database Services    
+* RDS = SQL service
+    * Can use an engine like Aurora, Postgres, mySQL, Maria, etc.
+* DynamoDB = noSQL service
+    * Can _replace_ Mongo, Cassandra, etc. 
+
+* You are trying to organize and import (to AWS) gigabytes of data that are currently structured in JSON-like, name-value documents. What AWS service would best fit your needs?
+> DynamoDB
+
+Which of the following are benefits of AWS's Relational Database Service (RDS)?
+* Resizable capacity
+* Automated patches and backups
+
+Elasticache is a data caching service that speeds up the performance of web applications
+    * Uses redis and MemcacheD
+
+Elasticache
+Under what circumstances would someone want to use ElastiCache?
+* They need in-memory data store service
+* Caches the most accessed, and most relevant data 
+* Puts data in memory instead of on a disk 
+* They need to improve the performance of their web application
+
+Redshift 
+* A data warehouse designed to store and analyze _petabytes_ of data 
+
+AWS Redshift 
+* A data warehouse that allows you to analyze data 
+
+
 
 
 
@@ -177,14 +239,6 @@ Trust Advisor
 * A service you can use to get advice on how to set up your infrastructure and minimize costs
 * Specifically, trust advisor gives you information on performance, cost optimization, security and fault tolerance 
 
-CloudWatch 
-* A way to collect metrics and logs on all API activity on your AWS services
-
-CloudTrail
-
-
-AWS Redshift 
-* A data warehouse that allows you to analyze data 
 
 Shared Responsibility Model 
 * Amazon handles the security of the cloud
@@ -195,8 +249,7 @@ Cost Reports Cost Explorer
 
 * An _account owner_ controls the data in an AWS account 
 
-DynamoDB 
-* AWS's noSQL databse 
+
 
 Transfer Acceleration 
 * A fast way to enable the transfer of files from a client to an S3 bucket 
@@ -209,16 +262,13 @@ Penetration Testing
 
 
 
-
-
-## Questions I Missed
 Which two AWS services can be used to store files? 
 * S3
 * EBS (Elastic Block Store)
 
 Which services use Edge Locations?
 * Cloudfront
-* There are more Edge Locations that datacenters so that images and files can be cached and quickly accessed upon request
+* There are more Edge Locations than datacenters so that images and files can be cached and quickly accessed upon request
 
 Explain the best practices in using reserved instances 
 
@@ -227,36 +277,20 @@ Explain the best practices in using reserved instances
 * Describe what you can you configure in the EC2 AMI Marketplace
 > 
 
-Which of the following are benefits of AWS's Relational Database Service (RDS)?
-* Resizable capacity
-* Automated patches and backups
 
-How much data can you store in S3?
-* Storage capacity is virtually unlimited.
 
-You notice that five of your 10 S3 buckets are no longer available in your account, and you assume that they have been deleted. You are unsure who may have deleted them, and no one is taking responsibility. What should you do to investigate and find out who deleted the S3 buckets?
-* Look at the CloudTrail logs.
+
 
 Which of the following are the benefits of AWS Organizations?
 * Centrally manage access polices across multiple AWS accounts
 * Automate AWS account creation and management.
 
-Under what circumstances would someone want to use ElastiCache?
-* They need in-memory data store service
-* They need to improve the performance of their web application
 
-Which of the following will effect how much you are charged for storing objects in S3?
-* The total size in gigabytes of all objects stored.
-* The storage class used for the objects stored.
 
-David is managing a web application running on dozens of EC2 servers. He is worried that if something goes wrong with one of the servers he will not know about it in a timely manner. What solution could you offer to help him keep updated on the status of his servers?
-* Configure SNS notifications based on CloudWatch EC2 metric alarms.
 
 What AWS service helps you estimate the cost of using AWS vs. an on-premises data center?
 * TCO Calculator
 
-You are trying to organize and import (to AWS) gigabytes of data that are currently structured in JSON-like, name-value documents. What AWS service would best fit your needs?
-* DynamoDB
 
 What should you do if you believe your AWS account has been compromised?
 * Change all IAM user's passwords
@@ -264,18 +298,20 @@ What should you do if you believe your AWS account has been compromised?
 
 
 
-
-
-
-Memorize storage classes durability and availability 
 Which of the following are the benefits of AWS Organizations?
-Which of the following will effect how much you are charged for storing objects in S3?
 
  
 
-What is the most common type of storage used for EC2 instances?
+
+
+Big Cloud Jumbo Corp is beginning to explore migrating their entire on-premises data center to AWS. They are very concerned about how much it will cost once their entire I.T. infrastructure is running on AWS. What tool can you recommend so that they can estimate what the cost of using AWS may be?
+* AWS TCO Calculator
+
+What best describes the purpose of having many Availability Zones in each AWS region?
+* Multiple Availability Zones allow for duplicate and redundant compute
+* and data backups.
 
 
 
-
-ElastiCache
+Tracy has created a web application, placing it's underlying infrastructure in the N. Virginia (US-East-1) region. After several months, Tracy notices that much of the traffic coming to her website is coming from Japan. What can Tracy do to (best) help reduce latency for her users in Japan?
+* Create a CDN using CloudFront, making sure the proper content is cached at Edge Locations closest to Japan.
