@@ -9,6 +9,7 @@
 
 ## Cloud Computing 
 * [Virtual Private Clouds](https://github.com/kimschles/schlesinger-knowledge/wiki/VPC)
+* [AWS Cloud Practitioner Exam](https://github.com/kimschles/schlesinger-knowledge/wiki/AWS-Cloud-Practitioner-Exam)
 
 ## Docker 
 * [Intro to Docker](https://github.com/kimschles/schlesinger-knowledge/wiki/Intro-to-Docker)
@@ -17,6 +18,7 @@
 
 ## Kubernetes 
 * [Kubernetes Glossary]()
+* [kubectl](https://github.com/kimschles/schlesinger-knowledge/wiki/Kubectl)
 * [First Kubernetes Cluster](https://github.com/kimschles/schlesinger-knowledge/wiki/First-K8-Cluster)
 * [Kubernetes is a Platform Platform](https://github.com/kimschles/schlesinger-knowledge/wiki/Kubernetes-Platform)
 * [KubeVirt](https://github.com/kimschles/schlesinger-knowledge/wiki/KubeVirt)
