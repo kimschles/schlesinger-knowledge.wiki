@@ -29,3 +29,11 @@ example: `helm deploy stable/redis`
 
 Look at what you've deployed with helm
 `helm ls` 
+
+
+## Trouble Shooting 
+* There are 2 parts to helm: the client and server. The server is tiller
+* If your client and server versions are out of sync, you will get an error when you run `helm init` 
+    * The error: when you run a helm command, you will see 'tiller not present in cluster. Have you run `helm init`?' 
+    * When you run `helm init`, you will see: `warning: Tiller is already installed in this cluster`
+* SOLUTION: `helm init --upgrade` 

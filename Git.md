@@ -47,5 +47,9 @@ Revert a merge commit (choose the first sha)
 
 
 
+Look at your SSH env variable(s):
+`env | grep -i git` 
 
+* `-i` means to ignore case. You can also use `--ignore-case` 
+    
 

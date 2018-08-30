@@ -185,7 +185,7 @@ Identify the most common type of storage used for EC2 instances
     * Helps provide security against DDOS attacks 
 
 Describe the purpose of AWS Cloudfront
-> A content delivery network, or CDN; good DDoS attack protection *
+> A content delivery network, or CDN; good DDoS attack protection 
 
 ## CloudWatch and Cloudtrail (Monitoring and Logging)    
 * _CloudWatch_ is a tool that helps you monitor your account.
@@ -231,32 +231,81 @@ Redshift
 AWS Redshift 
 * A data warehouse that allows you to analyze data 
 
+## AWS Organizations and Consolidated Billing
+* An organization allows you to manage billing and access to _more than one_ AWS account
+* Consolidated billing lets you read, write and pay bills for _more than one_ AWS account 
+
+Describe 2 benefits of AWS Organizations
+* Centrally manage access polices across multiple AWS accounts
+* Automate AWS account creation and management.
+
+## AWS Pricing Model
+* Pay as you go
+* No long-term contracts
+    * Except for EC2 reserved instances
+* Volume discounts: the more you use, the less expensive per unit
+* No termination fees 
+* Free-tier (free for the first 12 months)
+
+### S3 Pricing
+S3 pricing considers 2 things:
+1. How much data you store
+* Charged per GB stored
+* Price varies per region and storage class
+* Applies to data at rest, not data transfer
+
+2. Request pricing
+* HTTP requests
+* Lifecycle transition requests
+* Data retrieval and archving
+
+EC2 pricing considers 6 things: 
+You are charged per second based on an hourly rate
+1. Purchasing option
+* On-demnad, spot, reserved
+2. Instance type 
+3. AMI type
+
+## Billing and Cost Tools 
+TCO Calculator
+* Total Cost of Ownership (TCO)
+* Helps you estimate the cost of infrastructure on AWS compared to an on prem data center 
+* Potential usage costs
 
 
+Cost Explorer 
+* Let's you visualize your costs from the last 13 months 
+* You can estimate how much you'll spend in the next 3 months 
+* Helps you save money 
+* Current usage costs 
 
+## Shared Responsibility Model 
+* Amazon handles the security of the cloud
+* The customer manages security in their cloud 
+
+Penetration Testing
+* If you get prior authorization from Amazon, you can run penetration testing on your own EC2 instances
+
+## Trusted Advisor and Support 
+
+Support Tiers 
+* Basic 
+* Developer
+* 
 
 Trust Advisor
 * A service you can use to get advice on how to set up your infrastructure and minimize costs
 * Specifically, trust advisor gives you information on performance, cost optimization, security and fault tolerance 
 
 
-Shared Responsibility Model 
-* Amazon handles the security of the cloud
-* The customer manages security in their cloud 
 
-Cost Reports Cost Explorer
-* Let's you look at your costs from the last 13 months 
 
-* An _account owner_ controls the data in an AWS account 
+
 
 
 
 Transfer Acceleration 
 * A fast way to enable the transfer of files from a client to an S3 bucket 
-
-Penetration Testing
-* If you get prior authorization from Amazon, you can run penetration testing on your own EC2 instances
-
 
 
 
@@ -269,27 +318,12 @@ Which two AWS services can be used to store files?
 Which services use Edge Locations?
 * Cloudfront
 * There are more Edge Locations than datacenters so that images and files can be cached and quickly accessed upon request
-
-Explain the best practices in using reserved instances 
-
-
-
-* Describe what you can you configure in the EC2 AMI Marketplace
-> 
+ 
 
 
 
 
 
-Which of the following are the benefits of AWS Organizations?
-* Centrally manage access polices across multiple AWS accounts
-* Automate AWS account creation and management.
-
-
-
-
-What AWS service helps you estimate the cost of using AWS vs. an on-premises data center?
-* TCO Calculator
 
 
 What should you do if you believe your AWS account has been compromised?
@@ -298,19 +332,9 @@ What should you do if you believe your AWS account has been compromised?
 
 
 
-Which of the following are the benefits of AWS Organizations?
-
- 
-
-
-
-Big Cloud Jumbo Corp is beginning to explore migrating their entire on-premises data center to AWS. They are very concerned about how much it will cost once their entire I.T. infrastructure is running on AWS. What tool can you recommend so that they can estimate what the cost of using AWS may be?
-* AWS TCO Calculator
-
 What best describes the purpose of having many Availability Zones in each AWS region?
 * Multiple Availability Zones allow for duplicate and redundant compute
 * and data backups.
-
 
 
 Tracy has created a web application, placing it's underlying infrastructure in the N. Virginia (US-East-1) region. After several months, Tracy notices that much of the traffic coming to her website is coming from Japan. What can Tracy do to (best) help reduce latency for her users in Japan?

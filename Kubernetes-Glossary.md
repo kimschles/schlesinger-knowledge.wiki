@@ -122,6 +122,12 @@ Network Policy
 Daemonset
 * A daemonset makes sure a copy of a pod runs on all (or a specified 'some') the nodes in a cluster
 
+PDB
+* Pod Distribution Budget 
+* Goal: high availability 
+* You can set the minimum avialable pods 
+* You can set the maximum unavailable pods 
+
 
 CronJob
 StatefulSet

@@ -107,6 +107,9 @@ Established Connection
 etcd 
 * A key-value store 
 
+Federeated Users 
+*
+
 FTP 
 * File Transfer Protocol  
 * A set of rules used for the transfer of files from a server to a client over a computer network 
@@ -350,6 +353,11 @@ SQS
 
 ssid
 * 
+
+Security Token Service 
+* AWS: STS 
+* A service that allows you to request temporary and limited privlege credentials for IAM 
+
 
 .tar 
 * tar is short for Tape Archive 
