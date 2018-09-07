@@ -1,6 +1,9 @@
 Make the user sudo: 
 `sudo su -` 
 
+* Change to the root user 
+* `sudo su` 
+
 sudoer file 
 `/etc/sudoers.d/` 
 

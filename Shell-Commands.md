@@ -88,3 +88,5 @@
 * Copy something from your cli to your mac clipboard 
 `pbcopy` 
 `echo $PWD | pbcopy` 
+
+

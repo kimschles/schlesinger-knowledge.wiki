@@ -187,6 +187,12 @@ Kuberenetes
 * Will take a container and decide which computer it will run on 
 * _a lot_ of other things 
 
+LDAP 
+* Lightweight Directory Access Protocol 
+* A protocol that lets a user find organizations, users, devices and files on a network
+* Can be used for public-facing internet or intranets 
+* A way to find assets or resources when you don't know the specific address or location (?)
+
 Load Balancer 
 * AWS = elastic load balancer (elb)
     * distributes incoming traffic across different resources (zones, EC2 instances, containers, IP addresses)
@@ -210,6 +216,15 @@ Managed Hosting
 
  MFA
 * Multi Factor Authentication
+
+Mime Types 
+* Defines the content type that the server will return 
+    * Examples: 
+        * `text/css`
+        * `text/html`
+        * `application/json`
+        * `audio/x-m4a`
+        * `image/png`  
 
 mTLS 
 * Mutual TLS authentication 
