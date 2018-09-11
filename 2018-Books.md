@@ -16,7 +16,9 @@
 * _Mating in Captivity_ by Ester Perel
 * _Around the Way Girl_ by Taraji P. Henson
 * [_Distributed Systems Observability: A Guide To Building Robust Systems_ by Cindy Sridharan](https://github.com/kimschles/schlesinger-knowledge/wiki/Distributed-Systems-Observability)
-
+* _Working Stiff: Two Years, 262 Bodies, and the Making of a Medical Examiner_ by Judy Melinek
+* _From Here to Eternity: Traveling the World to Find the Good Death_ by Caitlin Doughty
+ 
 ### Fiction
 
 * _Call Me By Your Name_ by Andre Aciman
