@@ -89,4 +89,130 @@
 `pbcopy` 
 `echo $PWD | pbcopy` 
 
+### ls 
+* list what is in a directory and their attributes
+  * `ls` 
+
+* list what is in the directory, and show directory ownership, permissions and sizes
+  * `-` means it is a file
+  * `d` means it is a directory 
+    * `ls -l` 
+
+* show sizes in a human-readable format
+  * `ls -lh` 
+
+* show all files and directories, including hidden ones
+  * `ls -a` 
+
+* sort files by size with the biggest one at the top
+  * `ls -S` 
+
+* list directories recursively
+  * `ls -R` 
+
+* sort files by the last time they were modified 
+  * `ls -t` 
+
+Note: these flags can be combined. For example, `ls -lt`
+
+* `whoami`
+  * shows the username of the user that is currently logged in
+  * it displayes the $LOGNAME variable 
+
+* substitute user command: `su` 
+  * `su <user_name>`
+  * `su -` will change you to the root user
+
+* Reboot a linux system
+  * `reboot` 
+
+* Shutdown a linux system
+  * `halt` or `poweroff` 
+
+* Show your top running processes 
+  * `top` 
+
+### Uname 
+Let's you see information about your kernel
+
+* Show the name of the kernel
+  * `uname` 
+
+* See the kernel's release number 
+  * `uname -r` 
+
+* Build version
+  * `uname -v` 
+
+* Machine type
+  * `uname -m` 
+
+* Operating System
+  * `uname -o` 
+  * `echo $OSTYPE` 
+
+* All the info uname can show 
+  * `uname -a` 
+
+### Command History 
+* You command history is stored in `.bash_history`
+* `$HISTFILESIZE` sets how many commands to keep in your history 
+* `$HISTCONTROL` allows you to modify the behavior of your bash history  
+  * For example, `ignoredups` ignores duplicate commands 
+* `history` prints out your command history
+* If you want to run a command again: 
+  * `!<history_number>` runs that command again
+
+### Shell Configuration Files 
+**The order files are executed during login:**
+1. The first file that is called during a login shell is `/etc/profile` 
+  * system-wide and startup scripts 
+1. Next, the system looks for the following files and runs the first one it finds: 
+  * `~/.bashprofile`
+    * sets user specific shell envs 
+  * `~/.bash_login`
+  * `~/.profile` 
+1. Next, `~/.bashrc`
+  * non-login functions and aliases 
+1. Then, `/etc/bashrc` 
+  * system-wide functions and alsiases 
+
+**Logout**
+1. `.bash_logout` 
+
+### Shell Variables 
+
+* `$PWD` 
+* `$OLDPWD` 
+* Create a variable in your current shell: 
+  * `NAME=Kim` 
+* Create a global variable that is accessible from any shell: 
+  * `export NAME=Kim` 
+* Look at all your variables
+  * `env` 
+* Look at your variables in alphabetical order (this doesn't work on a mac)
+  * `set` 
+
+### Globbing 
+* Use this when you don't know the _exact_ name or location of a file 
+* `*` is the wildcard. 
+  * `ls *.txt` searches the directory for all .txt files 
+  * `ls test*` searches for all files that have the word test 
+* `?` matches _one_ character; `????` matches _four_ characters
+  * `ls ????.txt` searches for a text file with a name that is four characters in length 
+  * `ls test?.txt` seaches for a text file with test and one additional character 
+* `[xyz]` matches any one of the characters in the list 
+  * `ls [Ss]*.sh` looks for files that have an s in their name 
+  * Find a file regarding test scores: ls `[tT]est[Ss]cores20[0-9]*` 
+* `[^abc]` matches everything _execpt_ these characters 
+* `[0-9]` matches this range of numbers
+  * `201[0-8]`
+
+### Quoting
+* Double quotes `" "` allow `$VARIABLES` be evaluated 
+  * `"My username is $USER"`
+  * The variable is evaluated like `echo` 
+* Single quotes `' '` ensure the string is evaluated literally. No special behavior for `$` 
+* `\` disables special character functionality right after the `\` 
+
 

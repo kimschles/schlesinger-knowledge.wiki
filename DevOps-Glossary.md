@@ -131,9 +131,6 @@ GKE
 Helm 
 * The Kubernetes package manager  
 
-HPA 
-*
-
 Hosted Databases
 * One server is reserved for your company only 
 * The server may be located in your office, or at an off-site datacenter 
@@ -236,10 +233,18 @@ Namespace
 nginx 
 * A web server that can also be used as a reverse proxy, load balancer, mail proxy or HTTP cache 
 
-no-opt
+no-op
+* No operation needed
+
+OOM Killed
+* out of memory killer
+* the Linux Kernel will kill a process when it has run out of its allocated memory 
 
 orthogonal
 * of or involving right angles; at right angles
+
+Peering
+* In AWS, a way for VPCs to route traffic to one another using IPv4 or IPv6
 
 pem file
 * A way to record keys and certificates for SSL

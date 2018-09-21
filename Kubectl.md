@@ -101,13 +101,35 @@ Run commands in a pod (add a --)
 Tail yer Logs 
 * `kubectl logs -f <name_of_pod>`
 
+See all yer logs 
+* `kubectl logs <name_of_pod>`
+
 See events 
 * `kubectl get events` 
 
 See Horizontal Pod Autoscalers 
 * `kubectl get hpa` 
 
-
 show yml of namespace 
+* `kubectl get namespace <ns> -o yml`
 
-kubectl get namespace <ns> -o yml
+See elbs that are services through `nginx-ingress-controller`  
+* `kubectl get service -n infra` 
+
+See all ingresses 
+* `kubectl get ingress --all-namespaces`   
+
+Get a shell to the container running your pod: 
+* `kubectl exec -it <name_of_pod> -- /bin/bash` 
+
+See the env vars of your pod 
+* ^ Be connected to the shell (see command above)
+* `printenv` 
+
+Temporarily create a container with some basic tooling on it. It will be destroye when you exit out of it. 
+* `kubectl run --rm -it --image busybox tmp`
+
+
+`echo 'test.back.slash:1|c' | nc -w1 -u datadog-statsd-datadog.kube-system 8125`
+
+dog statsd nonlocal traffic 

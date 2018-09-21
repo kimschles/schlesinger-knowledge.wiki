@@ -1,3 +1,12 @@
+Learning Resources: 
+* LinuxAcademy: LPI Linux Essentials 
+* ShortcutFoo
+    * Shell Commands 
+* Julia Evans Zines
+    * Bite Sized Linux 
+    * Bite Sized Command Line 
+
+
 Make the user sudo: 
 `sudo su -` 
 
