@@ -7,6 +7,9 @@
 * [How the Internet Works](https://github.com/kimschles/schlesinger-knowledge/wiki/How-The-Internet-Works)
 * [IP and DNS](https://github.com/kimschles/schlesinger-knowledge/wiki/IP-and-DNS)
 
+## nginx
+* [nginx](https://github.com/kimschles/schlesinger-knowledge/wiki/nginx)
+
 ## Cloud Computing 
 * [Virtual Private Clouds](https://github.com/kimschles/schlesinger-knowledge/wiki/VPC)
 * [AWS Cloud Practitioner Exam](https://github.com/kimschles/schlesinger-knowledge/wiki/AWS-Cloud-Practitioner-Exam)
@@ -36,7 +39,8 @@
 * [Shell Commands](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Commands)
 * [Shell Scripting](https://github.com/kimschles/schlesinger-knowledge/wiki/Shell-Scripting)
 
-## [Git](https://github.com/kimschles/schlesinger-knowledge/wiki/Git)
+## git 
+* [git](https://github.com/kimschles/schlesinger-knowledge/wiki/Git)
 
 ## Azure
 * [Azure Dev Spaces](https://github.com/kimschles/schlesinger-knowledge/wiki/Azure-Dev-Spaces)
