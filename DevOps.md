@@ -47,5 +47,6 @@
 
 ## Misc. 
 * [Chaos Architecture](https://github.com/kimschles/schlesinger-knowledge/wiki/Chaos-Architecture)
+* [Terraform](https://github.com/kimschles/schlesinger-knowledge/wiki/Terraform)
 
 
