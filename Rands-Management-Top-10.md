@@ -1,4 +1,5 @@
 Michael Lopp, VP of Engineering at Slack
+
 _Denver Leadership Meetup, September 26, 2018_ 
 
 **Top 10 for Managers** 
