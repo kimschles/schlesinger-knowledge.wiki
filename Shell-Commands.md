@@ -225,4 +225,27 @@ Let's you see information about your kernel
   * `find /path/to/directory -name file` 
 * `whereis` shows you the location of the binary and man pages (if available)
 
+### man
+* `man <command_name>` pulls up the manual page for that command
+  * [man pages are all formatted the same way](https://unix.stackexchange.com/questions/3586/what-do-the-numbers-in-a-man-page-mean) 
 
+    ```MANUAL SECTIONS
+    The standard sections of the manual include:
+
+    1      User Commands
+    2      System Calls
+    3      C Library Functions
+    4      Devices and Special Files
+    5      File Formats and Conventions
+    6      Games et. al.
+    7      Miscellanea
+    8      System Administration tools and Daemons
+
+    Distributions customize the manual section to their specifics,
+    which often include additional sections.``` 
+
+* `whatis <search_term>` lists man pages related to the search term
+  * `man -f <search_term>` does the same thing
+* `apropos <search_term>` searches the `whatis` database for the search term
+  * shows a list of man pages that contain the search term
+  `man -k <search_term>` does the same thing
