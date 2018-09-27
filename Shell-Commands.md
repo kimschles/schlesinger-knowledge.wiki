@@ -215,4 +215,14 @@ Let's you see information about your kernel
 * Single quotes `' '` ensure the string is evaluated literally. No special behavior for `$` 
 * `\` disables special character functionality right after the `\` 
 
+### Command Line Structure
+* `kschlesinger@Kims-MacBook-Air:~`
+*`user@computer-name:current-directory` 
+
+### Searching from the Command Line
+* `locate` searches a local database of files and folders
+* `find` searches the file system. Use this syntax:
+  * `find /path/to/directory -name file` 
+* `whereis` shows you the location of the binary and man pages (if available)
+
 
