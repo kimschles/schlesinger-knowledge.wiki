@@ -6,6 +6,7 @@
 
 ## Leadership 
 * [How I Remade GE](https://github.com/kimschles/schlesinger-knowledge/wiki/Immelt-GE)
+* [Rands-Management-Top-10](https://github.com/kimschles/schlesinger-knowledge/wiki/Rands-Management-Top-10)
 
 ## In Progress
 * The 4 Disciplines of Execution
