@@ -20,6 +20,7 @@
 * [Dockerfile Directives](https://github.com/kimschles/schlesinger-knowledge/wiki/Dockerfile)
 
 ## Kubernetes 
+* [Kubernetes](https://github.com/kimschles/schlesinger-knowledge/wiki/Kubernetes)
 * [Kubernetes Glossary]()
 * [kubectl](https://github.com/kimschles/schlesinger-knowledge/wiki/Kubectl)
 * [First Kubernetes Cluster](https://github.com/kimschles/schlesinger-knowledge/wiki/First-K8-Cluster)
