@@ -51,9 +51,13 @@ parts of the node:
         * pod IP addresses 
         * all containers in a pod have the same IP 
         * load balances across a service
-        
 
-Pods 
+Pods
+    * Made up of one or more containers
+    * Defined in a manifest file
+    * The manifest file is sent to the apiserver
+    * The scheduler deploys it to a node 
+    * No matter how many containers are in your pod, they share an IP 
 Services
 Deployments 
 
