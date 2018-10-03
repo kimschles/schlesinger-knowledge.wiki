@@ -14,7 +14,7 @@ Kubernetes is a tool that helps:
 
 
 ## K8s Building Blocks 
-Cluster 
+### Cluster 
     * made of of masters and nodes
 
 ### Masters
@@ -41,7 +41,7 @@ parts of the node:
         * watches apiserver
         * creates pods 
         * reports to master
-        * endpoint is exposed on :10255
+        * endpoint is exposed on `:10255`
     * controller
         * pulls images
         * starts and stops containers 
@@ -52,21 +52,45 @@ parts of the node:
         * all containers in a pod have the same IP 
         * load balances across a service
 
-Pods
+### Pods
+    * The 'atom' of K8s
+    * Deploying a pod is all or nothing: either it works or it doesn't
     * Made up of one or more containers
     * Defined in a manifest file
     * The manifest file is sent to the apiserver
     * The scheduler deploys it to a node 
     * No matter how many containers are in your pod, they share an IP 
-Services
-Deployments 
+    
+### Services
+    * Pods (and their IPs) are frequently killed; there is a lot of IP churn
+    * A reliable network endpoint
+    * Sits in front of a set of pods 
+    * Has a stable IP, DNS and Port so that if a pod is killed and new one if spun up, the contents are always available 
+    * A service load balances and decides which pods recieve requests 
+    * Labels allow you to connect pods to services 
+    * You can configure a service to point to things outside of a cluster
+    * You can find services in 2 ways:
+        1. environment variables
+        2. DNS
+    There are 3 types of Services in Kubernetes 
+    1. NodePort 
+        * exposes the cluster to the 'outside' through a TCP or UDP port 
+    2. LoadBalancer
+        * Only sends traffice to healthy pods 
+    3. ClusterIP (default)
+        * creates a stable, internal IP
+
+### Deployments 
+    * Deployments and rollbacks! 
+    * Provides declarative updates for pods and replicasets 
+
+### Labels  
 
 
 
-Three types of Services in Kubernetes 
-* NodePort (default)
-* LoadBalancer
-* ClusterIP
+
+Replica Set vs. Replica Controller 
+
 
 
 Question: How are databases run in K8s? 

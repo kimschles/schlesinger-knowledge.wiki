@@ -14,6 +14,6 @@ By the end of this breakout, you will be able to:
 * Create a cypress.json file 
 * Configure cypress to your liking
     * suggestions: baseUrl, integrationFolder, and turned off video recording 
-* In the package.json, change test script to 
+* If you want to see the test results in your terminal, change test script to 
     * `npx cypress open` 
     * `npx cypress run` 

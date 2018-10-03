@@ -405,6 +405,9 @@ Tenancy
 * In AWS, shared tenancy means that many customers will share the same hardware 
 * Dedicated tenancy means that you can have hardware that is yours only, but it costs a lot of money 
 
+TLD
+* Top level domain: `.com` && `.org` 
+
 TLS
 * Transport layer security 
 * A cryptographic protocol that secures communications over a computer network

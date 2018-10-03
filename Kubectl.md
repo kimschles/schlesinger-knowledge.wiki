@@ -126,10 +126,30 @@ See the env vars of your pod
 * ^ Be connected to the shell (see command above)
 * `printenv` 
 
+Expose a service 
+* `kubectl expose deployment/<name_of_service> --type="NodePort" --port 8080` 
+
+See the endpoints object for a service
+* `kubectl describe ep <svc_name>`
+
+Get your replicasets 
+* `kubectl get rs` 
+
+Apply your deployment
+* `kubectl apply --filename=deployment.yml --record=true` 
+
+See the status of your deployment 
+* `kubectl rollout status deployment <name_of_deployment>` 
+
+See the history of your rollout 
+* `kubectl rollout history deploy <name_of_deployment>`
+
+Revert back to a different deployment 
+* `kubectl rollout undo deployment <name_of_deployment> --to-revision=1` 
+
 Temporarily create a container with some basic tooling on it. It will be destroye when you exit out of it. 
 * `kubectl run --rm -it --image busybox tmp`
 
+`echo 'test.back.slash:1|c' | nc -w1 -u datadog-statsd-datadog.kube-system 8125` <-- sends a ping to the datadog agent so you cna see it in the datadog ui
 
-`echo 'test.back.slash:1|c' | nc -w1 -u datadog-statsd-datadog.kube-system 8125`
 
-dog statsd nonlocal traffic 

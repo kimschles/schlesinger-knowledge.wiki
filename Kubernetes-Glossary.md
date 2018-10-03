@@ -101,6 +101,10 @@ Namespace
 Configmap 
 *
 
+Replication Controller 
+* Ensures that a certain number of pod replicas run at the same time 
+* Makes sure a set of pods is always up, running and available 
+
 Secrets 
 * K8 has a secrets object
 * Secrets are stored in etcd
