@@ -4,10 +4,10 @@ A dockerfile defines what goes into the container's envrionment
 Accessing the name of the host when inside a container retrieves the container ID, which is like the process ID for a running executable.
 
 To run a container locally 
-* `docker run -p 4000:80 <name_here>`
+* `docker run -p 4000:8080 <name_here>`
 
 To run a container in detached mode (so you get your terminal back)
-* `docker run -d -p 4000:80 <name_here>`
+* `docker run -d -p 4000:8080 <name_here>`
 
 To get the container id 
 * `docker container ls` 
