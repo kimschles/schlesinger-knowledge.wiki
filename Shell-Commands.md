@@ -69,6 +69,9 @@
 * add read permissions to all users (owner/user, group, others)
 `chmod a+r` 
 
+* read only 
+`chmod 400` 
+
 * turn a group of commands into a single command that ssh can consume
 `bash -c`
 

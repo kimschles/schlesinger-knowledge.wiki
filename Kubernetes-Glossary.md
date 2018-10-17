@@ -7,6 +7,17 @@ Node
 * A worker machine in K8s 
 * A computer in a datacenter 
 
+Annotations 
+* A way of adding metadata to a K8s object
+* Labels are another way of doing this 
+
+```"metadata": {
+  "annotations": {
+    "key1" : "value1",
+    "key2" : "value2"
+  }
+}```` 
+
 
 Layer 
 

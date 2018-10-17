@@ -1,3 +1,6 @@
+A Record
+* Maps a domain name to a stable IP address
+
 ACL
 * Network Access Control List 
 * An extra layer of security for a VPC
@@ -67,10 +70,16 @@ Cloud Native Technologies
 * 
 
 CNAME 
-* 
+* Canonical Name Record
+* Maps domain names to one another
+    * lessons.kimschlesinger.com <> objectives.kimschlesinger.com
 
 CVE 
 * Common vulnerabilities and exposures 
+
+DAST 
+* Dynamic Application Security Testing
+* black box security testing: you just try to get into the app without access to the codebase 
 
 DNS 
 * Domain Name Service  
@@ -86,6 +95,10 @@ EC2
 
 Egress Controller 
 *   
+
+EOF 
+* End of File 
+* How to specify no more data can be read from a source (usually a file or stream)
 
 EKS 
 * Elastic Kubernetes Service 
@@ -317,6 +330,10 @@ RSA Encryption
 Runbook
 * A set of instructions for what to do when something goes wrong with an application or service 
 * An operation manual for what to do when you are paged
+
+SAST 
+* Static Application Security Testing
+* Software that analyzes code and flags potential security vulnerabilities 
 
 scm
 * source control manager like github or bitbucket 

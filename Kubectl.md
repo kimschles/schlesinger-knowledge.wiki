@@ -152,4 +152,9 @@ Temporarily create a container with some basic tooling on it. It will be destroy
 
 `echo 'test.back.slash:1|c' | nc -w1 -u datadog-statsd-datadog.kube-system 8125` <-- sends a ping to the datadog agent so you cna see it in the datadog ui
 
+Get all pods in a cluster 
+* `kubectl get pod -o=custom-columns=NODE:.spec.nodeName,NAME:.metadata.name --all-namespaces`
 
+Forward a port to view in your browser
+* `kubectl -n pozole port-forward <name-of-pod> 15090:15090` 
+* Go to `http://localhost:15090/`

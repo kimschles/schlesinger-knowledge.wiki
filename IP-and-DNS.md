@@ -4,6 +4,9 @@
 
 [Khan Academy: IP and DNS](https://www.khanacademy.org/computing/computer-science/internet-intro/internet-works-intro/v/the-internet-ip-addresses-and-dns)
 
+### IP 
+
+#### Basics 
   * Internet Protocol Address
   * A number to identify a piece of hardware on a network (the internet and others)
   * IP addresses were developed by Vint Cerf and Bob Kahn to make sure that networks could communicate with one another. 
@@ -17,6 +20,29 @@
     * The fourth slot is the addresses of the specific device
   * IPv6 format: `2400:cb00:2048:1::c629:d7a2` (hexidecimal)
     * 128 bits per addresses
+
+#### Private vs. Public IP adddress 
+[_Private IP Addresses_](https://www.lifewire.com/what-is-a-private-ip-address-2625970) 
+* Used behind a router or NAT device 
+* Sometimes called 'local IP addresses' 
+* The addresses are not available publically 
+* Private Addresses Ranges: 
+  * `10.0.0.0` to `10.255.255.255`
+  * `172.16.0.0` to `172.31.255.255`
+  * `192.168.0.0` to `192.168.255.255`
+* Said another way: 
+  * `10.0.0.0/8` (~ 16 million addresses)
+  * `172.16.0.0/12` (~ 1 million) 
+  * `192.168.0.0/16` (~ 65,000)
+* Most home routers have the address `192.168.1.1`
+* Find your default gateway (on MacOS): `netstat -rn | grep default` 
+* _Reserved IP addresses_ 
+  * `127.0.0.1` to `127.255.255.255` 
+  * Loopback address (localhost!)
+
+
+
+### DNS 
 
   * DNS servers have a list of domain names and the IP address of those domains
   * IP versions: IPv4 and IPv6
@@ -36,3 +62,8 @@
 * The root server will tell the computer to check the top-level domain node (`.org`, `.com`, `.io`)
 
 
+Check DNS
+* `host <domain.com>`
+* `netstat -rn`
+  * See the IP tables on your computer 
+* `dig NS <domain.com>`
