@@ -1,6 +1,6 @@
 Terraform is used to create and change infrastructure resources like physical servers, VMs, containers, etc. 
-Terraform generates configuration files with the following extensions: `.tf`, `.tfplan`, `tfstate` 
-
+Terraform generates configuration files with the following extensions: `.tf`, `.tfplan`, `tfstate`. 
+1
 ### Glossary 
 * _provider_: Infrastructure software like Kuberenetes, Chef, AWS, GCP
     * From the docs: "A Provider is the logical abstraction of an upstream API" 
@@ -18,9 +18,13 @@ Terraform generates configuration files with the following extensions: `.tf`, `.
 * `terraform apply` 
     * Does the things 
     * Generates or changes the `terraform.tfstate` file 
-    * Pulls images and launches containers! 
-* `docker ps` 
-    * Look at your docker containers 
+    * Pulls images and launches containers, etc.  
 * `terraform show` 
 
-### [Deploy an nginx container using Terraform](https://www.katacoda.com/courses/terraform/deploy-nginx)    
+
+### Import 
+* Use `import` when you are importing existing resources that were created without terraform (the AWS Console, GCP, etc), and bring it under management by Terraform 
+    * `terraform import`
+    * If you have an s3 bucket, you will declare that information in another file like `backend.tf` 
+
+
