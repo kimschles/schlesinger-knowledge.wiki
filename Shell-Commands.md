@@ -255,3 +255,6 @@ Let's you see information about your kernel
 * `apropos <search_term>` searches the `whatis` database for the search term
   * shows a list of man pages that contain the search term
   `man -k <search_term>` does the same thing
+
+* `reset` 
+  * Reset your terminal window. 

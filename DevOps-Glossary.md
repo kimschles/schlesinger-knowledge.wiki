@@ -15,6 +15,9 @@ AMI
 API Gateway
 * 
 
+APM Metrics
+* Application Performance Metrics 
+
 ARN 
 * AWS 
 * Amazon Resource Names 
