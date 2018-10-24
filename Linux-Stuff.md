@@ -53,3 +53,6 @@ kernel init process
 
 `awk` 
 
+
+See which version of linux you're running: `cat /etc/issue` 
+* `apk` is the package manager for Alpine Linux

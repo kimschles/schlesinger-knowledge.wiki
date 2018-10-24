@@ -9,5 +9,8 @@ S3 Buckets are a file repository
     * Principal: who is accessesing the resource
     * Action: What you want the principal to be able to do (loosely mapped to CRUD actions)
     * Resource: The ARN of the buckets(s) that the policy will be applied to.  
-            
+
+
+* `aws s3 ls` shows you all your s3 buckets 
+* `aws sts get-caller-identify` shows you the ARN of the user who is making the requests
             
