@@ -258,3 +258,5 @@ Let's you see information about your kernel
 
 * `reset` 
   * Reset your terminal window. 
+
+

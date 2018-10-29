@@ -37,6 +37,10 @@ ARP
 * Address Resolution Protocol
 * Translates IP addresses to hardware addresses
 
+BGP 
+* Border Gateway Patrol 
+* A way to exchange information between different servers (cloud to on-prem, aws to gcp)
+
 Booting 
 * Starting up a computer
 * Short for 'bootstrapping' because the computer has to pull itself up by its bootstraps 
@@ -284,7 +288,8 @@ JjyzfN746vaInA1KxYEeI1Rx5KXY8zIdj6a7hhphpj2E04
 C3Fayua4DRHyZOLmlvQ6tIChY0ClXXuefbmVSDeUHwc8Yu
 B7xxt8BVc69rLeHV15A0qyx77CLSj3tCx2IUXVqRs5mlSb
 vA==
------END CERTIFICATE-----```
+-----END CERTIFICATE-----
+```
 
 persistant volumes
 *
