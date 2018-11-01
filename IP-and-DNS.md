@@ -61,6 +61,11 @@
 * If chache doesn't have a domain name and IP address saved, the browser (?) checks the root server
 * The root server will tell the computer to check the top-level domain node (`.org`, `.com`, `.io`)
 
+#### Kinds of DNS Servers 
+* Recursive
+* Authoritative 
+* DNS servers cache records. Each record has a Time to Live (TTL) that specifies how long to cache the record. 
+
 
 Check DNS
 * `host <domain.com>`
