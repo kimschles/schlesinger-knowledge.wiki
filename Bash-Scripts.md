@@ -47,3 +47,10 @@ the `$PATH` variable is a set of folders where executable programs live.
 * `!=`
 * `=~`
     * Used when a regular expression is involved. The right side is considered an extended regular expression. If the left side matches, the operator returns 0, and 1 otherwise.
+
+### Exit Codes 
+* success is `0`
+* failure is anything other than `0` 
+* Show the exit code of the last process: 
+    * `echo $?` 
+* Scripts should 

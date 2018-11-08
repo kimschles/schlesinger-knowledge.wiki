@@ -27,4 +27,7 @@ Terraform generates configuration files with the following extensions: `.tf`, `.
     * `terraform import`
     * If you have an s3 bucket, you will declare that information in another file like `backend.tf` 
 
+### Tainting a Resourec
+* When you 'taint' a resource, you force it to be destroyed and recreated on the next apply 
+    * `terraform taint aws_security_group.allow_all` 
 

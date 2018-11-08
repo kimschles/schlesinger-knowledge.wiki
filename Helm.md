@@ -37,3 +37,6 @@ Look at what you've deployed with helm
     * The error: when you run a helm command, you will see 'tiller not present in cluster. Have you run `helm init`?' 
     * When you run `helm init`, you will see: `warning: Tiller is already installed in this cluster`
 * SOLUTION: `helm init --upgrade` 
+
+* A common error: `Error: UPGRADE FAILED: "contact-context-develop" has no deployed releases` 
+* It's a bug in helm. The fix: `helm delete --purge <releasename>` 
