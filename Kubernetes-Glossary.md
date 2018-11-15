@@ -11,12 +11,14 @@ Annotations
 * A way of adding metadata to a K8s object
 * Labels are another way of doing this 
 
-```"metadata": {
+```
+"metadata": {
   "annotations": {
     "key1" : "value1",
     "key2" : "value2"
   }
-}```
+}
+```
 
 
 Layer 
