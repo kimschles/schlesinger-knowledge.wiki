@@ -181,7 +181,7 @@ Let's you see information about your kernel
 1. Next, `~/.bashrc`
   * non-login functions and aliases 
 1. Then, `/etc/bashrc` 
-  * system-wide functions and alsiases 
+  * system-wide functions and aliases 
 
 **Logout**
 1. `.bash_logout` 
@@ -258,5 +258,7 @@ Let's you see information about your kernel
 
 * `reset` 
   * Reset your terminal window. 
+
+
 
 

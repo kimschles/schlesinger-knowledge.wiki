@@ -50,9 +50,6 @@ Booting
     * Run startup scripts and system daemons
     * Maintain processes and manage system state transitions 
 
-Bucket 
-* 
-
 Canary Deployments
 * Testing a new feature in production 
 * The new feature is pushed to a small subset of servers, and therefore, servers 
@@ -72,6 +69,13 @@ Cluster
 Cloud Hosting 
 * Hosting is spread across multiple servers that someone else monitors and controls 
 * Computer resources are shared with others 
+
+Cloud NAT 
+* Goole Cloud Platform 
+* Cloud Network Address Translation
+* Allows google VMs to connect to the internet even when they don't have an external IP address 
+* This is outbound only; there is no feature that allows traffic into the VM. 
+* In GCP, you must set up 1 Cloud NAT for every region
 
 Cloud Native Technologies 
 * 

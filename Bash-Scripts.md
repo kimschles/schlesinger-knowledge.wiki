@@ -54,3 +54,9 @@ the `$PATH` variable is a set of folders where executable programs live.
 * Show the exit code of the last process: 
     * `echo $?` 
 * Scripts should 
+
+### Built-In Vairiables
+* run `./install.sh 1 2 3`
+    * `$#`: the length of the input (`3`)
+    * `$@`: the input (`1 2 3`)
+    * `$?`: was the last command successful? If yes, the result will be `0` 
