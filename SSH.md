@@ -1,7 +1,9 @@
 # SSH 
 
 ## Vocabulary 
+* SSH stands for Secure SHell 
 * SSH is a remote login program 
+* SSH uses port 22 to connect your computer to another computer
 * The ssh-agent is a program that holds private keys used for public key authentication. See: [https://linux.die.net/man/1/ssh-agent](https://linux.die.net/man/1/ssh-agent)
 * `$SSH_AUTH_SOCK` is an env variable required for `ssh-add` to work 
 
@@ -15,5 +17,5 @@
 * Delete all identities from the agent: 
     * `ssh-add -D` 
 
-* Add an identity to the `ssh-agent` _and_ store the passprhase in the user's keychain.     
+* Add an identity to the `ssh-agent` _and_ store the passprhase in your keychain.     
     * `ssh-add -K ~/.ssh/id_rsa`

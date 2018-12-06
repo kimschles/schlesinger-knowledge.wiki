@@ -79,14 +79,8 @@
  `ab -n 30000 -c 100 http://<external_ip_here`
  * This sends 30,000 requests, 100 at a time
 
- * Add your rsa_id 
- `ssh-add` 
-
 * Name server lookup
 `nslookup <domain.com>`
-
-*
-`set +x` 
 
 * Copy something from your cli to your mac clipboard 
 `pbcopy` 
