@@ -33,5 +33,13 @@ Knative ia a new Kubernetes-based platform to build, deploy, and manage modern s
 * Powerful primitives for connecting event sources to consumers
 * Rich ecosystem of local, public cloud or API-based event sources 
 
+## Tutorials 
+_KubeConf 2018_ 
+* [Instruqt Knative](https://instruqt.com/public/topics/knative)
+* Knative has three components: 
+    1. Build
+    2. Serve 
+    3. Eventing (management and delivery of events)
 
-
+### Commands 
+* `knctl` 

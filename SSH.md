@@ -19,3 +19,6 @@
 
 * Add an identity to the `ssh-agent` _and_ store the passprhase in your keychain.     
     * `ssh-add -K ~/.ssh/id_rsa`
+
+* Start the `ssh-agent` in the background
+    * `eval "$(ssh-agent -s)"` 

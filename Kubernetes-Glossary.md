@@ -174,8 +174,6 @@ PDB
 CronJob
 StatefulSet
 Namespace
-ConfigMap
-Secret 
 PersistentVolume
 
 gke: in the intial setup, when you select a number of nodes, that is nodes per zone
