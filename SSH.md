@@ -22,3 +22,6 @@
 
 * Start the `ssh-agent` in the background
     * `eval "$(ssh-agent -s)"` 
+
+* Create a public key using a private key that lives in a file 
+    * `ssh-keygen -y -f <private key> > <public key>`

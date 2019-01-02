@@ -164,3 +164,6 @@ See all resources that are available on your cluster
 
 Can I? 
 * `kubectl can-i <>`
+
+Switch Contexts 
+* `kubectl config use-context <context>` 

@@ -43,3 +43,46 @@ $ kubectl run busybox --image=busybox --schedule="* * * * *" --restart=OnFailure
 
 
 kubectl create vs. apply 
+
+
+## Basic Pod and NodePort Service
+```apiVersion: v1
+kind: Pod
+metadata:
+  name: basicpod
+  labels:
+    type: webserver
+spec:
+  containers:
+  - name: webcont
+    image: nginx
+    ports:
+    - containerPort: 80```
+
+```apiVersion: v1
+kind: Service
+metadata:
+  name: basicservice
+spec:
+  selector:
+    type: webserver
+  type: NodePort
+  ports:
+  - protocol: TCP
+    port: 80```
+
+### Basic Pod with Fluentd Sidecar 
+```apiVersion: v1
+kind: Pod
+metadata:
+  name: basicpod
+  labels:
+    type: webserver
+spec:
+  containers:
+  - name: webcont
+    image: nginx
+    ports:
+    - containerPort: 80
+  - name: fdlogger
+    image: k8s.gcr.io/fluentd-gcp:1.30```

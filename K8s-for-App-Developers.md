@@ -48,7 +48,26 @@ Using K8s is challenging for developers. There is no UX SIG for Kubernetes
 * Provision + secure secrets 
     * Make sure you can rotate passwords
 * **Encode** things 
+    * Build tools that enable app developers to implment best practices 
 
-## 
+## Tango    
+* A fake tool that implements the patterns above 
+* `tango install` 
+    * Setup Docker builds
+    * Setup Tiller, Jaeger, ingress controller, metrics monitoring 
+* `tango init` 
+*  `tango deploy` 
+    * Runs `docker build && docker push` 
+    * sets up monitoring, tracing, canary deploys 
+    * deploys! 
+* `tango duplicate` 
+* `tango delete` 
+* `tango service`      
+
+## Tools that Do Some of This 
+* [Draft](https://draft.sh)
+    * https://github.com/azure/draft
+* Gitops + [Keel](https://keel.sh) 
+* 
 
 

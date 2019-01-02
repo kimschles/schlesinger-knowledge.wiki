@@ -253,6 +253,9 @@ Let's you see information about your kernel
 * `reset` 
   * Reset your terminal window. 
 
+* `kubectl get pods | grep -v 3d`
+  * Exclude 3d from the search 
 
-
+* Change into root user 
+  * `sudo -i` 
 
