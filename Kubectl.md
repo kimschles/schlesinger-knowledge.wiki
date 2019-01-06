@@ -158,3 +158,12 @@ Get all pods in a cluster
 Forward a port to view in your browser
 * `kubectl -n pozole port-forward <name-of-pod> 15090:15090` 
 * Go to `http://localhost:15090/`
+
+See all resources that are available on your cluster 
+* `kubectl api-resources` 
+
+Can I? 
+* `kubectl can-i <>`
+
+Switch Contexts 
+* `kubectl config use-context <context>` 

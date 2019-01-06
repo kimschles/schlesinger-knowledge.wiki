@@ -20,7 +20,6 @@ Annotations
 }
 ```
 
-
 Layer 
 
 Cluster
@@ -116,7 +115,31 @@ Namespace
 * Applications within the same namespace can talk to each other 
 
 Configmap 
-*
+* A way to store non-confidential configuration data 
+* Example: 
+```apiVersion: v1
+data:
+  game.properties: |
+    enemies=aliens
+    lives=3
+    enemies.cheat=true
+    enemies.cheat.level=noGoodRotten
+    secret.code.passphrase=UUDDLRLRBABAS
+    secret.code.allowed=true
+    secret.code.lives=30
+  ui.properties: |
+    color.good=purple
+    color.bad=yellow
+    allow.textmode=true
+    how.nice.to.look=fairlyNice
+kind: ConfigMap
+metadata:
+  creationTimestamp: 2016-02-18T18:52:05Z
+  name: game-config
+  namespace: default
+  resourceVersion: "516"
+  selfLink: /api/v1/namespaces/default/configmaps/game-config
+  uid: b4952dc3-d670-11e5-8cd0-68f728db1985```
 
 Replication Controller 
 * Ensures that a certain number of pod replicas run at the same time 
@@ -126,6 +149,8 @@ Secrets
 * K8 has a secrets object
 * Secrets are stored in etcd
 * RO: store secrets in a cloud storage bucket, not in the container
+* How to store confidential data like API keys
+* Secrets are obfuscated with base64 encoding 
 
 Liveness Probe
 * Determines when K8s restarts a container 
@@ -167,8 +192,6 @@ Controller
 CronJob
 StatefulSet
 Namespace
-ConfigMap
-Secret 
 PersistentVolume
 
 gke: in the intial setup, when you select a number of nodes, that is nodes per zone

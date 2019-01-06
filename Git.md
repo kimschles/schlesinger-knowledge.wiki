@@ -36,6 +36,16 @@ Revert
 Revert a merge commit (choose the first sha)
 * `git revert -m 1` 
 
+## Tags 
+Add a git tag: 
+    * `git tag 2.1`
+
+Look at git tags: 
+    * `git tag` 
+
+Push up a git tag: 
+    * `git push origin --tags` 
+
 ## Learning Resources: 
 
 * https://learngitbranching.js.org/ 
@@ -44,7 +54,6 @@ Revert a merge commit (choose the first sha)
 * https://www.youtube.com/watch?v=tukOm3Afd8s
 * https://www.youtube.com/watch?v=dO9BtPDIHJ8
 * https://www.youtube.com/watch?v=SxzjZtJwOgo
-
 
 
 Look at your SSH env variable(s):
