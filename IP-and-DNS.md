@@ -72,3 +72,72 @@ Check DNS
 * `netstat -rn`
   * See the IP tables on your computer 
 * `dig NS <domain.com>`
+
+--- 
+## How DNS Works 
+
+_Software Freedom School, January 5, 2019_
+
+[https://cfedde.gitlab.io/how-dns-works-and-why-you-care/]()
+
+The Domain Name System is a distributed Hierarchical database with low referential integrity. 
+* low referential integrity means that different servers might have different information
+
+DNS is organized as a hierarchy. There is a tree that contains records. The top is root, then TLDs, then second-level domains
+
+![](https://www.inetdaemon.com/img/dns-hierarchy.gif)
+
+Root name server 
+* The first step in resolving human readable domain names into their IP address
+* `.` 
+
+TLD = top level domain 
+* `.com`, `.edu`, `.gov`, etc. 
+* You can lookup the root name servers for a TLD with `dig <tld> ns`, for example  `dig com ns` 
+
+### Types of DNS records
+* A records (for ipv4) 
+* AAAA records (for ipv6)
+* PTR records
+* MX records (mail servers)
+* SRV
+* LOC
+* TXT (text)
+
+Fun fact: DNS uses UDP, not TCP 
+
+### Command Line Tools 
+
+* `whois <domain.name>` 
+  * a domain name directory maintained by ICANN and IANA 
+  * `whois` gives your information about the domain name registrar and who administers the domain
+
+* `dig`: domain information groper (perform DNS lookups) 
+* A way to get information from a DNS name server 
+  * `dig kimschlesinger.com ` 
+    * Returns the A records 
+  * `dig NS <domain_here>`
+  * When no command line arguments or options are given, dig will perform an NS query for "." (the root).
+  * `dig your_domain_name.com +short` for the IP addresses 
+
+[Digital Ocean `dig`](https://www.digitalocean.com/community/tutorials/how-to-use-dig-whois-ping-on-an-ubuntu-vps-to-query-dns-data)
+
+
+* `nslookup` is like `dig`, but returns less information 
+
+### DNS configuration
+* `/etc/resolv.conf` on linux machines 
+* See DNS configuration on a mac: `scutil --dns` 
+
+
+
+
+
+## Possible Learning Objectives 
+* Describe the purpose of DNS 
+* Explain the difference between TCP and UDP
+* View information about a specific domain name with `whois`
+* View the A records of a specific domain name with `dig` 
+* Describe the difference between NS and SOA 
+* Identify the root name servers for the info domain using `dig`
+* Illustrate how DNS resolves a domain name

@@ -61,3 +61,7 @@ Like a telephone switchboard. A port is like the jack.
 
 `ARG` 
 * Allows the developer to set values during the `docker build` process 
+
+`HEALTHCHECK` 
+* A way to check if a running container is healthy 
+*
