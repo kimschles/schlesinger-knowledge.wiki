@@ -2,9 +2,9 @@
 
 Since 2017, whenever I learned something new, I took notes and saved them in this wiki. You can click on the topics on the right to see more. 
 
-This year, I'm focusing on refining my skills as a developer and manager, and I've set some goals about what I'd like to learn. See below for more information. 
+To see what I'm up to in 2019, check out the two files below: 
 
 * [2019 Goals](https://github.com/kimschles/schlesinger-knowledge/wiki/2019-Goals)
-* [Books I've Read in 2018](https://github.com/kimschles/schlesinger-knowledge/wiki/2018-Books)
+* [Books I've Read in 2019]()
 
 You can find me on [twitter](https://twitter.com/kimschles), [github](https://github.com/kimschles),[linkedin](https://www.linkedin.com/in/kimschlesinger/) and my personal site, [kimschlesinger.com](https://kimschlesinger.com/). 
