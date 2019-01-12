@@ -1,4 +1,4 @@
-😄 Welcome to my Knowledge Wiki! My name is [Kim Schlesinger](https://kimschlesinger.com/), and I'm an educator, software developer, Buddhist and aspiring anti-racist. 
+😄 Welcome to my Knowledge Wiki! My name is Kim Schlesinger, and I'm an educator, DevOps Engineer, Buddhist and aspiring anti-racist. 
 
 Since 2017, whenever I learned something new, I took notes and saved them in this wiki. You can click on the topics on the right to see more. 
 
