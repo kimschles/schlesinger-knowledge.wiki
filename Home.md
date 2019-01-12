@@ -1,6 +1,6 @@
 😄 Welcome to my Knowledge Wiki! My name is Kim Schlesinger, and I'm an educator, DevOps Engineer, Buddhist and aspiring anti-racist. 
 
-Since 2017, whenever I learned something new, I took notes and saved them in this wiki. You can click on the topics on the right to see more. 
+Since 2017, whenever I've learned something new, I've saved my notes in this wiki. You can click on the topics on the right to see more. 
 
 To see what I'm up to in 2019, check out the two files below: 
 
