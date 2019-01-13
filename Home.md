@@ -2,7 +2,7 @@
 
 Since 2017, whenever I've learned something new, I've saved my notes in this wiki. You can click on the topics on the right to see more. 
 
-To see what I'm up to in 2019, check out the two files below: 
+To see what I'm up to in 2019, check out the two pages below: 
 
 * [2019 Goals](https://github.com/kimschles/schlesinger-knowledge/wiki/2019-Goals)
 * [Books I've Read in 2019](https://github.com/kimschles/schlesinger-knowledge/wiki/2019-Books)
