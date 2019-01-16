@@ -3,5 +3,5 @@
 * Apply for at least 5 conference talks 
 * Transcribe at least 1 song, and play it from memory 
 * Bits and Bytes blog post 
-* Home Goals 
-* Budget Goals 
+* Some currently undefined home goals 
+* Start using budgeting software to get a better handle on my spending habits and mid-term financial goals

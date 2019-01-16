@@ -33,8 +33,10 @@ CRD
 Pod 
 * Generally, one container 
     * One process in one container 
+* An example of multiple containers in one pod: file puller, volume, web server
 * A group of containers that K8 deploys and schedules. A pod is one node, and all containers in a pod share an IP address, kernel namespaces and filesystems via localhost
-* A pod is the simplest thing in K8s. A set of running containers on your cluster
+* A pod is the simplest thing in K8s. A set of running containers on your cluster.
+* All things in one pod share an IP address and port space. They can communicate with each other via `localhost` 
 
 Deployment 
 * Manages pods 
@@ -73,7 +75,9 @@ LoadBalancer
 * kube-dns entry 
 
 Ingress 
-* Routes to pods in aservie 
+* A door that allows access from outside the cluster
+* Routes to pods in a service
+* All your routing table rules can be kept in one resource 
 * URL aware 
 * External IP (cloud providers)
 * Reverse proxy 
@@ -155,8 +159,15 @@ Liveness Probe
   * an http request returns a response with a code 200-500
   * A TCP socket is established
 
+
 Readiness Probe
 * Determines when a container is ready to accept traffic 
+* Checks is a container is ready to accept traffic, and does not do any more checks 
+
+Health Check
+* Establishes a connection on a TCP socket
+* HTTP `GET` returns 200-399
+* A command returns exit 0
 
 Job
 * Runs once to completion
@@ -173,6 +184,13 @@ PDB
 * Goal: high availability 
 * You can set the minimum avialable pods 
 * You can set the maximum unavailable pods 
+
+kube-apiserver
+* Contains information about the state of all K8s objects
+* 
+
+Controller
+* a watch loop 
 
 
 CronJob

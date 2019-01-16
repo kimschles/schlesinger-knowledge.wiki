@@ -154,6 +154,7 @@ Let's you see information about your kernel
 * domain information groper (perform DNS lookups) 
   * `dig NS <domain_here>`
 
+
 ### Command History 
 * You command history is stored in `.bash_history`
 * `$HISTFILESIZE` sets how many commands to keep in your history 

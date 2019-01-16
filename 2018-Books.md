@@ -11,18 +11,24 @@
 * _The One World Schoolhouse: Education Reimagined_ by Salman Khan
 * _The Subtle Art of Not Giving a Fuck: A Counterintuitive Approach to Living a Good Life_ by Mark Manson
 * [_Messy: The Power of Disorder to Transform Our Lives_ by Tim Harford](https://github.com/kimschles/schlesinger-knowledge/wiki/Messy)
-* _Reset : My Fight for Inclusion and Lasting Change_ by Ellen K. Pao
+* _Reset: My Fight for Inclusion and Lasting Change_ by Ellen K. Pao
 * _So You Want to Talk About Race_ by Ijeoma Oluo
 * _Mating in Captivity_ by Ester Perel
 * _Around the Way Girl_ by Taraji P. Henson
-* [_Distributed Systems Observability: A Guide To Building Robust Systems_ by Cindy Sridharan](https://github.com/kimschles/schlesinger-knowledge/wiki/Distributed-Systems-Observability)
 * _Working Stiff: Two Years, 262 Bodies, and the Making of a Medical Examiner_ by Judy Melinek
 * _From Here to Eternity: Traveling the World to Find the Good Death_ by Caitlin Doughty
+* _Hunger_ by Roxane Gay 
+* _You'll Grow Out Of It_ by Jessi Klein
+* _Wishful Drinking_ by Carrie Fisher 
+* _We Are Never Meeting in Real Life_ by Samantha Irby 
+* _Why Not Me?_ by Mindy Kaling
+* _Shrill_ by Lindy West
+* _I Remember Nothing_ by Nora Ephron
+* _Broad Band: The Untold Story of the Women who Made the Internet_ by Claire L. Evans
  
 ### Fiction
 
 * _Call Me By Your Name_ by Andre Aciman
 * _Station Eleven_ by Emily St. John Mandel
-* _The Painter_ by Peter Heller
-* _I, Robot_ by Isaac Asimov
-
+* _Gone Girl_ by Gillian Flynn
+* _Dietland_ by Sarai Walker
