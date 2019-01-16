@@ -39,4 +39,13 @@ Look at what you've deployed with helm
 * SOLUTION: `helm init --upgrade` 
 
 * A common error: `Error: UPGRADE FAILED: "contact-context-develop" has no deployed releases` 
-* It's a bug in helm. The fix: `helm delete --purge <releasename>` 
+* It's a bug in helm. The fix: `helm delete --purge <releasename>`
+
+
+Use homebrew to switch versions of kubernetes-helm
+See here: https://github.com/helm/helm/issues/1523#issuecomment-423357734
+
+```$ brew unlink kubernetes-helm
+$ brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/78d64252f30a12b6f4b3ce29686ab5e262eea812/Formula/kubernetes-helm.rb
+$ brew switch kubernetes-helm 2.9.1```
+ 

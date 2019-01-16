@@ -259,3 +259,5 @@ Let's you see information about your kernel
 * Change into root user 
   * `sudo -i` 
 
+* Search for an executable (the example is openvpn) 
+  * `sudo find / -type f -name "openvpn"` 

@@ -44,6 +44,13 @@ $ kubectl run busybox --image=busybox --schedule="* * * * *" --restart=OnFailure
 
 kubectl create vs. apply 
 
+1. Create a basic bod and service 
+1. Create a multi-continaer pod
+1. Create a simple deployment
+1. Deploy a simple python app 
+1. Increase the number of replicas to 6
+
+
 
 ## Basic Pod and NodePort Service
 ```apiVersion: v1
