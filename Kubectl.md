@@ -169,4 +169,8 @@ Can I?
 Switch Contexts 
 * `kubectl config use-context <context>`
 
-trigger a rolling restart of the aws iam auth pods to pick  up the new config map changes: `kubectl patch ds aws-iam-authenticator -n kube-system -p '{"spec":{"template":{"metadata":{"annotations":{"rolling_update":"'$(date +%s)'"}}}}}'` 
+trigger a rolling restart of the aws iam auth pods to pick  up the new config map changes: 
+* `kubectl patch ds aws-iam-authenticator -n kube-system -p '{"spec":{"template":{"metadata":{"annotations":{"rolling_update":"'$(date +%s)'"}}}}}'` 
+
+Change the image of an nginx pod: 
+* `kubectl set image pod/nginx nginx=nginx:1.7.1`
