@@ -3,11 +3,12 @@ https://www.katacoda.com/courses/kubernetes/kubectl-run-containers
 
 `get`, `describe` and `delete` 
 
-Check your version of minikube
-* `minikube version` 
-
-Start your cluster 
-* `minikube start` 
+## Abbreviations
+* `deploy` is deployment
+* `rs` is replicaset
+* `po` is pod
+* `svc` is service
+* `ep` is endpoint
 
 See it all 
 * `kubectl get all` 
@@ -166,4 +167,10 @@ Can I?
 * `kubectl can-i <>`
 
 Switch Contexts 
-* `kubectl config use-context <context>` 
+* `kubectl config use-context <context>`
+
+trigger a rolling restart of the aws iam auth pods to pick  up the new config map changes: 
+* `kubectl patch ds aws-iam-authenticator -n kube-system -p '{"spec":{"template":{"metadata":{"annotations":{"rolling_update":"'$(date +%s)'"}}}}}'` 
+
+Change the image of an nginx pod: 
+* `kubectl set image pod/nginx nginx=nginx:1.7.1`

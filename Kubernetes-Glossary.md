@@ -154,6 +154,10 @@ Secrets
 
 Liveness Probe
 * Determines when K8s restarts a container 
+* Types of liveness probes: 
+  * a command returns a 0 exit value
+  * an http request returns a response with a code 200-500
+  * A TCP socket is established
 
 
 Readiness Probe
