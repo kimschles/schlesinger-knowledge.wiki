@@ -1,9 +1,10 @@
-# Intro do DevOps Course
+# SoFree Intro to DevOps Course
 
-(https://gitlab.com/asayre/introtodevops)[https://gitlab.com/asayre/introtodevops]
+https://gitlab.com/asayre/introtodevops
 
 ---- 
 Class Norms 
+
 _TO DO_ 
 
 
@@ -48,8 +49,9 @@ _By the end of this lab, you will:_
 ## 6. Continuous Integration (Kim)
 _By the end of this lab, you will:_
 1. Configure a gitlab pipline to build and test the webserver
-1. Explain what 'pipeline' means in the context of Continuous Integration
 1. Define Continuous Integration  
+1. Explain what 'pipeline' means in the context of Continuous Integration
+
 
 ## 7. Manual Deployment (Kim)
 _By the end of this lab, you will:_

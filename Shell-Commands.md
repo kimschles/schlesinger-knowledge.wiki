@@ -262,3 +262,6 @@ Let's you see information about your kernel
 
 * Search for an executable (the example is openvpn) 
   * `sudo find / -type f -name "openvpn"` 
+
+* Find your IP address from the command line: 
+  * `curl ifconfig.co` 
