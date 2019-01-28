@@ -30,6 +30,23 @@
   - [ ] Understand Services
   - [ ] Basic Network Policies
 
+
+## Exam January 2019
+* 18 questions
+* Questions are weighted differently 
+* Be strategic about which questions you answer
+* The terminal is kinda crappy 
+* use set-context 
+* investigate crashing pods 
+* pipe text and logs to a specific file path 
+* Copy and paste the file paths that you are asked to send a file to 
+* Side car with a shared value 
+* Use the `--dry-run` 
+* `kubectl run nginx --image-nginx` 
+* `--restart=Never` makes a pod
+* ^^ without that makes a deployment 
+
+
 ## Run
 
 The `kubectl run` command lets you quickly create a K8s deployment,pod, job or cronjob. 
