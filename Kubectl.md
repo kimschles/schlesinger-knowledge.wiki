@@ -174,3 +174,19 @@ trigger a rolling restart of the aws iam auth pods to pick  up the new config ma
 
 Change the image of an nginx pod: 
 * `kubectl set image pod/nginx nginx=nginx:1.7.1`
+
+See what's on your apiserver:
+* `kubectl get apiserver`
+
+See options for configuration and contexts
+* `kubectl config` 
+
+View the yaml of an object
+* `kubectl get <object_type> <name> --export -o yaml` 
+
+Check a rollout:
+* `kubectl rollout status <deploy> <name>`
+
+Edit an object's properties 
+* `kubectl edit <object> <name`>
+
