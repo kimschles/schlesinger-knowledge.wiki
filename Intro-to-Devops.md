@@ -50,7 +50,10 @@ _By the end of this lab, you will:_
 _By the end of this lab, you will:_
 1. Configure a gitlab pipline to build and test the webserver
 1. Define Continuous Integration  
-1. Explain what 'pipeline' means in the context of Continuous Integration
+1. Explain what 'pipeline,' 'stage, 'jobs' and 'scripts' mean in the context of Continuous Integration
+
+* _Make sure to draw a diagram for this lab_ 
+* `dind` is docker in docker. This image ensures that the docker daemon is available to us. 
 
 
 ## 7. Manual Deployment (Kim)

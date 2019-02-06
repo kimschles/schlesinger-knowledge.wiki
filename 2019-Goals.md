@@ -1,6 +1,7 @@
 * Recurse Center Pairing Exercises 
 * Some portion of my DIY Master's of Engineering in Engineering Management 
 * Apply for at least 5 conference talks 
+* Prep a resume for 18F
 * Create learning materials for these topics:
     * Bits and bytes 
     * IP Tables
