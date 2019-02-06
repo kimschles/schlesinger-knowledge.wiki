@@ -31,8 +31,8 @@
   - [ ] Basic Network Policies
 
 
-## Exam January 2019
-* 18 questions
+## Exam Tips from Daniel
+* 19 questions
 * Questions are weighted differently 
 * Be strategic about which questions you answer
 * The terminal is kinda crappy 
@@ -45,6 +45,14 @@
 * `kubectl run nginx --image-nginx` 
 * `--restart=Never` makes a pod
 * ^^ without that makes a deployment 
+
+## Exam Feburary 2019, first attempt 
+* Figure out how to use `edit`
+  * It wouldn't work with vim's `:wq` 
+* Memorize multi-container pods with logging 
+* Memorize env variable syntax 
+* Volume mounts
+
 
 
 ## Run
@@ -110,3 +118,5 @@ spec:
     - containerPort: 80
   - name: fdlogger
     image: k8s.gcr.io/fluentd-gcp:1.30```
+
+

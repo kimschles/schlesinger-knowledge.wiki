@@ -190,3 +190,8 @@ Check a rollout:
 Edit an object's properties 
 * `kubectl edit <object> <name`>
 
+Get available endpoints: 
+* `kubectl get ep` 
+
+Expose a deployment on port 6262
+* `kubectl expose deploy <deployment_name> --port=6262 --target-port=8080`
