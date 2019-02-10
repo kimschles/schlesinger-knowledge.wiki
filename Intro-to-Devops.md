@@ -31,7 +31,8 @@ or if you already know these commands, learn three new commands from this [Comma
 _By the end of this lab, you will:_
 1. Setup SSH keys 
 1. Create and clone a new gitlab repo
-1. Commit and push to your gitlab repo
+1. Commit and push to your new gitlab repo
+1. Clone an existing gitlab repo
 
 * [ ] PR to generate token and create repo from the gitlab gui 
 * [ ] PR to tidy up this lab. May have too many steps. 
