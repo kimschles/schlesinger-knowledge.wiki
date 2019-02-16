@@ -60,9 +60,10 @@ _By the end of this lab, you will:_
 
 ## 7. Manual Deployment (Kim)
 _By the end of this lab, you will:_
-1. Authenticate the server to the registry
+1. Authenticate the server to the gitlab container registry
 1. Add authentication in the CloudFormation template
 1. Run the webserver on your EC2 instance 
+1. Confirm your webserver is running on the internet
 
 ## 8. Automated Deployment (All)
 _By the end of this lab, you will:_
