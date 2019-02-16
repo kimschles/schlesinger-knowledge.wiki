@@ -49,7 +49,8 @@ _By the end of this lab, you will:_
 
 ## 6. Continuous Integration (Kim)
 _By the end of this lab, you will:_
-1. Configure a gitlab pipline to build and test the webserver
+1. Configure a gitlab pipeline to build and test the webserver
+1. Configure a gitlab pipeline to push the latest image to the container registry
 1. Define Continuous Integration  
 1. Explain what 'pipeline,' 'stage, 'jobs' and 'scripts' mean in the context of Continuous Integration
 
