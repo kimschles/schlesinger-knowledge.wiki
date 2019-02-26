@@ -60,3 +60,26 @@ the `$PATH` variable is a set of folders where executable programs live.
     * `$#`: the length of the input (`3`)
     * `$@`: the input (`1 2 3`)
     * `$?`: was the last command successful? If yes, the result will be `0` 
+
+### OMG, why isn't this working? 
+* try wrapping your command in `$( )`
+    * it means 'evaluate this and use the result' 
+* Example: 
+```sh
+exitcode=$(curl -s -o /dev/null -w "%{http_code}" https://gitlab.com/stable-orbit/$REPO_NAME)
+
+echo ${exitcode}
+``` 
+
+### Stuff EJ told me
+```sh
+function clone_and_clean_repo {
+    mkdir temp || true #prevents exit if the dir already exists
+    cd temp
+    git clone git@github.com:reactiveops/$REPO_NAME
+    cd $REPO_NAME
+    rm -rf ./* # rm -rf in a script can be dangerous. $(PWD) was removing the entire direcotry, `./*` removes all non-hidden files in the current directory leaving .git which is required for the next steps
+    echo "# [deprecated] $REPO_NAME\nIf you would like this code, please go to https://gitlab.com/stable-orbit/$REPO_NAME)" > README.md
+    push_changes
+}
+```

@@ -1,4 +1,4 @@
-# CKAD Prep
+# CKAD Prep 
 
 ## Concepts on the Exam
 - [ ] __Core Concepts - 13%__
