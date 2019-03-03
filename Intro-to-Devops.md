@@ -31,7 +31,8 @@ or if you already know these commands, learn three new commands from this [Comma
 _By the end of this lab, you will:_
 1. Setup SSH keys 
 1. Create and clone a new gitlab repo
-1. Commit and push to your gitlab repo
+1. Commit and push to your new gitlab repo
+1. Clone an existing gitlab repo
 
 * [ ] PR to generate token and create repo from the gitlab gui 
 * [ ] PR to tidy up this lab. May have too many steps. 
@@ -48,7 +49,8 @@ _By the end of this lab, you will:_
 
 ## 6. Continuous Integration (Kim)
 _By the end of this lab, you will:_
-1. Configure a gitlab pipline to build and test the webserver
+1. Configure a gitlab pipeline to build and test the webserver
+1. Configure a gitlab pipeline to push the latest image to the container registry
 1. Define Continuous Integration  
 1. Explain what 'pipeline,' 'stage, 'jobs' and 'scripts' mean in the context of Continuous Integration
 
@@ -58,9 +60,10 @@ _By the end of this lab, you will:_
 
 ## 7. Manual Deployment (Kim)
 _By the end of this lab, you will:_
-1. Authenticate the server to the registry
+1. Authenticate the server to the gitlab container registry
 1. Add authentication in the CloudFormation template
 1. Run the webserver on your EC2 instance 
+1. Confirm your webserver is running on the internet
 
 ## 8. Automated Deployment (All)
 _By the end of this lab, you will:_
