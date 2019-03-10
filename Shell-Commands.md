@@ -265,3 +265,9 @@ Let's you see information about your kernel
 
 * Find your IP address from the command line: 
   * `curl ifconfig.co` 
+
+  ## Standard Output and Error 
+  * Standard Output, `stdout`, is the default. When in the command line, it is when thing are printed to the console
+  * It is common to redirect to Standard Error, `stderr`. `2>` 
+    * Example: `ls 2> e`
+  * To send output to _both_ `stout` and `stderr` use `2>&1` 
