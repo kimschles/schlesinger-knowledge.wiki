@@ -41,5 +41,6 @@ note: there's an alternative to turning off the cluster-autoscaler and it is mod
 --- 
 ## Vocabulary 
 
+* A rolling update means that the deployment updates pods one at a time (or whatever cadence) so there is no downtime. 
 * Cordoning a node: no new pods will be scheduled on the node
 * Draining a node: boots out all pods on a node 
