@@ -6,7 +6,7 @@
 * Find a shorter course (5 or fewer hours) that interests you and _do it_! This will be something to talk about in your interview
 
 ## Shortcutfoo 
-* [Shortcutfoo](https://www.shortcutfoo.com/app/dojos/) for is a way to learn an memorize commands 
+* [Shortcutfoo](https://www.shortcutfoo.com/app/dojos/) for is a way to learn and memorize commands 
 * It may sound silly, but if you have commands memorized, you free up your brain to focus on more complex concepts instead of remembering commands. 
 * I recommend the Command Line (unix and linux commands), Git, Network Ports and Compression Dojos 
 
