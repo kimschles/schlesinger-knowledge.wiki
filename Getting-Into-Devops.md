@@ -19,9 +19,9 @@
 
 ## Software Freedom School in Denver
 * [SFS](https://www.sofree.us) is an organization in Denver that teaches in-person workshops on tools and techniques for devops engineers like Docker, Kubernetes, Python and building CI/CD pipelines.
-* There is a fee for their courses, but they are very eager to give out scholarships or work-study programs, so contact the organizer if you need financial aid. 
+    * There is a fee for their courses, but they are very eager to give out scholarships or work-study programs, so contact the organizer if you need financial aid. 
 * [Intro to Devops Course](https://gitlab.com/sofreeus/introtodevops)
     * This course has all the instructions you need to complete it. Give it a shot, and when you need help, ask in the #getting-into-devops channel on Denver Devs. 
 
 ## Start a Glossary 
-* My biggest challenge starting out was parsing the acronyms! Start a glossary, and whenever you encountered a word or acronym you don't know, write it down and define it in your own words. Here's an example: [Kim's Devops Glossary](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Glossary).
+* My biggest challenge starting out was parsing the acronyms! Start a glossary, and whenever you encounter a word or acronym you don't know, write it down and define it in your own words. Here's an example: [Kim's Devops Glossary](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Glossary).
