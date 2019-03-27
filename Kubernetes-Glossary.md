@@ -109,6 +109,13 @@ Service
 * Like a load balancer: allows us to access pods in a consistent way 
 
 Taint 
+* On a node
+* When a node is supposed to avoid scheduling pods with certain properties 
+* Part of 'node affinity' 
+
+Tolerations 
+* On a pod (?)
+
 
 Namespace
 * A way to segment out your workflow and workload 
