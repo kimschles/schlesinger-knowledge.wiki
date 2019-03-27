@@ -1,7 +1,8 @@
 # SRECon 2019 Day 3
-* [Live Tweets](https://twitter.com/Ana_M_Medina/status/1110896229700042752)
+
 ## [Optimizing for Learning by Logan McDonald of Buzzfeed](https://www.usenix.org/conference/srecon19americas/presentation/mcdonald)
 * [Github Gist of Resources](https://gist.github.com/loganmeetsworld/afe509c1b7183b2b98b3ae30c8ebbd89)
+* [Live Tweets](https://twitter.com/Ana_M_Medina/status/1110896229700042752)
 
 * Logan studied Behavioral Economics
 * Senior engineers have 'expert intuition'
@@ -36,6 +37,7 @@
 
 ## [One on One SRE by Amy Robey of Github](https://www.usenix.org/conference/srecon19americas/presentation/tobey)
 * [Live Tweets](https://twitter.com/Ana_M_Medina/status/1110908658722983936)
+
 This talk seeks to answer this question: How can an individual contributor influence availability at company-wide scale?
 
 After a major incident, interview each person involved. At github, they use format below.
@@ -121,12 +123,15 @@ After a major incident, interview each person involved. At github, they use form
 
 ### [Pragmatic Automation by Max Luebbe of Google](https://www.usenix.org/conference/srecon19americas/presentation/luebbe)
 * [Live Tweets](https://twitter.com/msuriar/status/1110931916788764672)
+
 Hybrid automation (a blend between human work and automated work managed by checklists)
 Max's team was tasked with automating the creation of new GCP regions
 
-Two Challenges:
+### Two Challenges:
 1. What is the process to build a cloud location?
 1. Define and automate the processes do deploy and configure the systems
+
+### The Process
 
 * The effort to automate often has little payoff. It's often better for a person to do it manually.
 * Effective automation should amplify people
