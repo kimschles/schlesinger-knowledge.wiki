@@ -1,4 +1,4 @@
-* Recurse Center Pairing Exercises 
+* [Recurse Center Pairing Exercises](https://www.recurse.com/pairing-tasks) 
 * Some portion of my DIY Master's of Engineering in Engineering Management 
 * Apply for at least 5 conference talks 
 * Prep a resume for 18F
