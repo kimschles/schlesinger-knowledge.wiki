@@ -66,6 +66,8 @@
 * Authoritative 
 * DNS servers cache records. Each record has a Time to Live (TTL) that specifies how long to cache the record. 
 
+* Wildcard DNS record: a record in a DNS zone that matches requests for domains that don't exist. `*.example.com` 
+
 
 Check DNS
 * `host <domain.com>`
