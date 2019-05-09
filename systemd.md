@@ -28,7 +28,7 @@
 
 ### Resources
 * Chapter 2 The Unix and Linux System Administration Handbook, Fifth Edition
-* Linux Academy Mastering Systemd 
+* Linux Academy: Mastering Systemd 
 
 
 
