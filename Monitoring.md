@@ -33,6 +33,9 @@ Metrics and structured logging
 
 A good monitoring system has the following attributes: 
 * Speed 
+    * How 'fresh' do your need your data to be? 
+    * How fast can you retrive your data? 
 * Calculations
 * Interfaces 
+    * You should give people different options when looking at the data (types of graphs, ways of drilling down into the data )
 * Alerts 
