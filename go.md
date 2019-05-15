@@ -52,7 +52,59 @@ func functionname(parametername type) returntype {
 * parameters and parametertypes are optional, so a function can look like this: `func functionname(){}`
 
 
-Start at Multiple return values
+### Multiple Return Values
+* a function that takes the length and width of a rectangle and returns the area _and_ perimeter 
+
+```go
+package main
+
+import "fmt"
+
+func runCacluation(length, width float64)(float64, float64){
+    var area = length * width
+    var perimeter = (length + width) * 2 
+    return area, perimeter 
+}
+
+func main(){
+    area, perimeter ;= runCalcuation(10.8, 5.6)
+    fmt.Printf("Area %f Perimeter %f", area, perimeter)
+}
+
+
+```
+### Named Return Values 
+```go
+func rectProps(length, width float64)(area, perimeter float64) {  
+    area = length * width
+    perimeter = (length + width) * 2
+    return //no explicit return value
+}
+```
+
+### Blank Identifier 
+* `_`
+* A way to discard a parameter you aren't using. 
+
+```go
+package main
+
+import (  
+    "fmt"
+)
+
+func rectProps(length, width float64) (float64, float64) {  
+    var area = length * width
+    var perimeter = (length + width) * 2
+    return area, perimeter
+}
+func main() {  
+    area, _ := rectProps(10.8, 5.6) // perimeter is discarded
+    fmt.Printf("Area %f ", area)
+}
+```
+
+
 
 
 

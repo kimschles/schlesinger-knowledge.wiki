@@ -25,7 +25,7 @@ When monitoring, keep things simple:
 > Data collection, aggregation, and alerting configuration that is rarely exercised (e.g., less than once a quarter for some SRE teams) should be up for removal.
 > Signals that are collected, but not exposed in any prebaked dashboard nor used by any alert, are candidates for removal.
 
-Chapter 4 of the SRE Workbook
+## Chapter 4 of the SRE Workbook
 https://landing.google.com/sre/workbook/chapters/monitoring/
 
 
@@ -39,3 +39,14 @@ A good monitoring system has the following attributes:
 * Interfaces 
     * You should give people different options when looking at the data (types of graphs, ways of drilling down into the data )
 * Alerts 
+    * Some alerts are more important than others. How do you classify your alerts? (slack-only vs. pagerduty)
+
+
+### Sources of Monitoring Data 
+* Sources of monitoring data: logs, metrics, distributed tracing and runtime introspection 
+* Metrics are numbers that represent attributes and events 
+* Logs are an append-only record of events
+
+start on Metrics with Purpose
+
+
