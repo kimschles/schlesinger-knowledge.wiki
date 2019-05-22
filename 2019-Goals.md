@@ -15,6 +15,7 @@
     * OSI Model/ Networking at each level
     * Open SSL
     * 'idempotent'  
+    * TLS and certificate authorities 
 * Transcribe at least 1 song, and play it from memory 
 * Some currently undefined home goals 
 * Start using budgeting software to get a better handle on my spending habits and mid-term financial goals

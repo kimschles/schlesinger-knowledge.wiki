@@ -195,3 +195,6 @@ Get available endpoints:
 
 Expose a deployment on port 6262
 * `kubectl expose deploy <deployment_name> --port=6262 --target-port=8080`
+
+Port-forwarding
+* `kubectl port-forward <pod_name> -n <name_space> 8080:8080
