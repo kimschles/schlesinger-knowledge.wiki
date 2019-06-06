@@ -1,4 +1,5 @@
-# Herding Cats : Network Policies For Security and Auditing Using Calico" w/ Drew Oetzel (Tigera)
+# Herding Cats : Network Policies For Security and Auditing Using Calico" 
+Drew Oetzel of Tigera at the June 2019 Kubernetes Colorado Meetup 
 
 [Slides](https://github.com/drew-tigera/HerdingCats/blob/master/Herding%20Cats.pdf) 
 
