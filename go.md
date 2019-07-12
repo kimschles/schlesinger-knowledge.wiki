@@ -104,9 +104,41 @@ func main() {
 }
 ```
 
+## Packages 
+* Write small, modular code with packages
+* Every executable go app has a main function
+    * the main function is the entry point for execution 
+    * the main function lives in the main package
+* `go install` 
+* A good practice: package names match the directory they live in
+* Capitalize function names in packages (Average instead of average)
+* You can alias pacakge names in the import statement: `import m "golang-book/chapter11/math`
 
 
+## Conditional Statements 
+```go
+if condition {
 
+} else if condition {
+
+} else condition {
+
+}``` 
+
+or 
+
+```go
+if statement; condition {
+
+}``` 
+
+Example of the latter: 
+```go
+if name := "Kim"; name == "Kim" {
+    fmt.Println("your name is", name)
+} else {
+    fmt. Println("I do not know your name")
+}
 
 
 

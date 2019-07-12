@@ -198,3 +198,11 @@ Expose a deployment on port 6262
 
 Port-forwarding
 * `kubectl port-forward <pod_name> -n <name_space> 8080:8080
+
+--- 
+* Count the number of pods in a nodepool: 
+    * `k get po --all-namespaces -o wide | grep <name of nodepool> | wc -l` 
+`k get po --all-namespaces -o wide | grep -v  gke-wellio-highmem01pool | wc -l` 
+
+* Get the name of a nodepool: 
+    * `k get nodes | awk '{$1}'` 
