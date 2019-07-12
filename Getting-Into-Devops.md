@@ -29,4 +29,4 @@
 * My biggest challenge starting out was parsing the acronyms! Start a glossary, and whenever you encounter a word or acronym you don't know, write it down and define it in your own words. Here's an example: [Kim's Devops Glossary](https://github.com/kimschles/schlesinger-knowledge/wiki/DevOps-Glossary).
 
 ## Setup an EC2 Ubuntu Instance 
-* Wanna try Linux commands out but have a PC or Mac? Follow this tutorial to [create an Ubuntu EC2 instance](https://medium.com/@jameshamann/setting-up-an-ubuntu-ec2-instance-from-scratch-78a166167a22).
+* Wanna try Linux commands out but you've got a PC or Mac? Follow this tutorial to [create an Ubuntu EC2 instance](https://medium.com/@jameshamann/setting-up-an-ubuntu-ec2-instance-from-scratch-78a166167a22).
