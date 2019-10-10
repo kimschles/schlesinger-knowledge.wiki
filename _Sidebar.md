@@ -4,7 +4,6 @@
 - [Leadership & Management](https://github.com/kimschles/schlesinger-knowledge/wiki/Leadership-&-Management)
 - [[Diversity, Equity and Inclusion]]
 - [[Blockchain & Cryptocurrencies]]
-- [[Goal Setting & Productivity]]
 - [[Entrepreneurship]]
 - [[Write/Speak/Code 2017]]
 - [[Yoga]]

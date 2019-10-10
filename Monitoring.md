@@ -47,6 +47,23 @@ A good monitoring system has the following attributes:
 * Metrics are numbers that represent attributes and events 
 * Logs are an append-only record of events
 
-start on Metrics with Purpose
+### Metrics with Purpose 
+* Alert when you SLI metrics show that your error budget is under threat 
+* SLI metrics should be easy to see on the landing page of your dashboard 
+
+#### Intended Changes 
+* Make sure you can tweek alerting to know when you have made changes to your codebase
+
+#### Dependencies 
+* Monitor responses coming from important dependencies 
+
+#### Saturation
+
+#### Status of Served Traffic 
+
+
+### Testing Alerting Logic 
+* Write tests for your monitoring systems
+* Good luck, you'll have to develop a DSL 
 
 
