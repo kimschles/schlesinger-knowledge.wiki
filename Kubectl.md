@@ -206,3 +206,7 @@ Port-forwarding
 
 * Get the name of a nodepool: 
     * `k get nodes | awk '{$1}'` 
+
+--- 
+Find the AWS name for a node: 
+* `k describe <node_name> | grep ProviderID`
