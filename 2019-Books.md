@@ -6,6 +6,10 @@
 * _American Like Me: Reflections on Life Between Cultures_ by America Ferrera
 * _How to Date Men When You Hate Men_ by Blythe Roberson
 * _GuRu_ by RuPaul
+* _Coders: The Making of a New Tribe and the Remaking of the World_ by Clive Thompson
+* _Permanent Record_ by Edward Snowden 
+* _Being Mortal_ by Atul Gawande 
+* _Shameless: A Sexual Reformation_ by Nadia Bolz-Weber
 
 ### Fiction
 
@@ -14,3 +18,5 @@
 * _Odd and the Frost Giants_ by Neil Gaiman
 * _The Circle_ by Dave Eggers
 * _The Heart Goes Last_ by Margaret Atwood
+* _Freedom_ by Jonathan Franzen 
+* _Accordion Crimes_ by Annie Proulx
