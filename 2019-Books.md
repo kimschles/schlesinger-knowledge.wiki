@@ -11,6 +11,8 @@
 * _Leaving the Witness_ by Amber Scorah
 * _Without You, There Is No Us_ by Suki Kim
 * _Once More We Saw Stars_ by Jayson Greene
+* _A Mind for Numbers_ by Barbara Oakley
+* _Deep Work_ by Cal Newport
 * _Coders: The Making of a New Tribe and the Remaking of the World_ by Clive Thompson
 * _Permanent Record_ by Edward Snowden 
 * _Being Mortal_ by Atul Gawande 
