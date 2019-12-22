@@ -6,6 +6,10 @@
 * _American Like Me: Reflections on Life Between Cultures_ by America Ferrera
 * _How to Date Men When You Hate Men_ by Blythe Roberson
 * _GuRu_ by RuPaul
+* _How Did You Get This Number_ by Sloane Crosley 
+* _Leaving the Witness_ by Amber Scorah
+* _Without You, There Is No Us_ by Suki Kim
+* _Once More We Saw Stars_ by Jayson Greene
 * _Coders: The Making of a New Tribe and the Remaking of the World_ by Clive Thompson
 * _Permanent Record_ by Edward Snowden 
 * _Being Mortal_ by Atul Gawande 
