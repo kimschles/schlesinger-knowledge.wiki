@@ -17,6 +17,8 @@
 * _Permanent Record_ by Edward Snowden 
 * _Being Mortal_ by Atul Gawande 
 * _Shameless: A Sexual Reformation_ by Nadia Bolz-Weber
+* _Women with Money_ by Jean Chatsky 
+* _The 30 Day Money Cleanse_ by Ashley Feinstein-Gerstley
 
 ### Fiction
 
