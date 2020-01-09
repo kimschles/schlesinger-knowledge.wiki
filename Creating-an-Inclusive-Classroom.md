@@ -22,7 +22,6 @@ By the end of this session, we will…
 
 3. Describe 5-10 hallmarks of an inclusive classroom or company culture
 
-4. Create and post a prioritized list of norms/hallmarks for your classroom 
 
 ## **Resources** 
 
@@ -44,5 +43,5 @@ By the end of this session, we will…
 
 4. Give groups 15-20 minutes to discuss their article and write down a group response to objectives 1-3
 
-5. Spend the rest of the hour facilitating a class discussion of the objectives, and end the session by creating and posting a prioritized list of norms/hallmarks for your classroom 
+5. Spend the rest of the hour facilitating a class discussion of the objectives
 
