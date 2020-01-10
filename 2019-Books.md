@@ -8,6 +8,7 @@
 * _GuRu_ by RuPaul
 * _No Time To Spare_ by Ursula K. Le Guin
 * _How Did You Get This Number_ by Sloane Crosley 
+* _Let Your Mind Run: A Memoir of Thinking My Way to Victory_ by Deena Kastor
 * _Leaving the Witness_ by Amber Scorah
 * _Without You, There Is No Us_ by Suki Kim
 * _Once More We Saw Stars_ by Jayson Greene
