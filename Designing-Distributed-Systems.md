@@ -20,3 +20,13 @@ Materials: https://github.com/brendandburns/designing-distributed-systems
 * Two containers: the application (core logic) and the sidecar (somehow improves the application)
 * 3D model setup: Application container is a large block, sidecar container is a smaller block, and they are both sitting in water, which represents that both have access to the same filesystem, disk, network, etc. 
 * Example use: adding HTTPS to a legacy service 
+* Note: the `topz` docker container doesn't work. 
+Error: 
+```bash 
+$ docker run --pid=container:${APP_ID} -p 8080:8080 brendanburns/topz:db0fa58 server --addr=0.0.0.0:8080
+
+$ docker: Error response from daemon: OCI runtime create failed: container_linux.go:348: starting container process caused "exec: \"server\": executable file not found in $PATH": unknown.
+ERRO[0001] error waiting for container: context canceled
+``` 
+* [The Sidecar pattern in Kubernetes](https://www.magalix.com/blog/the-sidecar-pattern)
+
