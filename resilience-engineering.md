@@ -34,7 +34,7 @@ From the [Flight Safety Foundation](https://flightsafety.org/asw-article/joint-c
 * We must learn from successes, not just failure. Don't just do post mortems, study what happened when things are going well. 
 
 ## Recommended Reading: 
-* [Resilience Engineering Complication](https://github.com/lorin/resilience-engineering)
+* [Resilience Engineering Resources](https://github.com/lorin/resilience-engineering)
 * [How Complex Systems Fail](https://web.mit.edu/2.75/resources/random/How%20Complex%20Systems%20Fail.pdf)
 * [The Field Guide to Understanding Human Error](https://www.amazon.com/Field-Guide-Understanding-Human-Error-ebook/dp/B00Q8XCSFI/ref=sr_1_1)
 * [The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma](https://www.amazon.com/Body-Keeps-Score-Healing-Trauma/dp/0143127748)
