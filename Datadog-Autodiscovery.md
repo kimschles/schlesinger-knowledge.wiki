@@ -22,11 +22,11 @@ Big takeaway: At Fairwinds, we use the Datadog autodiscovery pod annotations in 
 
 ### 3. Identify reckoner snippets that enable autodiscovery
 * Configuration happens in `podAnnotations` 
-* [aks external-dns](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/aks-external-dns.coursesnippet.yaml)
-* [external-dns](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/external-dns.coursesnippet.yaml)
-* [cert-manager](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/cert-manager.coursesnippet.yaml)
-* [cluster-autoscaler](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/cluster-autoscaler.coursesnippet.yaml)
-* [nginx-ingress](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/nginx-ingress.coursesnippet.yaml)
+  * [aks external-dns](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/aks-external-dns.coursesnippet.yaml)
+  * [external-dns](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/external-dns.coursesnippet.yaml)
+  * [cert-manager](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/cert-manager.coursesnippet.yaml)
+  * [cluster-autoscaler](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/cluster-autoscaler.coursesnippet.yaml)
+  * [nginx-ingress](https://github.com/FairwindsOps/docs-engineering/blob/master/how/reckoner/nginx-ingress.coursesnippet.yaml)
 
 From `nginx-ingress` 
 
@@ -60,7 +60,7 @@ From `nginx-ingress`
     ad.datadoghq.com/<CONTAINER_IDENTIFIER>.instances: '[<INSTANCE_CONFIG>]'
 ```  
 
-### 5 Why are we using Prometheus metrics? 
+### 5. Why are we using Prometheus metrics? 
 > To set up integrations that are not compatible with standard Autodiscovery, you can use an official Prometheus exporter in the pod, and then use the OpenMetrics check with Autodiscovery in the Agent to find the pod and query the endpoint. For example, the standard pattern in Kubernetes is: side car adapter with a node-level or cluster-level collector. This setup allows the exporter to access the data, which exposes it using an HTTP endpoint, and the OpenMetrics check with Datadog Autodiscovery can then access the data.
   -- [Kubernetes Integrations Autodiscovery Docs](https://docs.datadoghq.com/agent/kubernetes/integrations/?tab=kubernetes)
 
