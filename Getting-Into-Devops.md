@@ -17,7 +17,7 @@
 
 ## Julia Evans 
 * [Julia Evans](https://jvns.ca) is an infrastructure engineer at Stripe, and she's become famous for writing zines and comics about complex technical topics.
-* Find a comic or zine that's related to the LinuxAcademy course you selected. 
+* Find a comic or zine that's related to the A Cloud Guru course you selected. 
 
 ## Software Freedom School in Denver
 * [SFS](https://www.sofree.us) is an organization in Denver that teaches in-person workshops on tools and techniques for devops engineers like Docker, Kubernetes, Python and building CI/CD pipelines.
