@@ -1,6 +1,6 @@
 # Learning Material for Getting Into Devops 
 
-## Linux Academy 
+## A Cloud Guru
 * [A Cloud Guru/Linux Academy](https://linuxacademy.com/) is a platform that provides hands-on learning experiences on Ops and Infrastructure concepts and technologies. 
 * There is a free trial period. Sign up and start looking through the courses they offer
 * Find a shorter course (5 or fewer hours) that interests you and _do it_! This will be something to talk about in your interview
