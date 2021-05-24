@@ -1,4 +1,4 @@
-## Build an Image with Docker and Push it to a Registry 
+## Build an Image with Docker and Push it to a Container Registry 
 
 Prereqs: 
 - Docker is installed and running on your machine 
