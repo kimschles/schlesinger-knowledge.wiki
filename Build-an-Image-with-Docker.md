@@ -1,53 +1,33 @@
-## Build an Image with Docker 
+## Build an Image with Docker and Push it to a Registry 
 
 Prereqs: 
 - Docker is installed and running on your machine 
--Yuilt an app and setup at Dockerfile 
+  - Check with `docker --version`
+  - Get fancy with `docker info` 
+- Build an app and create a Dockerfile  
 
+### How to do it 
+1. Create a Docker image 
 
+- In the directory for your app run 
 
-Check the version of Docker 
+    `docker build -t <nameofimage> .` 
 
-`docker --version`
+2. Test that it's working by creating a container locally 
+  
+   `docker run -p 4000:80 <nameofimage>`
 
-More information about your Docker installation
-`docker info` 
+3. Login in your registry:]
+ 
+- For Dockerhub: `docker login` 
+- For DOCR: `doctl registry login`
 
+4. Tag your image with your registry and repo name
 
+    `docker tag <my-image> registry.digitalocean.com/<my-registry>/<my-image>` 
 
-2 Things are Required:
-1. Dockerfile 
-1. Code for your app 
+5. Upload your image to your registry
 
+    `docker push registry.digitalocean.com/<my-registry>/<my-image>` 
 
-### Create a Docker image 
-
-`docker build -t <nameofimage> .` 
-
-### Run the Image
-
-`docker run -p 4000:80 <nameofimage>`
-
-Benefits of Docker: 
-* Spinning up new executables, not running an entirely differnt OS 
-
-## List Docker CLI commands
-
-* `docker`
-* `docker container --help`
-
-## Display Docker version and info
-* `docker --version`
-* `docker version` 
-* `docker info` 
-
-## Execute Docker image
-* `docker run hello-world` 
-
-## List Docker images
-* `docker image ls` 
-
-## List Docker containers (running, all, all in quiet mode)
-* `docker container ls` 
-* `docker container ls --all` 
-* `docker container ls -aq` 
+6. Update tag  
