@@ -17,17 +17,19 @@ Prereqs:
   
    `docker run -p 4000:80 <nameofimage>`
 
-3. Login in your registry:]
+3. Login in your registry
  
 - For Dockerhub: `docker login` 
 - For DOCR: `doctl registry login`
 
 4. Tag your image with your registry and repo name
 
-    `docker tag <my-image> registry.digitalocean.com/<my-registry>/<my-image>` 
+    `docker tag <my-image> registry.digitalocean.com/<my-registry>/<my-image>:tag` 
 
 5. Upload your image to your registry
 
     `docker push registry.digitalocean.com/<my-registry>/<my-image>` 
 
-6. Update tag  
+6. Repeat and update the tag when a change is made 
+
+7. Have a cookie. 
