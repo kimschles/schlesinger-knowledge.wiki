@@ -1,7 +1,10 @@
-## Intro to Docker 
-[Prep Your Docker Environment](https://docs.docker.com/get-started/#prepare-your-docker-environment)
+## Build an Image with Docker 
 
-https://nodejs.org/en/docs/guides/nodejs-docker-webapp/
+Prereqs: 
+- Docker is installed and running on your machine 
+-Yuilt an app and setup at Dockerfile 
+
+
 
 Check the version of Docker 
 
